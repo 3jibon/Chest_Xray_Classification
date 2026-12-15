@@ -1,0 +1,4 @@
+Validation index,Image,Explained class,Raw model probability,"Grad-CAM peak (x, y)","Occlusion peak (x, y)",Maximum positive occlusion drop
+757,NORMAL-9387592-0001.png,Normal,0.9999680519104004,"(215, 0)","(263, 216)",0.011080710217356682
+252,BACTERIA-5434840-0001.png,Bacterial Pneumonia,0.9670277833938599,"(71, 263)","(263, 311)",0.01742023043334484
+1036,VIRUS-9364407-0003.png,Viral Pneumonia,0.9511768221855164,"(72, 119)","(313, 226)",0.11269271373748779

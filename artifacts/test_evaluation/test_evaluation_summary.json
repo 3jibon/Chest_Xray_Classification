@@ -1,0 +1,57 @@
+{
+  "evaluation_type": "one-time final test evaluation",
+  "test_images": 624,
+  "test_set_used_for_training_or_selection": false,
+  "test_set_used_for_final_evaluation": true,
+  "selected_method_fixed_before_test": "TTA + threshold optimized",
+  "accuracy": 0.782051282051282,
+  "macro_precision": 0.7926993500812398,
+  "macro_recall": 0.7861590134317407,
+  "macro_f1": 0.772709614604116,
+  "weighted_f1": 0.7863242531888527,
+  "cross_entropy": 0.5644822751015928,
+  "class_metrics": {
+    "Normal": {
+      "precision": 0.9625,
+      "recall": 0.6581196581196581,
+      "f1_score": 0.7817258883248731,
+      "support": 234
+    },
+    "Bacterial Pneumonia": {
+      "precision": 0.8346456692913385,
+      "recall": 0.8760330578512396,
+      "f1_score": 0.8548387096774194,
+      "support": 242
+    },
+    "Viral Pneumonia": {
+      "precision": 0.580952380952381,
+      "recall": 0.8243243243243243,
+      "f1_score": 0.6815642458100558,
+      "support": 148
+    }
+  },
+  "confusion_matrix": [
+    [
+      154,
+      19,
+      61
+    ],
+    [
+      3,
+      212,
+      27
+    ],
+    [
+      3,
+      23,
+      122
+    ]
+  ],
+  "bacterial_to_viral": 27,
+  "viral_to_bacterial": 23,
+  "checkpoint_sha256": "5d6aaad9b4a5dde96a2e126bf6310a4c01beb8e5c35e8a67b093ccc94a39d71a",
+  "weights_sha256": "311ee60a0fd350690ada0a2e5d8a61329d367b027de2cbe122604c67ff4fbdaa",
+  "checkpoint_unchanged": true,
+  "weights_unchanged": true,
+  "model_retrained_during_evaluation": false
+}

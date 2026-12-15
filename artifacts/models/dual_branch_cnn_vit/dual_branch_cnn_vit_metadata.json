@@ -1,0 +1,32 @@
+{
+  "model_name": "Dual_Branch_CNN_Pure_ViT",
+  "pretrained_weights_used": false,
+  "input_shape": [
+    384,
+    384,
+    3
+  ],
+  "internal_model_resolution": [
+    256,
+    256
+  ],
+  "class_mapping": {
+    "Normal": 0,
+    "Bacterial Pneumonia": 1,
+    "Viral Pneumonia": 2
+  },
+  "class_weights": {
+    "0": 1.0987191347446392,
+    "1": 0.801031124983759,
+    "2": 1.100249740271602
+  },
+  "completed_epochs": 30,
+  "best_epoch": 25,
+  "best_training_accuracy": 0.7646356225013733,
+  "best_validation_accuracy": 0.76695317029953,
+  "best_validation_macro_f1": 0.7631588578224182,
+  "best_training_loss": 0.5788750648498535,
+  "best_validation_loss": 0.6004698872566223,
+  "accuracy_gap": 0.0023175477981567383,
+  "test_set_used": false
+}

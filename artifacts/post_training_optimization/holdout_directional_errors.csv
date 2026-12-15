@@ -1,0 +1,6 @@
+Method,Bacterial -> Viral,Viral -> Bacterial,Total cross-pneumonia errors
+Original Model,46,40,86
+Threshold Optimized,43,41,84
+TTA,49,39,88
+Temperature Scaling,46,40,86
+Best Validated Combination,49,40,89

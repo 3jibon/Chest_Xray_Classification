@@ -1,0 +1,1048 @@
+validation_index,processed_path,class_name,label_index,post_training_role
+0,processed_dataset\validation\bacterial_pneumonia\BACTERIA-103798-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+1,processed_dataset\validation\bacterial_pneumonia\BACTERIA-103798-0002.png,Bacterial Pneumonia,1,optimization
+2,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1065620-0001.png,Bacterial Pneumonia,1,optimization
+3,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1065620-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+4,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1069837-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+5,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1069837-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+6,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0001.png,Bacterial Pneumonia,1,optimization
+7,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0002.png,Bacterial Pneumonia,1,optimization
+8,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0003.png,Bacterial Pneumonia,1,optimization
+9,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0004.png,Bacterial Pneumonia,1,optimization
+10,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0005.png,Bacterial Pneumonia,1,optimization
+11,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0006.png,Bacterial Pneumonia,1,optimization
+12,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0007.png,Bacterial Pneumonia,1,post_hoc_holdout
+13,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0008.png,Bacterial Pneumonia,1,optimization
+14,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0009.png,Bacterial Pneumonia,1,optimization
+15,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0010.png,Bacterial Pneumonia,1,optimization
+16,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0011.png,Bacterial Pneumonia,1,post_hoc_holdout
+17,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0012.png,Bacterial Pneumonia,1,post_hoc_holdout
+18,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0013.png,Bacterial Pneumonia,1,optimization
+19,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0014.png,Bacterial Pneumonia,1,post_hoc_holdout
+20,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0015.png,Bacterial Pneumonia,1,optimization
+21,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0016.png,Bacterial Pneumonia,1,post_hoc_holdout
+22,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0017.png,Bacterial Pneumonia,1,optimization
+23,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0018.png,Bacterial Pneumonia,1,optimization
+24,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0019.png,Bacterial Pneumonia,1,optimization
+25,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0020.png,Bacterial Pneumonia,1,post_hoc_holdout
+26,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0021.png,Bacterial Pneumonia,1,post_hoc_holdout
+27,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0022.png,Bacterial Pneumonia,1,optimization
+28,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0023.png,Bacterial Pneumonia,1,optimization
+29,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0024.png,Bacterial Pneumonia,1,optimization
+30,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0025.png,Bacterial Pneumonia,1,optimization
+31,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0026.png,Bacterial Pneumonia,1,optimization
+32,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0027.png,Bacterial Pneumonia,1,post_hoc_holdout
+33,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0028.png,Bacterial Pneumonia,1,optimization
+34,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0029.png,Bacterial Pneumonia,1,post_hoc_holdout
+35,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1083680-0030.png,Bacterial Pneumonia,1,post_hoc_holdout
+36,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1116080-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+37,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1129531-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+38,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1176780-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+39,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1254738-0001.png,Bacterial Pneumonia,1,optimization
+40,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1254738-0002.png,Bacterial Pneumonia,1,optimization
+41,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1254805-0001.png,Bacterial Pneumonia,1,optimization
+42,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1316845-0001.png,Bacterial Pneumonia,1,optimization
+43,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1332623-0001.png,Bacterial Pneumonia,1,optimization
+44,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1332623-0002.png,Bacterial Pneumonia,1,optimization
+45,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1332623-0003.png,Bacterial Pneumonia,1,post_hoc_holdout
+46,processed_dataset\validation\bacterial_pneumonia\BACTERIA-134339-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+47,processed_dataset\validation\bacterial_pneumonia\BACTERIA-135743-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+48,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1369326-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+49,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1376718-0001.png,Bacterial Pneumonia,1,optimization
+50,processed_dataset\validation\bacterial_pneumonia\BACTERIA-144505-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+51,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1452215-0001.png,Bacterial Pneumonia,1,optimization
+52,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1488062-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+53,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1502303-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+54,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1570982-0001.png,Bacterial Pneumonia,1,optimization
+55,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1576543-0001.png,Bacterial Pneumonia,1,optimization
+56,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1620679-0001.png,Bacterial Pneumonia,1,optimization
+57,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1620679-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+58,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1620679-0003.png,Bacterial Pneumonia,1,optimization
+59,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1620679-0004.png,Bacterial Pneumonia,1,post_hoc_holdout
+60,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1620679-0005.png,Bacterial Pneumonia,1,optimization
+61,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1620679-0006.png,Bacterial Pneumonia,1,optimization
+62,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1620679-0007.png,Bacterial Pneumonia,1,post_hoc_holdout
+63,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1620679-0008.png,Bacterial Pneumonia,1,optimization
+64,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1702310-0001.png,Bacterial Pneumonia,1,optimization
+65,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1721225-0001.png,Bacterial Pneumonia,1,optimization
+66,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1721225-0002.png,Bacterial Pneumonia,1,optimization
+67,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1730552-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+68,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1734791-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+69,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1734791-0002.png,Bacterial Pneumonia,1,optimization
+70,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1765362-0001.png,Bacterial Pneumonia,1,optimization
+71,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1777631-0001.png,Bacterial Pneumonia,1,optimization
+72,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1777631-0002.png,Bacterial Pneumonia,1,optimization
+73,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1777631-0003.png,Bacterial Pneumonia,1,optimization
+74,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1777631-0004.png,Bacterial Pneumonia,1,post_hoc_holdout
+75,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1777631-0005.png,Bacterial Pneumonia,1,optimization
+76,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1777631-0006.png,Bacterial Pneumonia,1,optimization
+77,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1777631-0007.png,Bacterial Pneumonia,1,optimization
+78,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1785484-0001.png,Bacterial Pneumonia,1,optimization
+79,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1797366-0001.png,Bacterial Pneumonia,1,optimization
+80,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1827420-0001.png,Bacterial Pneumonia,1,optimization
+81,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1855562-0001.png,Bacterial Pneumonia,1,optimization
+82,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1865585-0001.png,Bacterial Pneumonia,1,optimization
+83,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1865585-0002.png,Bacterial Pneumonia,1,optimization
+84,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1865585-0003.png,Bacterial Pneumonia,1,optimization
+85,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1894727-0001.png,Bacterial Pneumonia,1,optimization
+86,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1894727-0002.png,Bacterial Pneumonia,1,optimization
+87,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1894727-0003.png,Bacterial Pneumonia,1,optimization
+88,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1912155-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+89,processed_dataset\validation\bacterial_pneumonia\BACTERIA-1964691-0001.png,Bacterial Pneumonia,1,optimization
+90,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2024553-0001.png,Bacterial Pneumonia,1,optimization
+91,processed_dataset\validation\bacterial_pneumonia\BACTERIA-221435-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+92,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2224169-0001.png,Bacterial Pneumonia,1,optimization
+93,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2355867-0001.png,Bacterial Pneumonia,1,optimization
+94,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2355867-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+95,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2361522-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+96,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2365050-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+97,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2427242-0001.png,Bacterial Pneumonia,1,optimization
+98,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2427242-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+99,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2427242-0003.png,Bacterial Pneumonia,1,optimization
+100,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2441003-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+101,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2442765-0001.png,Bacterial Pneumonia,1,optimization
+102,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2516070-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+103,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2516660-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+104,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2543227-0001.png,Bacterial Pneumonia,1,optimization
+105,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2555244-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+106,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2571942-0001.png,Bacterial Pneumonia,1,optimization
+107,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2592841-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+108,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2594737-0001.png,Bacterial Pneumonia,1,optimization
+109,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2603500-0001.png,Bacterial Pneumonia,1,optimization
+110,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2632584-0001.png,Bacterial Pneumonia,1,optimization
+111,processed_dataset\validation\bacterial_pneumonia\BACTERIA-266879-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+112,processed_dataset\validation\bacterial_pneumonia\BACTERIA-266879-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+113,processed_dataset\validation\bacterial_pneumonia\BACTERIA-274469-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+114,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2800024-0001.png,Bacterial Pneumonia,1,optimization
+115,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2857022-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+116,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2871046-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+117,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2878937-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+118,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2960250-0001.png,Bacterial Pneumonia,1,optimization
+119,processed_dataset\validation\bacterial_pneumonia\BACTERIA-2964867-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+120,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3000214-0001.png,Bacterial Pneumonia,1,optimization
+121,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3000214-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+122,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3000214-0003.png,Bacterial Pneumonia,1,optimization
+123,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3000214-0004.png,Bacterial Pneumonia,1,post_hoc_holdout
+124,processed_dataset\validation\bacterial_pneumonia\BACTERIA-303135-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+125,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3042421-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+126,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3052534-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+127,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3135895-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+128,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3170240-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+129,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3170240-0002.png,Bacterial Pneumonia,1,optimization
+130,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3173812-0001.png,Bacterial Pneumonia,1,optimization
+131,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3194796-0001.png,Bacterial Pneumonia,1,optimization
+132,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3194796-0002.png,Bacterial Pneumonia,1,optimization
+133,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3197989-0001.png,Bacterial Pneumonia,1,optimization
+134,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3197989-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+135,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3232588-0001.png,Bacterial Pneumonia,1,optimization
+136,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3294243-0001.png,Bacterial Pneumonia,1,optimization
+137,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3294243-0002.png,Bacterial Pneumonia,1,optimization
+138,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3294243-0003.png,Bacterial Pneumonia,1,optimization
+139,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3303372-0001.png,Bacterial Pneumonia,1,optimization
+140,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3348819-0001.png,Bacterial Pneumonia,1,optimization
+141,processed_dataset\validation\bacterial_pneumonia\BACTERIA-336122-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+142,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3361977-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+143,processed_dataset\validation\bacterial_pneumonia\BACTERIA-338181-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+144,processed_dataset\validation\bacterial_pneumonia\BACTERIA-338181-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+145,processed_dataset\validation\bacterial_pneumonia\BACTERIA-338181-0003.png,Bacterial Pneumonia,1,optimization
+146,processed_dataset\validation\bacterial_pneumonia\BACTERIA-338181-0004.png,Bacterial Pneumonia,1,post_hoc_holdout
+147,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3463101-0001.png,Bacterial Pneumonia,1,optimization
+148,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3463101-0002.png,Bacterial Pneumonia,1,optimization
+149,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3463101-0003.png,Bacterial Pneumonia,1,post_hoc_holdout
+150,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3581194-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+151,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3581194-0002.png,Bacterial Pneumonia,1,optimization
+152,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3613917-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+153,processed_dataset\validation\bacterial_pneumonia\BACTERIA-364560-0001.png,Bacterial Pneumonia,1,optimization
+154,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3653597-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+155,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3690280-0001.png,Bacterial Pneumonia,1,optimization
+156,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3690280-0002.png,Bacterial Pneumonia,1,optimization
+157,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3690280-0003.png,Bacterial Pneumonia,1,post_hoc_holdout
+158,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3690280-0004.png,Bacterial Pneumonia,1,optimization
+159,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3690280-0005.png,Bacterial Pneumonia,1,optimization
+160,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3690280-0006.png,Bacterial Pneumonia,1,post_hoc_holdout
+161,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3690280-0007.png,Bacterial Pneumonia,1,optimization
+162,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3690280-0008.png,Bacterial Pneumonia,1,post_hoc_holdout
+163,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3694850-0001.png,Bacterial Pneumonia,1,optimization
+164,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3694850-0002.png,Bacterial Pneumonia,1,optimization
+165,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3696109-0001.png,Bacterial Pneumonia,1,optimization
+166,processed_dataset\validation\bacterial_pneumonia\BACTERIA-37006-0001.png,Bacterial Pneumonia,1,optimization
+167,processed_dataset\validation\bacterial_pneumonia\BACTERIA-37006-0002.png,Bacterial Pneumonia,1,optimization
+168,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3705661-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+169,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3705661-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+170,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3705661-0003.png,Bacterial Pneumonia,1,optimization
+171,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3705661-0004.png,Bacterial Pneumonia,1,post_hoc_holdout
+172,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3705661-0005.png,Bacterial Pneumonia,1,post_hoc_holdout
+173,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3718841-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+174,processed_dataset\validation\bacterial_pneumonia\BACTERIA-385176-0001.png,Bacterial Pneumonia,1,optimization
+175,processed_dataset\validation\bacterial_pneumonia\BACTERIA-385176-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+176,processed_dataset\validation\bacterial_pneumonia\BACTERIA-385176-0003.png,Bacterial Pneumonia,1,optimization
+177,processed_dataset\validation\bacterial_pneumonia\BACTERIA-385176-0004.png,Bacterial Pneumonia,1,optimization
+178,processed_dataset\validation\bacterial_pneumonia\BACTERIA-385176-0005.png,Bacterial Pneumonia,1,optimization
+179,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3852742-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+180,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3887361-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+181,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3899576-0001.png,Bacterial Pneumonia,1,optimization
+182,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3955228-0001.png,Bacterial Pneumonia,1,optimization
+183,processed_dataset\validation\bacterial_pneumonia\BACTERIA-3981879-0001.png,Bacterial Pneumonia,1,optimization
+184,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4021385-0001.png,Bacterial Pneumonia,1,optimization
+185,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4038442-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+186,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4038442-0002.png,Bacterial Pneumonia,1,optimization
+187,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4061450-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+188,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4066940-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+189,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4138604-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+190,processed_dataset\validation\bacterial_pneumonia\BACTERIA-417263-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+191,processed_dataset\validation\bacterial_pneumonia\BACTERIA-417263-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+192,processed_dataset\validation\bacterial_pneumonia\BACTERIA-417263-0003.png,Bacterial Pneumonia,1,optimization
+193,processed_dataset\validation\bacterial_pneumonia\BACTERIA-417263-0004.png,Bacterial Pneumonia,1,post_hoc_holdout
+194,processed_dataset\validation\bacterial_pneumonia\BACTERIA-417263-0005.png,Bacterial Pneumonia,1,post_hoc_holdout
+195,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4271267-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+196,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4327085-0001.png,Bacterial Pneumonia,1,optimization
+197,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4330446-0001.png,Bacterial Pneumonia,1,optimization
+198,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4342499-0001.png,Bacterial Pneumonia,1,optimization
+199,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4342499-0002.png,Bacterial Pneumonia,1,optimization
+200,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4342499-0003.png,Bacterial Pneumonia,1,optimization
+201,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4342499-0004.png,Bacterial Pneumonia,1,optimization
+202,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4342670-0001.png,Bacterial Pneumonia,1,optimization
+203,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4360178-0001.png,Bacterial Pneumonia,1,optimization
+204,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4360178-0002.png,Bacterial Pneumonia,1,optimization
+205,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4368689-0001.png,Bacterial Pneumonia,1,optimization
+206,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4368689-0002.png,Bacterial Pneumonia,1,optimization
+207,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4368689-0003.png,Bacterial Pneumonia,1,post_hoc_holdout
+208,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4371619-0001.png,Bacterial Pneumonia,1,optimization
+209,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4371619-0002.png,Bacterial Pneumonia,1,optimization
+210,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4371619-0003.png,Bacterial Pneumonia,1,optimization
+211,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4415075-0001.png,Bacterial Pneumonia,1,optimization
+212,processed_dataset\validation\bacterial_pneumonia\BACTERIA-444191-0001.png,Bacterial Pneumonia,1,optimization
+213,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4458048-0001.png,Bacterial Pneumonia,1,optimization
+214,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4462203-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+215,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4462203-0002.png,Bacterial Pneumonia,1,optimization
+216,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4462203-0003.png,Bacterial Pneumonia,1,optimization
+217,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4462203-0004.png,Bacterial Pneumonia,1,optimization
+218,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4462203-0005.png,Bacterial Pneumonia,1,optimization
+219,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4590061-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+220,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4590061-0002.png,Bacterial Pneumonia,1,optimization
+221,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4590061-0003.png,Bacterial Pneumonia,1,optimization
+222,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4590061-0004.png,Bacterial Pneumonia,1,post_hoc_holdout
+223,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4590061-0005.png,Bacterial Pneumonia,1,optimization
+224,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4594542-0001.png,Bacterial Pneumonia,1,optimization
+225,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4602043-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+226,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4609274-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+227,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4638514-0001.png,Bacterial Pneumonia,1,optimization
+228,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4671230-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+229,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4671230-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+230,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4671230-0003.png,Bacterial Pneumonia,1,optimization
+231,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4733673-0001.png,Bacterial Pneumonia,1,optimization
+232,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4770524-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+233,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4805974-0001.png,Bacterial Pneumonia,1,optimization
+234,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4816687-0001.png,Bacterial Pneumonia,1,optimization
+235,processed_dataset\validation\bacterial_pneumonia\BACTERIA-4816687-0002.png,Bacterial Pneumonia,1,optimization
+236,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5044617-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+237,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5044617-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+238,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5098472-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+239,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5152728-0001.png,Bacterial Pneumonia,1,optimization
+240,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5154218-0001.png,Bacterial Pneumonia,1,optimization
+241,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5202325-0001.png,Bacterial Pneumonia,1,optimization
+242,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5215130-0001.png,Bacterial Pneumonia,1,optimization
+243,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5221323-0001.png,Bacterial Pneumonia,1,optimization
+244,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5221323-0002.png,Bacterial Pneumonia,1,optimization
+245,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5221323-0003.png,Bacterial Pneumonia,1,post_hoc_holdout
+246,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5230712-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+247,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5230712-0002.png,Bacterial Pneumonia,1,optimization
+248,processed_dataset\validation\bacterial_pneumonia\BACTERIA-525517-0001.png,Bacterial Pneumonia,1,optimization
+249,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5315109-0001.png,Bacterial Pneumonia,1,optimization
+250,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5423296-0001.png,Bacterial Pneumonia,1,optimization
+251,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5423296-0002.png,Bacterial Pneumonia,1,optimization
+252,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5434840-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+253,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5434840-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+254,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5507616-0001.png,Bacterial Pneumonia,1,optimization
+255,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5546660-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+256,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5556232-0001.png,Bacterial Pneumonia,1,optimization
+257,processed_dataset\validation\bacterial_pneumonia\BACTERIA-556216-0001.png,Bacterial Pneumonia,1,optimization
+258,processed_dataset\validation\bacterial_pneumonia\BACTERIA-556216-0002.png,Bacterial Pneumonia,1,optimization
+259,processed_dataset\validation\bacterial_pneumonia\BACTERIA-556216-0003.png,Bacterial Pneumonia,1,optimization
+260,processed_dataset\validation\bacterial_pneumonia\BACTERIA-556216-0004.png,Bacterial Pneumonia,1,optimization
+261,processed_dataset\validation\bacterial_pneumonia\BACTERIA-556216-0005.png,Bacterial Pneumonia,1,post_hoc_holdout
+262,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5608291-0001.png,Bacterial Pneumonia,1,optimization
+263,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5608291-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+264,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5608291-0003.png,Bacterial Pneumonia,1,optimization
+265,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5608291-0004.png,Bacterial Pneumonia,1,optimization
+266,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5608291-0005.png,Bacterial Pneumonia,1,optimization
+267,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5611910-0001.png,Bacterial Pneumonia,1,optimization
+268,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5697400-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+269,processed_dataset\validation\bacterial_pneumonia\BACTERIA-570144-0001.png,Bacterial Pneumonia,1,optimization
+270,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5702325-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+271,processed_dataset\validation\bacterial_pneumonia\BACTERIA-571273-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+272,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5817596-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+273,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5817596-0002.png,Bacterial Pneumonia,1,optimization
+274,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5817596-0003.png,Bacterial Pneumonia,1,post_hoc_holdout
+275,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5817596-0004.png,Bacterial Pneumonia,1,optimization
+276,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5817596-0005.png,Bacterial Pneumonia,1,post_hoc_holdout
+277,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5817596-0006.png,Bacterial Pneumonia,1,post_hoc_holdout
+278,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5819110-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+279,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5882850-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+280,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5882940-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+281,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5882940-0002.png,Bacterial Pneumonia,1,optimization
+282,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5882940-0003.png,Bacterial Pneumonia,1,post_hoc_holdout
+283,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5882940-0004.png,Bacterial Pneumonia,1,post_hoc_holdout
+284,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5882940-0005.png,Bacterial Pneumonia,1,optimization
+285,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5882940-0006.png,Bacterial Pneumonia,1,post_hoc_holdout
+286,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5882940-0007.png,Bacterial Pneumonia,1,optimization
+287,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5887222-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+288,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5965088-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+289,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5965088-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+290,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5965088-0003.png,Bacterial Pneumonia,1,optimization
+291,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5965088-0004.png,Bacterial Pneumonia,1,optimization
+292,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5967874-0001.png,Bacterial Pneumonia,1,optimization
+293,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5967874-0002.png,Bacterial Pneumonia,1,optimization
+294,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5973423-0001.png,Bacterial Pneumonia,1,optimization
+295,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5973423-0002.png,Bacterial Pneumonia,1,optimization
+296,processed_dataset\validation\bacterial_pneumonia\BACTERIA-5973423-0003.png,Bacterial Pneumonia,1,optimization
+297,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6012984-0001.png,Bacterial Pneumonia,1,optimization
+298,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6012984-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+299,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6014404-0001.png,Bacterial Pneumonia,1,optimization
+300,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6085366-0001.png,Bacterial Pneumonia,1,optimization
+301,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6100095-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+302,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6131865-0001.png,Bacterial Pneumonia,1,optimization
+303,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6162615-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+304,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6162615-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+305,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6210566-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+306,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6255684-0001.png,Bacterial Pneumonia,1,optimization
+307,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6257908-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+308,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6257908-0002.png,Bacterial Pneumonia,1,optimization
+309,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6257908-0003.png,Bacterial Pneumonia,1,post_hoc_holdout
+310,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6275436-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+311,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6280838-0001.png,Bacterial Pneumonia,1,optimization
+312,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6280838-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+313,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6280838-0003.png,Bacterial Pneumonia,1,post_hoc_holdout
+314,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6280838-0004.png,Bacterial Pneumonia,1,optimization
+315,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6280838-0005.png,Bacterial Pneumonia,1,post_hoc_holdout
+316,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6280838-0006.png,Bacterial Pneumonia,1,post_hoc_holdout
+317,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6396632-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+318,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6457673-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+319,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6461260-0001.png,Bacterial Pneumonia,1,optimization
+320,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6482193-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+321,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6482193-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+322,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6482193-0003.png,Bacterial Pneumonia,1,post_hoc_holdout
+323,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6482193-0004.png,Bacterial Pneumonia,1,optimization
+324,processed_dataset\validation\bacterial_pneumonia\BACTERIA-649767-0001.png,Bacterial Pneumonia,1,optimization
+325,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6519345-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+326,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6590264-0001.png,Bacterial Pneumonia,1,optimization
+327,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6590264-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+328,processed_dataset\validation\bacterial_pneumonia\BACTERIA-666371-0001.png,Bacterial Pneumonia,1,optimization
+329,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6669017-0001.png,Bacterial Pneumonia,1,optimization
+330,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6680087-0001.png,Bacterial Pneumonia,1,optimization
+331,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6680938-0001.png,Bacterial Pneumonia,1,optimization
+332,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6680938-0002.png,Bacterial Pneumonia,1,optimization
+333,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6680938-0003.png,Bacterial Pneumonia,1,optimization
+334,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6704473-0001.png,Bacterial Pneumonia,1,optimization
+335,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6747108-0001.png,Bacterial Pneumonia,1,optimization
+336,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6791804-0001.png,Bacterial Pneumonia,1,optimization
+337,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6791804-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+338,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6839027-0001.png,Bacterial Pneumonia,1,optimization
+339,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6932881-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+340,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6934158-0001.png,Bacterial Pneumonia,1,optimization
+341,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6972034-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+342,processed_dataset\validation\bacterial_pneumonia\BACTERIA-6991447-0001.png,Bacterial Pneumonia,1,optimization
+343,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7007308-0001.png,Bacterial Pneumonia,1,optimization
+344,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7022864-0001.png,Bacterial Pneumonia,1,optimization
+345,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7022864-0002.png,Bacterial Pneumonia,1,optimization
+346,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7022864-0003.png,Bacterial Pneumonia,1,optimization
+347,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7022864-0004.png,Bacterial Pneumonia,1,optimization
+348,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7022864-0005.png,Bacterial Pneumonia,1,post_hoc_holdout
+349,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7051263-0001.png,Bacterial Pneumonia,1,optimization
+350,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7135723-0001.png,Bacterial Pneumonia,1,optimization
+351,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7135723-0002.png,Bacterial Pneumonia,1,optimization
+352,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7150503-0001.png,Bacterial Pneumonia,1,optimization
+353,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7205053-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+354,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7205053-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+355,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7206677-0001.png,Bacterial Pneumonia,1,optimization
+356,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7206677-0002.png,Bacterial Pneumonia,1,optimization
+357,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7214992-0001.png,Bacterial Pneumonia,1,optimization
+358,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7349970-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+359,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7363826-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+360,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7418831-0001.png,Bacterial Pneumonia,1,optimization
+361,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7418831-0002.png,Bacterial Pneumonia,1,optimization
+362,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7418831-0003.png,Bacterial Pneumonia,1,optimization
+363,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7418831-0004.png,Bacterial Pneumonia,1,optimization
+364,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7418831-0005.png,Bacterial Pneumonia,1,post_hoc_holdout
+365,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7418831-0006.png,Bacterial Pneumonia,1,post_hoc_holdout
+366,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7418831-0007.png,Bacterial Pneumonia,1,post_hoc_holdout
+367,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7430292-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+368,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7430292-0002.png,Bacterial Pneumonia,1,optimization
+369,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7430292-0003.png,Bacterial Pneumonia,1,optimization
+370,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7430292-0004.png,Bacterial Pneumonia,1,post_hoc_holdout
+371,processed_dataset\validation\bacterial_pneumonia\BACTERIA-743788-0001.png,Bacterial Pneumonia,1,optimization
+372,processed_dataset\validation\bacterial_pneumonia\BACTERIA-743788-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+373,processed_dataset\validation\bacterial_pneumonia\BACTERIA-743788-0003.png,Bacterial Pneumonia,1,optimization
+374,processed_dataset\validation\bacterial_pneumonia\BACTERIA-745183-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+375,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7533287-0001.png,Bacterial Pneumonia,1,optimization
+376,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7545612-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+377,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7559609-0001.png,Bacterial Pneumonia,1,optimization
+378,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7560163-0001.png,Bacterial Pneumonia,1,optimization
+379,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7682235-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+380,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7693090-0001.png,Bacterial Pneumonia,1,optimization
+381,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7693090-0002.png,Bacterial Pneumonia,1,optimization
+382,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7693090-0003.png,Bacterial Pneumonia,1,optimization
+383,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7693090-0004.png,Bacterial Pneumonia,1,post_hoc_holdout
+384,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7706828-0001.png,Bacterial Pneumonia,1,optimization
+385,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7792467-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+386,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7801701-0001.png,Bacterial Pneumonia,1,optimization
+387,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7801701-0002.png,Bacterial Pneumonia,1,optimization
+388,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7801701-0003.png,Bacterial Pneumonia,1,post_hoc_holdout
+389,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7801701-0004.png,Bacterial Pneumonia,1,optimization
+390,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7801701-0005.png,Bacterial Pneumonia,1,optimization
+391,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7801701-0006.png,Bacterial Pneumonia,1,post_hoc_holdout
+392,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7908791-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+393,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7928108-0001.png,Bacterial Pneumonia,1,optimization
+394,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7933423-0001.png,Bacterial Pneumonia,1,optimization
+395,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7942103-0001.png,Bacterial Pneumonia,1,optimization
+396,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7942103-0002.png,Bacterial Pneumonia,1,optimization
+397,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7942103-0003.png,Bacterial Pneumonia,1,post_hoc_holdout
+398,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7942103-0004.png,Bacterial Pneumonia,1,post_hoc_holdout
+399,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7942103-0005.png,Bacterial Pneumonia,1,optimization
+400,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7942103-0006.png,Bacterial Pneumonia,1,post_hoc_holdout
+401,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7942103-0007.png,Bacterial Pneumonia,1,post_hoc_holdout
+402,processed_dataset\validation\bacterial_pneumonia\BACTERIA-7968906-0001.png,Bacterial Pneumonia,1,optimization
+403,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8047963-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+404,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8047963-0002.png,Bacterial Pneumonia,1,optimization
+405,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8047963-0003.png,Bacterial Pneumonia,1,optimization
+406,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8047963-0004.png,Bacterial Pneumonia,1,optimization
+407,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8047963-0005.png,Bacterial Pneumonia,1,post_hoc_holdout
+408,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8047963-0006.png,Bacterial Pneumonia,1,post_hoc_holdout
+409,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8161653-0001.png,Bacterial Pneumonia,1,optimization
+410,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8175587-0001.png,Bacterial Pneumonia,1,optimization
+411,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8276936-0001.png,Bacterial Pneumonia,1,optimization
+412,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8312337-0001.png,Bacterial Pneumonia,1,optimization
+413,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8313239-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+414,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8313239-0002.png,Bacterial Pneumonia,1,optimization
+415,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8322901-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+416,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8324394-0001.png,Bacterial Pneumonia,1,optimization
+417,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8324394-0002.png,Bacterial Pneumonia,1,optimization
+418,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8324394-0003.png,Bacterial Pneumonia,1,optimization
+419,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8324394-0004.png,Bacterial Pneumonia,1,post_hoc_holdout
+420,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8324394-0005.png,Bacterial Pneumonia,1,optimization
+421,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8324394-0006.png,Bacterial Pneumonia,1,post_hoc_holdout
+422,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8324394-0007.png,Bacterial Pneumonia,1,optimization
+423,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8324394-0008.png,Bacterial Pneumonia,1,optimization
+424,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8324394-0009.png,Bacterial Pneumonia,1,optimization
+425,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8403601-0001.png,Bacterial Pneumonia,1,optimization
+426,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8451938-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+427,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8462046-0001.png,Bacterial Pneumonia,1,optimization
+428,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8462046-0002.png,Bacterial Pneumonia,1,optimization
+429,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8462046-0003.png,Bacterial Pneumonia,1,optimization
+430,processed_dataset\validation\bacterial_pneumonia\BACTERIA-84621-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+431,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8478954-0001.png,Bacterial Pneumonia,1,optimization
+432,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8488185-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+433,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8488185-0002.png,Bacterial Pneumonia,1,optimization
+434,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8488185-0003.png,Bacterial Pneumonia,1,post_hoc_holdout
+435,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8488185-0004.png,Bacterial Pneumonia,1,optimization
+436,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8488319-0001.png,Bacterial Pneumonia,1,optimization
+437,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8498464-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+438,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8512880-0001.png,Bacterial Pneumonia,1,optimization
+439,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8545367-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+440,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8561683-0001.png,Bacterial Pneumonia,1,optimization
+441,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8629313-0001.png,Bacterial Pneumonia,1,optimization
+442,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8629313-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+443,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8629313-0003.png,Bacterial Pneumonia,1,optimization
+444,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8629313-0004.png,Bacterial Pneumonia,1,post_hoc_holdout
+445,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8629313-0005.png,Bacterial Pneumonia,1,optimization
+446,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8688218-0001.png,Bacterial Pneumonia,1,optimization
+447,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8696225-0001.png,Bacterial Pneumonia,1,optimization
+448,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8718799-0001.png,Bacterial Pneumonia,1,optimization
+449,processed_dataset\validation\bacterial_pneumonia\BACTERIA-873293-0001.png,Bacterial Pneumonia,1,optimization
+450,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8797622-0001.png,Bacterial Pneumonia,1,optimization
+451,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8806791-0001.png,Bacterial Pneumonia,1,optimization
+452,processed_dataset\validation\bacterial_pneumonia\BACTERIA-886684-0001.png,Bacterial Pneumonia,1,optimization
+453,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8942530-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+454,processed_dataset\validation\bacterial_pneumonia\BACTERIA-894333-0001.png,Bacterial Pneumonia,1,optimization
+455,processed_dataset\validation\bacterial_pneumonia\BACTERIA-894333-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+456,processed_dataset\validation\bacterial_pneumonia\BACTERIA-894333-0003.png,Bacterial Pneumonia,1,optimization
+457,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8967096-0001.png,Bacterial Pneumonia,1,optimization
+458,processed_dataset\validation\bacterial_pneumonia\BACTERIA-8995112-0001.png,Bacterial Pneumonia,1,optimization
+459,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9012339-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+460,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9012339-0002.png,Bacterial Pneumonia,1,optimization
+461,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9044474-0001.png,Bacterial Pneumonia,1,optimization
+462,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9044474-0002.png,Bacterial Pneumonia,1,optimization
+463,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9044474-0003.png,Bacterial Pneumonia,1,post_hoc_holdout
+464,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9044474-0004.png,Bacterial Pneumonia,1,post_hoc_holdout
+465,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9044474-0005.png,Bacterial Pneumonia,1,post_hoc_holdout
+466,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9044474-0006.png,Bacterial Pneumonia,1,post_hoc_holdout
+467,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9046262-0001.png,Bacterial Pneumonia,1,optimization
+468,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9046262-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+469,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9115368-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+470,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9191524-0001.png,Bacterial Pneumonia,1,optimization
+471,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9197445-0001.png,Bacterial Pneumonia,1,optimization
+472,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9261663-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+473,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9269035-0001.png,Bacterial Pneumonia,1,optimization
+474,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9282762-0001.png,Bacterial Pneumonia,1,optimization
+475,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9347195-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+476,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9361638-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+477,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9364407-0001.png,Bacterial Pneumonia,1,optimization
+478,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9364407-0002.png,Bacterial Pneumonia,1,optimization
+479,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9514863-0001.png,Bacterial Pneumonia,1,optimization
+480,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9514863-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+481,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9514863-0003.png,Bacterial Pneumonia,1,optimization
+482,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9530903-0001.png,Bacterial Pneumonia,1,optimization
+483,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9530903-0002.png,Bacterial Pneumonia,1,optimization
+484,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9530903-0003.png,Bacterial Pneumonia,1,optimization
+485,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9530903-0004.png,Bacterial Pneumonia,1,optimization
+486,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9532792-0001.png,Bacterial Pneumonia,1,optimization
+487,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9545891-0001.png,Bacterial Pneumonia,1,optimization
+488,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9550884-0001.png,Bacterial Pneumonia,1,optimization
+489,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9550884-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+490,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9561808-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+491,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9594118-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+492,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9597998-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+493,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9597998-0002.png,Bacterial Pneumonia,1,post_hoc_holdout
+494,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9597998-0003.png,Bacterial Pneumonia,1,optimization
+495,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9597998-0004.png,Bacterial Pneumonia,1,optimization
+496,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9597998-0005.png,Bacterial Pneumonia,1,optimization
+497,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9597998-0006.png,Bacterial Pneumonia,1,optimization
+498,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9634181-0001.png,Bacterial Pneumonia,1,optimization
+499,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9835318-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+500,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9867917-0001.png,Bacterial Pneumonia,1,optimization
+501,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9917261-0001.png,Bacterial Pneumonia,1,optimization
+502,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9922025-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+503,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9934736-0001.png,Bacterial Pneumonia,1,optimization
+504,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9934736-0002.png,Bacterial Pneumonia,1,optimization
+505,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9942581-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+506,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9962725-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+507,processed_dataset\validation\bacterial_pneumonia\BACTERIA-9998808-0001.png,Bacterial Pneumonia,1,post_hoc_holdout
+508,processed_dataset\validation\normal\NORMAL-1014768-0001.png,Normal,0,optimization
+509,processed_dataset\validation\normal\NORMAL-1063934-0001.png,Normal,0,post_hoc_holdout
+510,processed_dataset\validation\normal\NORMAL-1070073-0001.png,Normal,0,optimization
+511,processed_dataset\validation\normal\NORMAL-1070073-0002.png,Normal,0,post_hoc_holdout
+512,processed_dataset\validation\normal\NORMAL-1150393-0001.png,Normal,0,optimization
+513,processed_dataset\validation\normal\NORMAL-1177627-0001.png,Normal,0,optimization
+514,processed_dataset\validation\normal\NORMAL-1206638-0001.png,Normal,0,optimization
+515,processed_dataset\validation\normal\NORMAL-132181-0001.png,Normal,0,post_hoc_holdout
+516,processed_dataset\validation\normal\NORMAL-1323979-0001.png,Normal,0,post_hoc_holdout
+517,processed_dataset\validation\normal\NORMAL-1355454-0001.png,Normal,0,optimization
+518,processed_dataset\validation\normal\NORMAL-1444388-0001.png,Normal,0,optimization
+519,processed_dataset\validation\normal\NORMAL-1444388-0002.png,Normal,0,optimization
+520,processed_dataset\validation\normal\NORMAL-1465577-0001.png,Normal,0,optimization
+521,processed_dataset\validation\normal\NORMAL-1507671-0001.png,Normal,0,post_hoc_holdout
+522,processed_dataset\validation\normal\NORMAL-1507671-0002.png,Normal,0,post_hoc_holdout
+523,processed_dataset\validation\normal\NORMAL-1507671-0003.png,Normal,0,optimization
+524,processed_dataset\validation\normal\NORMAL-1522956-0001.png,Normal,0,optimization
+525,processed_dataset\validation\normal\NORMAL-1696866-0001.png,Normal,0,post_hoc_holdout
+526,processed_dataset\validation\normal\NORMAL-1769145-0001.png,Normal,0,optimization
+527,processed_dataset\validation\normal\NORMAL-1798503-0001.png,Normal,0,optimization
+528,processed_dataset\validation\normal\NORMAL-183773-0001.png,Normal,0,post_hoc_holdout
+529,processed_dataset\validation\normal\NORMAL-1866844-0001.png,Normal,0,post_hoc_holdout
+530,processed_dataset\validation\normal\NORMAL-1898951-0001.png,Normal,0,optimization
+531,processed_dataset\validation\normal\NORMAL-1914424-0001.png,Normal,0,post_hoc_holdout
+532,processed_dataset\validation\normal\NORMAL-1915003-0001.png,Normal,0,optimization
+533,processed_dataset\validation\normal\NORMAL-1930015-0001.png,Normal,0,optimization
+534,processed_dataset\validation\normal\NORMAL-1941666-0001.png,Normal,0,optimization
+535,processed_dataset\validation\normal\NORMAL-2154341-0001.png,Normal,0,optimization
+536,processed_dataset\validation\normal\NORMAL-2154341-0002.png,Normal,0,optimization
+537,processed_dataset\validation\normal\NORMAL-2204525-0001.png,Normal,0,optimization
+538,processed_dataset\validation\normal\NORMAL-2204525-0002.png,Normal,0,optimization
+539,processed_dataset\validation\normal\NORMAL-2204525-0003.png,Normal,0,optimization
+540,processed_dataset\validation\normal\NORMAL-2255274-0001.png,Normal,0,optimization
+541,processed_dataset\validation\normal\NORMAL-2333546-0001.png,Normal,0,optimization
+542,processed_dataset\validation\normal\NORMAL-2333546-0002.png,Normal,0,post_hoc_holdout
+543,processed_dataset\validation\normal\NORMAL-2333546-0003.png,Normal,0,optimization
+544,processed_dataset\validation\normal\NORMAL-2333546-0004.png,Normal,0,optimization
+545,processed_dataset\validation\normal\NORMAL-2339168-0001.png,Normal,0,optimization
+546,processed_dataset\validation\normal\NORMAL-2344710-0001.png,Normal,0,optimization
+547,processed_dataset\validation\normal\NORMAL-2344710-0002.png,Normal,0,post_hoc_holdout
+548,processed_dataset\validation\normal\NORMAL-2362538-0001.png,Normal,0,post_hoc_holdout
+549,processed_dataset\validation\normal\NORMAL-2386123-0001.png,Normal,0,optimization
+550,processed_dataset\validation\normal\NORMAL-2387301-0001.png,Normal,0,optimization
+551,processed_dataset\validation\normal\NORMAL-2394904-0001.png,Normal,0,post_hoc_holdout
+552,processed_dataset\validation\normal\NORMAL-2415019-0001.png,Normal,0,post_hoc_holdout
+553,processed_dataset\validation\normal\NORMAL-2451318-0001.png,Normal,0,optimization
+554,processed_dataset\validation\normal\NORMAL-252489-0001.png,Normal,0,optimization
+555,processed_dataset\validation\normal\NORMAL-2537399-0001.png,Normal,0,post_hoc_holdout
+556,processed_dataset\validation\normal\NORMAL-2537399-0002.png,Normal,0,post_hoc_holdout
+557,processed_dataset\validation\normal\NORMAL-2541618-0001.png,Normal,0,post_hoc_holdout
+558,processed_dataset\validation\normal\NORMAL-2550592-0001.png,Normal,0,post_hoc_holdout
+559,processed_dataset\validation\normal\NORMAL-2550592-0002.png,Normal,0,optimization
+560,processed_dataset\validation\normal\NORMAL-2550592-0003.png,Normal,0,post_hoc_holdout
+561,processed_dataset\validation\normal\NORMAL-2559035-0001.png,Normal,0,post_hoc_holdout
+562,processed_dataset\validation\normal\NORMAL-2559035-0002.png,Normal,0,post_hoc_holdout
+563,processed_dataset\validation\normal\NORMAL-2646645-0001.png,Normal,0,optimization
+564,processed_dataset\validation\normal\NORMAL-2659844-0001.png,Normal,0,optimization
+565,processed_dataset\validation\normal\NORMAL-2705424-0001.png,Normal,0,post_hoc_holdout
+566,processed_dataset\validation\normal\NORMAL-2705424-0002.png,Normal,0,post_hoc_holdout
+567,processed_dataset\validation\normal\NORMAL-2705424-0003.png,Normal,0,post_hoc_holdout
+568,processed_dataset\validation\normal\NORMAL-2728496-0001.png,Normal,0,optimization
+569,processed_dataset\validation\normal\NORMAL-2808220-0001.png,Normal,0,optimization
+570,processed_dataset\validation\normal\NORMAL-2881687-0001.png,Normal,0,post_hoc_holdout
+571,processed_dataset\validation\normal\NORMAL-2881863-0001.png,Normal,0,post_hoc_holdout
+572,processed_dataset\validation\normal\NORMAL-2926567-0001.png,Normal,0,post_hoc_holdout
+573,processed_dataset\validation\normal\NORMAL-2949692-0001.png,Normal,0,optimization
+574,processed_dataset\validation\normal\NORMAL-3054452-0001.png,Normal,0,optimization
+575,processed_dataset\validation\normal\NORMAL-3079343-0001.png,Normal,0,optimization
+576,processed_dataset\validation\normal\NORMAL-3147147-0001.png,Normal,0,optimization
+577,processed_dataset\validation\normal\NORMAL-3229529-0001.png,Normal,0,optimization
+578,processed_dataset\validation\normal\NORMAL-32326-0001.png,Normal,0,post_hoc_holdout
+579,processed_dataset\validation\normal\NORMAL-3342765-0001.png,Normal,0,post_hoc_holdout
+580,processed_dataset\validation\normal\NORMAL-3342765-0002.png,Normal,0,post_hoc_holdout
+581,processed_dataset\validation\normal\NORMAL-338872-0001.png,Normal,0,optimization
+582,processed_dataset\validation\normal\NORMAL-3482198-0001.png,Normal,0,optimization
+583,processed_dataset\validation\normal\NORMAL-3482198-0002.png,Normal,0,optimization
+584,processed_dataset\validation\normal\NORMAL-3482198-0003.png,Normal,0,optimization
+585,processed_dataset\validation\normal\NORMAL-3482198-0004.png,Normal,0,optimization
+586,processed_dataset\validation\normal\NORMAL-3502771-0001.png,Normal,0,optimization
+587,processed_dataset\validation\normal\NORMAL-3502771-0002.png,Normal,0,optimization
+588,processed_dataset\validation\normal\NORMAL-3684474-0001.png,Normal,0,post_hoc_holdout
+589,processed_dataset\validation\normal\NORMAL-3688916-0001.png,Normal,0,post_hoc_holdout
+590,processed_dataset\validation\normal\NORMAL-3688916-0002.png,Normal,0,optimization
+591,processed_dataset\validation\normal\NORMAL-3744578-0001.png,Normal,0,post_hoc_holdout
+592,processed_dataset\validation\normal\NORMAL-3758513-0001.png,Normal,0,optimization
+593,processed_dataset\validation\normal\NORMAL-3758513-0002.png,Normal,0,optimization
+594,processed_dataset\validation\normal\NORMAL-3758513-0003.png,Normal,0,optimization
+595,processed_dataset\validation\normal\NORMAL-3758513-0004.png,Normal,0,post_hoc_holdout
+596,processed_dataset\validation\normal\NORMAL-3781678-0001.png,Normal,0,post_hoc_holdout
+597,processed_dataset\validation\normal\NORMAL-3781678-0002.png,Normal,0,post_hoc_holdout
+598,processed_dataset\validation\normal\NORMAL-3803096-0001.png,Normal,0,optimization
+599,processed_dataset\validation\normal\NORMAL-3821719-0001.png,Normal,0,post_hoc_holdout
+600,processed_dataset\validation\normal\NORMAL-3848106-0001.png,Normal,0,optimization
+601,processed_dataset\validation\normal\NORMAL-3848106-0002.png,Normal,0,optimization
+602,processed_dataset\validation\normal\NORMAL-3860648-0001.png,Normal,0,post_hoc_holdout
+603,processed_dataset\validation\normal\NORMAL-3860648-0002.png,Normal,0,optimization
+604,processed_dataset\validation\normal\NORMAL-3873301-0001.png,Normal,0,optimization
+605,processed_dataset\validation\normal\NORMAL-3873301-0002.png,Normal,0,optimization
+606,processed_dataset\validation\normal\NORMAL-388586-0001.png,Normal,0,optimization
+607,processed_dataset\validation\normal\NORMAL-388586-0002.png,Normal,0,post_hoc_holdout
+608,processed_dataset\validation\normal\NORMAL-388586-0003.png,Normal,0,optimization
+609,processed_dataset\validation\normal\NORMAL-3949386-0001.png,Normal,0,optimization
+610,processed_dataset\validation\normal\NORMAL-3949386-0002.png,Normal,0,post_hoc_holdout
+611,processed_dataset\validation\normal\NORMAL-4019172-0001.png,Normal,0,post_hoc_holdout
+612,processed_dataset\validation\normal\NORMAL-4019172-0002.png,Normal,0,optimization
+613,processed_dataset\validation\normal\NORMAL-4019172-0003.png,Normal,0,post_hoc_holdout
+614,processed_dataset\validation\normal\NORMAL-4099158-0001.png,Normal,0,post_hoc_holdout
+615,processed_dataset\validation\normal\NORMAL-431263-0001.png,Normal,0,post_hoc_holdout
+616,processed_dataset\validation\normal\NORMAL-447225-0001.png,Normal,0,optimization
+617,processed_dataset\validation\normal\NORMAL-4515541-0001.png,Normal,0,optimization
+618,processed_dataset\validation\normal\NORMAL-4521403-0001.png,Normal,0,post_hoc_holdout
+619,processed_dataset\validation\normal\NORMAL-452722-0001.png,Normal,0,optimization
+620,processed_dataset\validation\normal\NORMAL-4557620-0001.png,Normal,0,optimization
+621,processed_dataset\validation\normal\NORMAL-4587209-0001.png,Normal,0,optimization
+622,processed_dataset\validation\normal\NORMAL-4587209-0002.png,Normal,0,optimization
+623,processed_dataset\validation\normal\NORMAL-4587209-0003.png,Normal,0,optimization
+624,processed_dataset\validation\normal\NORMAL-462175-0001.png,Normal,0,optimization
+625,processed_dataset\validation\normal\NORMAL-462175-0002.png,Normal,0,optimization
+626,processed_dataset\validation\normal\NORMAL-4638373-0001.png,Normal,0,optimization
+627,processed_dataset\validation\normal\NORMAL-4649665-0001.png,Normal,0,optimization
+628,processed_dataset\validation\normal\NORMAL-4656588-0001.png,Normal,0,optimization
+629,processed_dataset\validation\normal\NORMAL-471048-0001.png,Normal,0,post_hoc_holdout
+630,processed_dataset\validation\normal\NORMAL-4791400-0001.png,Normal,0,optimization
+631,processed_dataset\validation\normal\NORMAL-4791400-0002.png,Normal,0,post_hoc_holdout
+632,processed_dataset\validation\normal\NORMAL-4824082-0001.png,Normal,0,optimization
+633,processed_dataset\validation\normal\NORMAL-4829481-0001.png,Normal,0,optimization
+634,processed_dataset\validation\normal\NORMAL-4973676-0001.png,Normal,0,optimization
+635,processed_dataset\validation\normal\NORMAL-5001531-0001.png,Normal,0,optimization
+636,processed_dataset\validation\normal\NORMAL-5050179-0001.png,Normal,0,post_hoc_holdout
+637,processed_dataset\validation\normal\NORMAL-5090771-0001.png,Normal,0,post_hoc_holdout
+638,processed_dataset\validation\normal\NORMAL-5170916-0001.png,Normal,0,post_hoc_holdout
+639,processed_dataset\validation\normal\NORMAL-518175-0001.png,Normal,0,post_hoc_holdout
+640,processed_dataset\validation\normal\NORMAL-5227108-0001.png,Normal,0,optimization
+641,processed_dataset\validation\normal\NORMAL-5236765-0001.png,Normal,0,post_hoc_holdout
+642,processed_dataset\validation\normal\NORMAL-5240418-0001.png,Normal,0,post_hoc_holdout
+643,processed_dataset\validation\normal\NORMAL-5264964-0001.png,Normal,0,post_hoc_holdout
+644,processed_dataset\validation\normal\NORMAL-5397211-0001.png,Normal,0,optimization
+645,processed_dataset\validation\normal\NORMAL-5397211-0002.png,Normal,0,optimization
+646,processed_dataset\validation\normal\NORMAL-5409923-0001.png,Normal,0,post_hoc_holdout
+647,processed_dataset\validation\normal\NORMAL-5452786-0001.png,Normal,0,optimization
+648,processed_dataset\validation\normal\NORMAL-5505017-0001.png,Normal,0,optimization
+649,processed_dataset\validation\normal\NORMAL-5505017-0002.png,Normal,0,optimization
+650,processed_dataset\validation\normal\NORMAL-5505017-0003.png,Normal,0,optimization
+651,processed_dataset\validation\normal\NORMAL-5505017-0004.png,Normal,0,optimization
+652,processed_dataset\validation\normal\NORMAL-5528656-0001.png,Normal,0,optimization
+653,processed_dataset\validation\normal\NORMAL-5545083-0001.png,Normal,0,post_hoc_holdout
+654,processed_dataset\validation\normal\NORMAL-5545083-0002.png,Normal,0,optimization
+655,processed_dataset\validation\normal\NORMAL-559372-0001.png,Normal,0,optimization
+656,processed_dataset\validation\normal\NORMAL-5651147-0001.png,Normal,0,optimization
+657,processed_dataset\validation\normal\NORMAL-5722320-0001.png,Normal,0,post_hoc_holdout
+658,processed_dataset\validation\normal\NORMAL-5748384-0001.png,Normal,0,optimization
+659,processed_dataset\validation\normal\NORMAL-5762763-0001.png,Normal,0,post_hoc_holdout
+660,processed_dataset\validation\normal\NORMAL-5816980-0001.png,Normal,0,optimization
+661,processed_dataset\validation\normal\NORMAL-5816980-0002.png,Normal,0,post_hoc_holdout
+662,processed_dataset\validation\normal\NORMAL-5833288-0001.png,Normal,0,optimization
+663,processed_dataset\validation\normal\NORMAL-5840376-0001.png,Normal,0,optimization
+664,processed_dataset\validation\normal\NORMAL-5845895-0001.png,Normal,0,post_hoc_holdout
+665,processed_dataset\validation\normal\NORMAL-5935431-0001.png,Normal,0,optimization
+666,processed_dataset\validation\normal\NORMAL-5943572-0001.png,Normal,0,optimization
+667,processed_dataset\validation\normal\NORMAL-597494-0001.png,Normal,0,optimization
+668,processed_dataset\validation\normal\NORMAL-6084744-0001.png,Normal,0,post_hoc_holdout
+669,processed_dataset\validation\normal\NORMAL-6137902-0001.png,Normal,0,post_hoc_holdout
+670,processed_dataset\validation\normal\NORMAL-618803-0001.png,Normal,0,post_hoc_holdout
+671,processed_dataset\validation\normal\NORMAL-6219029-0001.png,Normal,0,post_hoc_holdout
+672,processed_dataset\validation\normal\NORMAL-6309200-0001.png,Normal,0,optimization
+673,processed_dataset\validation\normal\NORMAL-6357850-0001.png,Normal,0,optimization
+674,processed_dataset\validation\normal\NORMAL-6466991-0001.png,Normal,0,post_hoc_holdout
+675,processed_dataset\validation\normal\NORMAL-6478227-0001.png,Normal,0,optimization
+676,processed_dataset\validation\normal\NORMAL-6495836-0001.png,Normal,0,post_hoc_holdout
+677,processed_dataset\validation\normal\NORMAL-6575898-0001.png,Normal,0,post_hoc_holdout
+678,processed_dataset\validation\normal\NORMAL-6644752-0001.png,Normal,0,optimization
+679,processed_dataset\validation\normal\NORMAL-6644752-0002.png,Normal,0,post_hoc_holdout
+680,processed_dataset\validation\normal\NORMAL-66795-0001.png,Normal,0,optimization
+681,processed_dataset\validation\normal\NORMAL-6688691-0001.png,Normal,0,optimization
+682,processed_dataset\validation\normal\NORMAL-6702380-0001.png,Normal,0,post_hoc_holdout
+683,processed_dataset\validation\normal\NORMAL-6710847-0001.png,Normal,0,optimization
+684,processed_dataset\validation\normal\NORMAL-6710847-0002.png,Normal,0,optimization
+685,processed_dataset\validation\normal\NORMAL-6712268-0001.png,Normal,0,optimization
+686,processed_dataset\validation\normal\NORMAL-678492-0001.png,Normal,0,optimization
+687,processed_dataset\validation\normal\NORMAL-678492-0002.png,Normal,0,optimization
+688,processed_dataset\validation\normal\NORMAL-6806808-0001.png,Normal,0,optimization
+689,processed_dataset\validation\normal\NORMAL-6915237-0001.png,Normal,0,optimization
+690,processed_dataset\validation\normal\NORMAL-6960239-0001.png,Normal,0,optimization
+691,processed_dataset\validation\normal\NORMAL-6960239-0002.png,Normal,0,optimization
+692,processed_dataset\validation\normal\NORMAL-6960867-0001.png,Normal,0,optimization
+693,processed_dataset\validation\normal\NORMAL-6978858-0001.png,Normal,0,optimization
+694,processed_dataset\validation\normal\NORMAL-7001302-0001.png,Normal,0,post_hoc_holdout
+695,processed_dataset\validation\normal\NORMAL-705474-0001.png,Normal,0,post_hoc_holdout
+696,processed_dataset\validation\normal\NORMAL-705474-0002.png,Normal,0,post_hoc_holdout
+697,processed_dataset\validation\normal\NORMAL-7061098-0001.png,Normal,0,post_hoc_holdout
+698,processed_dataset\validation\normal\NORMAL-712032-0001.png,Normal,0,post_hoc_holdout
+699,processed_dataset\validation\normal\NORMAL-7140141-0001.png,Normal,0,post_hoc_holdout
+700,processed_dataset\validation\normal\NORMAL-7140141-0002.png,Normal,0,optimization
+701,processed_dataset\validation\normal\NORMAL-7140141-0003.png,Normal,0,optimization
+702,processed_dataset\validation\normal\NORMAL-7140141-0004.png,Normal,0,optimization
+703,processed_dataset\validation\normal\NORMAL-7146748-0001.png,Normal,0,optimization
+704,processed_dataset\validation\normal\NORMAL-7155475-0001.png,Normal,0,optimization
+705,processed_dataset\validation\normal\NORMAL-7155475-0002.png,Normal,0,optimization
+706,processed_dataset\validation\normal\NORMAL-7157255-0001.png,Normal,0,post_hoc_holdout
+707,processed_dataset\validation\normal\NORMAL-7181365-0001.png,Normal,0,optimization
+708,processed_dataset\validation\normal\NORMAL-7223437-0001.png,Normal,0,optimization
+709,processed_dataset\validation\normal\NORMAL-7223437-0002.png,Normal,0,optimization
+710,processed_dataset\validation\normal\NORMAL-7252162-0001.png,Normal,0,optimization
+711,processed_dataset\validation\normal\NORMAL-7252162-0002.png,Normal,0,post_hoc_holdout
+712,processed_dataset\validation\normal\NORMAL-7252162-0003.png,Normal,0,post_hoc_holdout
+713,processed_dataset\validation\normal\NORMAL-7252162-0004.png,Normal,0,post_hoc_holdout
+714,processed_dataset\validation\normal\NORMAL-7434654-0001.png,Normal,0,post_hoc_holdout
+715,processed_dataset\validation\normal\NORMAL-7451061-0001.png,Normal,0,post_hoc_holdout
+716,processed_dataset\validation\normal\NORMAL-7495263-0001.png,Normal,0,optimization
+717,processed_dataset\validation\normal\NORMAL-7542794-0001.png,Normal,0,optimization
+718,processed_dataset\validation\normal\NORMAL-7605819-0001.png,Normal,0,optimization
+719,processed_dataset\validation\normal\NORMAL-7635797-0001.png,Normal,0,post_hoc_holdout
+720,processed_dataset\validation\normal\NORMAL-7635797-0002.png,Normal,0,optimization
+721,processed_dataset\validation\normal\NORMAL-767940-0001.png,Normal,0,post_hoc_holdout
+722,processed_dataset\validation\normal\NORMAL-7697532-0001.png,Normal,0,post_hoc_holdout
+723,processed_dataset\validation\normal\NORMAL-7707520-0001.png,Normal,0,optimization
+724,processed_dataset\validation\normal\NORMAL-7717927-0001.png,Normal,0,optimization
+725,processed_dataset\validation\normal\NORMAL-7717927-0002.png,Normal,0,post_hoc_holdout
+726,processed_dataset\validation\normal\NORMAL-7902600-0001.png,Normal,0,post_hoc_holdout
+727,processed_dataset\validation\normal\NORMAL-8033319-0001.png,Normal,0,post_hoc_holdout
+728,processed_dataset\validation\normal\NORMAL-8143931-0001.png,Normal,0,post_hoc_holdout
+729,processed_dataset\validation\normal\NORMAL-8164108-0001.png,Normal,0,optimization
+730,processed_dataset\validation\normal\NORMAL-8181293-0001.png,Normal,0,post_hoc_holdout
+731,processed_dataset\validation\normal\NORMAL-8224109-0001.png,Normal,0,post_hoc_holdout
+732,processed_dataset\validation\normal\NORMAL-8236228-0001.png,Normal,0,optimization
+733,processed_dataset\validation\normal\NORMAL-8290716-0001.png,Normal,0,optimization
+734,processed_dataset\validation\normal\NORMAL-8336355-0001.png,Normal,0,optimization
+735,processed_dataset\validation\normal\NORMAL-8471954-0001.png,Normal,0,optimization
+736,processed_dataset\validation\normal\NORMAL-8471954-0002.png,Normal,0,post_hoc_holdout
+737,processed_dataset\validation\normal\NORMAL-8549751-0001.png,Normal,0,optimization
+738,processed_dataset\validation\normal\NORMAL-8635712-0001.png,Normal,0,optimization
+739,processed_dataset\validation\normal\NORMAL-8652901-0001.png,Normal,0,optimization
+740,processed_dataset\validation\normal\NORMAL-8652901-0002.png,Normal,0,optimization
+741,processed_dataset\validation\normal\NORMAL-8714707-0001.png,Normal,0,optimization
+742,processed_dataset\validation\normal\NORMAL-8813966-0001.png,Normal,0,optimization
+743,processed_dataset\validation\normal\NORMAL-8813966-0002.png,Normal,0,post_hoc_holdout
+744,processed_dataset\validation\normal\NORMAL-8825351-0001.png,Normal,0,post_hoc_holdout
+745,processed_dataset\validation\normal\NORMAL-8889439-0001.png,Normal,0,post_hoc_holdout
+746,processed_dataset\validation\normal\NORMAL-8921681-0001.png,Normal,0,post_hoc_holdout
+747,processed_dataset\validation\normal\NORMAL-8921681-0002.png,Normal,0,post_hoc_holdout
+748,processed_dataset\validation\normal\NORMAL-8935072-0001.png,Normal,0,post_hoc_holdout
+749,processed_dataset\validation\normal\NORMAL-9033279-0001.png,Normal,0,optimization
+750,processed_dataset\validation\normal\NORMAL-9033279-0002.png,Normal,0,post_hoc_holdout
+751,processed_dataset\validation\normal\NORMAL-9150053-0001.png,Normal,0,post_hoc_holdout
+752,processed_dataset\validation\normal\NORMAL-9213108-0001.png,Normal,0,optimization
+753,processed_dataset\validation\normal\NORMAL-9255492-0001.png,Normal,0,optimization
+754,processed_dataset\validation\normal\NORMAL-926639-0001.png,Normal,0,optimization
+755,processed_dataset\validation\normal\NORMAL-932552-0001.png,Normal,0,optimization
+756,processed_dataset\validation\normal\NORMAL-9382452-0001.png,Normal,0,post_hoc_holdout
+757,processed_dataset\validation\normal\NORMAL-9387592-0001.png,Normal,0,post_hoc_holdout
+758,processed_dataset\validation\normal\NORMAL-9424515-0001.png,Normal,0,optimization
+759,processed_dataset\validation\normal\NORMAL-9433686-0001.png,Normal,0,optimization
+760,processed_dataset\validation\normal\NORMAL-9467271-0001.png,Normal,0,optimization
+761,processed_dataset\validation\normal\NORMAL-9467271-0002.png,Normal,0,optimization
+762,processed_dataset\validation\normal\NORMAL-9482504-0001.png,Normal,0,post_hoc_holdout
+763,processed_dataset\validation\normal\NORMAL-9482504-0002.png,Normal,0,post_hoc_holdout
+764,processed_dataset\validation\normal\NORMAL-9571602-0001.png,Normal,0,optimization
+765,processed_dataset\validation\normal\NORMAL-9602641-0001.png,Normal,0,optimization
+766,processed_dataset\validation\normal\NORMAL-9619541-0001.png,Normal,0,post_hoc_holdout
+767,processed_dataset\validation\normal\NORMAL-9651264-0001.png,Normal,0,optimization
+768,processed_dataset\validation\normal\NORMAL-975971-0001.png,Normal,0,optimization
+769,processed_dataset\validation\normal\NORMAL-9806975-0001.png,Normal,0,post_hoc_holdout
+770,processed_dataset\validation\normal\NORMAL-9814816-0001.png,Normal,0,optimization
+771,processed_dataset\validation\normal\NORMAL-9816293-0001.png,Normal,0,optimization
+772,processed_dataset\validation\normal\NORMAL-9816293-0002.png,Normal,0,optimization
+773,processed_dataset\validation\normal\NORMAL-9826111-0001.png,Normal,0,post_hoc_holdout
+774,processed_dataset\validation\normal\NORMAL-9848290-0001.png,Normal,0,optimization
+775,processed_dataset\validation\normal\NORMAL-9902588-0001.png,Normal,0,optimization
+776,processed_dataset\validation\normal\NORMAL-9965170-0001.png,Normal,0,optimization
+777,processed_dataset\validation\normal\NORMAL-9990348-0001.png,Normal,0,post_hoc_holdout
+778,processed_dataset\validation\viral_pneumonia\VIRUS-103798-0003.png,Viral Pneumonia,2,post_hoc_holdout
+779,processed_dataset\validation\viral_pneumonia\VIRUS-1049635-0001.png,Viral Pneumonia,2,optimization
+780,processed_dataset\validation\viral_pneumonia\VIRUS-1069837-0003.png,Viral Pneumonia,2,optimization
+781,processed_dataset\validation\viral_pneumonia\VIRUS-1077882-0001.png,Viral Pneumonia,2,optimization
+782,processed_dataset\validation\viral_pneumonia\VIRUS-1080219-0001.png,Viral Pneumonia,2,post_hoc_holdout
+783,processed_dataset\validation\viral_pneumonia\VIRUS-1116080-0002.png,Viral Pneumonia,2,post_hoc_holdout
+784,processed_dataset\validation\viral_pneumonia\VIRUS-1129531-0002.png,Viral Pneumonia,2,optimization
+785,processed_dataset\validation\viral_pneumonia\VIRUS-1167498-0001.png,Viral Pneumonia,2,post_hoc_holdout
+786,processed_dataset\validation\viral_pneumonia\VIRUS-1167498-0002.png,Viral Pneumonia,2,optimization
+787,processed_dataset\validation\viral_pneumonia\VIRUS-1176780-0002.png,Viral Pneumonia,2,optimization
+788,processed_dataset\validation\viral_pneumonia\VIRUS-1254805-0002.png,Viral Pneumonia,2,optimization
+789,processed_dataset\validation\viral_pneumonia\VIRUS-1256311-0001.png,Viral Pneumonia,2,post_hoc_holdout
+790,processed_dataset\validation\viral_pneumonia\VIRUS-1332623-0004.png,Viral Pneumonia,2,optimization
+791,processed_dataset\validation\viral_pneumonia\VIRUS-134339-0002.png,Viral Pneumonia,2,optimization
+792,processed_dataset\validation\viral_pneumonia\VIRUS-1369326-0002.png,Viral Pneumonia,2,optimization
+793,processed_dataset\validation\viral_pneumonia\VIRUS-1376718-0002.png,Viral Pneumonia,2,optimization
+794,processed_dataset\validation\viral_pneumonia\VIRUS-1532317-0001.png,Viral Pneumonia,2,post_hoc_holdout
+795,processed_dataset\validation\viral_pneumonia\VIRUS-1570982-0002.png,Viral Pneumonia,2,optimization
+796,processed_dataset\validation\viral_pneumonia\VIRUS-1620679-0009.png,Viral Pneumonia,2,optimization
+797,processed_dataset\validation\viral_pneumonia\VIRUS-1721225-0003.png,Viral Pneumonia,2,optimization
+798,processed_dataset\validation\viral_pneumonia\VIRUS-1734791-0003.png,Viral Pneumonia,2,post_hoc_holdout
+799,processed_dataset\validation\viral_pneumonia\VIRUS-1745377-0001.png,Viral Pneumonia,2,post_hoc_holdout
+800,processed_dataset\validation\viral_pneumonia\VIRUS-1765362-0002.png,Viral Pneumonia,2,optimization
+801,processed_dataset\validation\viral_pneumonia\VIRUS-1785484-0002.png,Viral Pneumonia,2,optimization
+802,processed_dataset\validation\viral_pneumonia\VIRUS-1851402-0001.png,Viral Pneumonia,2,post_hoc_holdout
+803,processed_dataset\validation\viral_pneumonia\VIRUS-1851402-0002.png,Viral Pneumonia,2,post_hoc_holdout
+804,processed_dataset\validation\viral_pneumonia\VIRUS-1855562-0002.png,Viral Pneumonia,2,optimization
+805,processed_dataset\validation\viral_pneumonia\VIRUS-1958286-0001.png,Viral Pneumonia,2,optimization
+806,processed_dataset\validation\viral_pneumonia\VIRUS-2043544-0001.png,Viral Pneumonia,2,post_hoc_holdout
+807,processed_dataset\validation\viral_pneumonia\VIRUS-221435-0002.png,Viral Pneumonia,2,post_hoc_holdout
+808,processed_dataset\validation\viral_pneumonia\VIRUS-234758-0001.png,Viral Pneumonia,2,optimization
+809,processed_dataset\validation\viral_pneumonia\VIRUS-2355867-0003.png,Viral Pneumonia,2,optimization
+810,processed_dataset\validation\viral_pneumonia\VIRUS-2365050-0002.png,Viral Pneumonia,2,optimization
+811,processed_dataset\validation\viral_pneumonia\VIRUS-2365050-0003.png,Viral Pneumonia,2,post_hoc_holdout
+812,processed_dataset\validation\viral_pneumonia\VIRUS-2427242-0004.png,Viral Pneumonia,2,optimization
+813,processed_dataset\validation\viral_pneumonia\VIRUS-2427242-0005.png,Viral Pneumonia,2,optimization
+814,processed_dataset\validation\viral_pneumonia\VIRUS-2441003-0002.png,Viral Pneumonia,2,optimization
+815,processed_dataset\validation\viral_pneumonia\VIRUS-2442765-0002.png,Viral Pneumonia,2,post_hoc_holdout
+816,processed_dataset\validation\viral_pneumonia\VIRUS-2516070-0002.png,Viral Pneumonia,2,optimization
+817,processed_dataset\validation\viral_pneumonia\VIRUS-2543227-0002.png,Viral Pneumonia,2,optimization
+818,processed_dataset\validation\viral_pneumonia\VIRUS-2555244-0002.png,Viral Pneumonia,2,optimization
+819,processed_dataset\validation\viral_pneumonia\VIRUS-2570791-0001.png,Viral Pneumonia,2,optimization
+820,processed_dataset\validation\viral_pneumonia\VIRUS-2594737-0002.png,Viral Pneumonia,2,post_hoc_holdout
+821,processed_dataset\validation\viral_pneumonia\VIRUS-2603211-0001.png,Viral Pneumonia,2,optimization
+822,processed_dataset\validation\viral_pneumonia\VIRUS-274469-0002.png,Viral Pneumonia,2,post_hoc_holdout
+823,processed_dataset\validation\viral_pneumonia\VIRUS-2752177-0001.png,Viral Pneumonia,2,post_hoc_holdout
+824,processed_dataset\validation\viral_pneumonia\VIRUS-2752177-0002.png,Viral Pneumonia,2,post_hoc_holdout
+825,processed_dataset\validation\viral_pneumonia\VIRUS-2756379-0001.png,Viral Pneumonia,2,post_hoc_holdout
+826,processed_dataset\validation\viral_pneumonia\VIRUS-2756379-0002.png,Viral Pneumonia,2,optimization
+827,processed_dataset\validation\viral_pneumonia\VIRUS-2756379-0003.png,Viral Pneumonia,2,post_hoc_holdout
+828,processed_dataset\validation\viral_pneumonia\VIRUS-2800024-0002.png,Viral Pneumonia,2,post_hoc_holdout
+829,processed_dataset\validation\viral_pneumonia\VIRUS-2814755-0001.png,Viral Pneumonia,2,post_hoc_holdout
+830,processed_dataset\validation\viral_pneumonia\VIRUS-2814755-0002.png,Viral Pneumonia,2,post_hoc_holdout
+831,processed_dataset\validation\viral_pneumonia\VIRUS-2814755-0003.png,Viral Pneumonia,2,post_hoc_holdout
+832,processed_dataset\validation\viral_pneumonia\VIRUS-2814755-0004.png,Viral Pneumonia,2,optimization
+833,processed_dataset\validation\viral_pneumonia\VIRUS-2878937-0002.png,Viral Pneumonia,2,post_hoc_holdout
+834,processed_dataset\validation\viral_pneumonia\VIRUS-2947162-0001.png,Viral Pneumonia,2,optimization
+835,processed_dataset\validation\viral_pneumonia\VIRUS-2960250-0002.png,Viral Pneumonia,2,optimization
+836,processed_dataset\validation\viral_pneumonia\VIRUS-2964867-0002.png,Viral Pneumonia,2,optimization
+837,processed_dataset\validation\viral_pneumonia\VIRUS-3000214-0005.png,Viral Pneumonia,2,optimization
+838,processed_dataset\validation\viral_pneumonia\VIRUS-3098348-0001.png,Viral Pneumonia,2,post_hoc_holdout
+839,processed_dataset\validation\viral_pneumonia\VIRUS-3135895-0002.png,Viral Pneumonia,2,optimization
+840,processed_dataset\validation\viral_pneumonia\VIRUS-3135895-0003.png,Viral Pneumonia,2,post_hoc_holdout
+841,processed_dataset\validation\viral_pneumonia\VIRUS-3135895-0004.png,Viral Pneumonia,2,optimization
+842,processed_dataset\validation\viral_pneumonia\VIRUS-3135895-0005.png,Viral Pneumonia,2,optimization
+843,processed_dataset\validation\viral_pneumonia\VIRUS-3135895-0006.png,Viral Pneumonia,2,post_hoc_holdout
+844,processed_dataset\validation\viral_pneumonia\VIRUS-3189597-0001.png,Viral Pneumonia,2,optimization
+845,processed_dataset\validation\viral_pneumonia\VIRUS-3194796-0003.png,Viral Pneumonia,2,optimization
+846,processed_dataset\validation\viral_pneumonia\VIRUS-3232588-0002.png,Viral Pneumonia,2,post_hoc_holdout
+847,processed_dataset\validation\viral_pneumonia\VIRUS-3294243-0004.png,Viral Pneumonia,2,post_hoc_holdout
+848,processed_dataset\validation\viral_pneumonia\VIRUS-3303372-0002.png,Viral Pneumonia,2,optimization
+849,processed_dataset\validation\viral_pneumonia\VIRUS-3333789-0001.png,Viral Pneumonia,2,optimization
+850,processed_dataset\validation\viral_pneumonia\VIRUS-3361977-0002.png,Viral Pneumonia,2,post_hoc_holdout
+851,processed_dataset\validation\viral_pneumonia\VIRUS-3532677-0001.png,Viral Pneumonia,2,post_hoc_holdout
+852,processed_dataset\validation\viral_pneumonia\VIRUS-3581194-0003.png,Viral Pneumonia,2,post_hoc_holdout
+853,processed_dataset\validation\viral_pneumonia\VIRUS-3613917-0002.png,Viral Pneumonia,2,optimization
+854,processed_dataset\validation\viral_pneumonia\VIRUS-364560-0002.png,Viral Pneumonia,2,optimization
+855,processed_dataset\validation\viral_pneumonia\VIRUS-3686166-0001.png,Viral Pneumonia,2,post_hoc_holdout
+856,processed_dataset\validation\viral_pneumonia\VIRUS-3696109-0002.png,Viral Pneumonia,2,post_hoc_holdout
+857,processed_dataset\validation\viral_pneumonia\VIRUS-37006-0003.png,Viral Pneumonia,2,post_hoc_holdout
+858,processed_dataset\validation\viral_pneumonia\VIRUS-3705661-0006.png,Viral Pneumonia,2,post_hoc_holdout
+859,processed_dataset\validation\viral_pneumonia\VIRUS-3718841-0002.png,Viral Pneumonia,2,post_hoc_holdout
+860,processed_dataset\validation\viral_pneumonia\VIRUS-3732874-0001.png,Viral Pneumonia,2,optimization
+861,processed_dataset\validation\viral_pneumonia\VIRUS-385176-0006.png,Viral Pneumonia,2,post_hoc_holdout
+862,processed_dataset\validation\viral_pneumonia\VIRUS-385176-0007.png,Viral Pneumonia,2,optimization
+863,processed_dataset\validation\viral_pneumonia\VIRUS-385176-0008.png,Viral Pneumonia,2,optimization
+864,processed_dataset\validation\viral_pneumonia\VIRUS-385176-0009.png,Viral Pneumonia,2,optimization
+865,processed_dataset\validation\viral_pneumonia\VIRUS-385176-0010.png,Viral Pneumonia,2,optimization
+866,processed_dataset\validation\viral_pneumonia\VIRUS-3887361-0002.png,Viral Pneumonia,2,optimization
+867,processed_dataset\validation\viral_pneumonia\VIRUS-3887361-0003.png,Viral Pneumonia,2,post_hoc_holdout
+868,processed_dataset\validation\viral_pneumonia\VIRUS-3896078-0001.png,Viral Pneumonia,2,post_hoc_holdout
+869,processed_dataset\validation\viral_pneumonia\VIRUS-3896078-0002.png,Viral Pneumonia,2,post_hoc_holdout
+870,processed_dataset\validation\viral_pneumonia\VIRUS-408626-0001.png,Viral Pneumonia,2,post_hoc_holdout
+871,processed_dataset\validation\viral_pneumonia\VIRUS-4138604-0002.png,Viral Pneumonia,2,post_hoc_holdout
+872,processed_dataset\validation\viral_pneumonia\VIRUS-417263-0006.png,Viral Pneumonia,2,post_hoc_holdout
+873,processed_dataset\validation\viral_pneumonia\VIRUS-417263-0007.png,Viral Pneumonia,2,post_hoc_holdout
+874,processed_dataset\validation\viral_pneumonia\VIRUS-4271267-0002.png,Viral Pneumonia,2,optimization
+875,processed_dataset\validation\viral_pneumonia\VIRUS-4360178-0003.png,Viral Pneumonia,2,post_hoc_holdout
+876,processed_dataset\validation\viral_pneumonia\VIRUS-4415075-0002.png,Viral Pneumonia,2,optimization
+877,processed_dataset\validation\viral_pneumonia\VIRUS-444191-0002.png,Viral Pneumonia,2,optimization
+878,processed_dataset\validation\viral_pneumonia\VIRUS-4458048-0002.png,Viral Pneumonia,2,optimization
+879,processed_dataset\validation\viral_pneumonia\VIRUS-4462203-0006.png,Viral Pneumonia,2,optimization
+880,processed_dataset\validation\viral_pneumonia\VIRUS-4462203-0007.png,Viral Pneumonia,2,post_hoc_holdout
+881,processed_dataset\validation\viral_pneumonia\VIRUS-4462203-0008.png,Viral Pneumonia,2,post_hoc_holdout
+882,processed_dataset\validation\viral_pneumonia\VIRUS-4462203-0009.png,Viral Pneumonia,2,optimization
+883,processed_dataset\validation\viral_pneumonia\VIRUS-4462203-0010.png,Viral Pneumonia,2,post_hoc_holdout
+884,processed_dataset\validation\viral_pneumonia\VIRUS-4462203-0011.png,Viral Pneumonia,2,post_hoc_holdout
+885,processed_dataset\validation\viral_pneumonia\VIRUS-4462203-0012.png,Viral Pneumonia,2,optimization
+886,processed_dataset\validation\viral_pneumonia\VIRUS-4590061-0006.png,Viral Pneumonia,2,optimization
+887,processed_dataset\validation\viral_pneumonia\VIRUS-4774494-0001.png,Viral Pneumonia,2,optimization
+888,processed_dataset\validation\viral_pneumonia\VIRUS-4805974-0002.png,Viral Pneumonia,2,post_hoc_holdout
+889,processed_dataset\validation\viral_pneumonia\VIRUS-4805974-0003.png,Viral Pneumonia,2,post_hoc_holdout
+890,processed_dataset\validation\viral_pneumonia\VIRUS-4979525-0001.png,Viral Pneumonia,2,optimization
+891,processed_dataset\validation\viral_pneumonia\VIRUS-5044617-0003.png,Viral Pneumonia,2,optimization
+892,processed_dataset\validation\viral_pneumonia\VIRUS-5051946-0001.png,Viral Pneumonia,2,post_hoc_holdout
+893,processed_dataset\validation\viral_pneumonia\VIRUS-5051946-0002.png,Viral Pneumonia,2,optimization
+894,processed_dataset\validation\viral_pneumonia\VIRUS-5051946-0003.png,Viral Pneumonia,2,optimization
+895,processed_dataset\validation\viral_pneumonia\VIRUS-5073353-0001.png,Viral Pneumonia,2,post_hoc_holdout
+896,processed_dataset\validation\viral_pneumonia\VIRUS-5152728-0002.png,Viral Pneumonia,2,optimization
+897,processed_dataset\validation\viral_pneumonia\VIRUS-5215130-0002.png,Viral Pneumonia,2,optimization
+898,processed_dataset\validation\viral_pneumonia\VIRUS-5221323-0004.png,Viral Pneumonia,2,post_hoc_holdout
+899,processed_dataset\validation\viral_pneumonia\VIRUS-5230712-0003.png,Viral Pneumonia,2,post_hoc_holdout
+900,processed_dataset\validation\viral_pneumonia\VIRUS-525517-0002.png,Viral Pneumonia,2,optimization
+901,processed_dataset\validation\viral_pneumonia\VIRUS-525517-0003.png,Viral Pneumonia,2,optimization
+902,processed_dataset\validation\viral_pneumonia\VIRUS-5257922-0001.png,Viral Pneumonia,2,optimization
+903,processed_dataset\validation\viral_pneumonia\VIRUS-5315109-0002.png,Viral Pneumonia,2,post_hoc_holdout
+904,processed_dataset\validation\viral_pneumonia\VIRUS-5372503-0001.png,Viral Pneumonia,2,optimization
+905,processed_dataset\validation\viral_pneumonia\VIRUS-5423296-0003.png,Viral Pneumonia,2,optimization
+906,processed_dataset\validation\viral_pneumonia\VIRUS-5507616-0002.png,Viral Pneumonia,2,optimization
+907,processed_dataset\validation\viral_pneumonia\VIRUS-5556232-0002.png,Viral Pneumonia,2,optimization
+908,processed_dataset\validation\viral_pneumonia\VIRUS-5556232-0003.png,Viral Pneumonia,2,optimization
+909,processed_dataset\validation\viral_pneumonia\VIRUS-5608291-0006.png,Viral Pneumonia,2,post_hoc_holdout
+910,processed_dataset\validation\viral_pneumonia\VIRUS-5697400-0002.png,Viral Pneumonia,2,post_hoc_holdout
+911,processed_dataset\validation\viral_pneumonia\VIRUS-5697400-0003.png,Viral Pneumonia,2,optimization
+912,processed_dataset\validation\viral_pneumonia\VIRUS-5697400-0004.png,Viral Pneumonia,2,optimization
+913,processed_dataset\validation\viral_pneumonia\VIRUS-5702325-0002.png,Viral Pneumonia,2,optimization
+914,processed_dataset\validation\viral_pneumonia\VIRUS-5712388-0001.png,Viral Pneumonia,2,optimization
+915,processed_dataset\validation\viral_pneumonia\VIRUS-5819110-0002.png,Viral Pneumonia,2,post_hoc_holdout
+916,processed_dataset\validation\viral_pneumonia\VIRUS-5882850-0002.png,Viral Pneumonia,2,optimization
+917,processed_dataset\validation\viral_pneumonia\VIRUS-5887222-0002.png,Viral Pneumonia,2,optimization
+918,processed_dataset\validation\viral_pneumonia\VIRUS-5923071-0001.png,Viral Pneumonia,2,optimization
+919,processed_dataset\validation\viral_pneumonia\VIRUS-5965088-0005.png,Viral Pneumonia,2,optimization
+920,processed_dataset\validation\viral_pneumonia\VIRUS-5967874-0003.png,Viral Pneumonia,2,optimization
+921,processed_dataset\validation\viral_pneumonia\VIRUS-5973423-0004.png,Viral Pneumonia,2,post_hoc_holdout
+922,processed_dataset\validation\viral_pneumonia\VIRUS-6058425-0001.png,Viral Pneumonia,2,post_hoc_holdout
+923,processed_dataset\validation\viral_pneumonia\VIRUS-6092159-0001.png,Viral Pneumonia,2,optimization
+924,processed_dataset\validation\viral_pneumonia\VIRUS-614452-0001.png,Viral Pneumonia,2,post_hoc_holdout
+925,processed_dataset\validation\viral_pneumonia\VIRUS-6162615-0003.png,Viral Pneumonia,2,optimization
+926,processed_dataset\validation\viral_pneumonia\VIRUS-6208839-0001.png,Viral Pneumonia,2,post_hoc_holdout
+927,processed_dataset\validation\viral_pneumonia\VIRUS-6210566-0002.png,Viral Pneumonia,2,optimization
+928,processed_dataset\validation\viral_pneumonia\VIRUS-6275436-0002.png,Viral Pneumonia,2,post_hoc_holdout
+929,processed_dataset\validation\viral_pneumonia\VIRUS-6280838-0007.png,Viral Pneumonia,2,optimization
+930,processed_dataset\validation\viral_pneumonia\VIRUS-6320550-0001.png,Viral Pneumonia,2,optimization
+931,processed_dataset\validation\viral_pneumonia\VIRUS-6363370-0001.png,Viral Pneumonia,2,optimization
+932,processed_dataset\validation\viral_pneumonia\VIRUS-6376704-0001.png,Viral Pneumonia,2,post_hoc_holdout
+933,processed_dataset\validation\viral_pneumonia\VIRUS-6376704-0002.png,Viral Pneumonia,2,optimization
+934,processed_dataset\validation\viral_pneumonia\VIRUS-6461260-0002.png,Viral Pneumonia,2,optimization
+935,processed_dataset\validation\viral_pneumonia\VIRUS-6482193-0005.png,Viral Pneumonia,2,optimization
+936,processed_dataset\validation\viral_pneumonia\VIRUS-649767-0002.png,Viral Pneumonia,2,optimization
+937,processed_dataset\validation\viral_pneumonia\VIRUS-6519345-0002.png,Viral Pneumonia,2,post_hoc_holdout
+938,processed_dataset\validation\viral_pneumonia\VIRUS-6550250-0001.png,Viral Pneumonia,2,optimization
+939,processed_dataset\validation\viral_pneumonia\VIRUS-6550250-0002.png,Viral Pneumonia,2,optimization
+940,processed_dataset\validation\viral_pneumonia\VIRUS-6590264-0003.png,Viral Pneumonia,2,optimization
+941,processed_dataset\validation\viral_pneumonia\VIRUS-6590615-0001.png,Viral Pneumonia,2,optimization
+942,processed_dataset\validation\viral_pneumonia\VIRUS-666371-0002.png,Viral Pneumonia,2,optimization
+943,processed_dataset\validation\viral_pneumonia\VIRUS-6666172-0001.png,Viral Pneumonia,2,post_hoc_holdout
+944,processed_dataset\validation\viral_pneumonia\VIRUS-6669017-0002.png,Viral Pneumonia,2,optimization
+945,processed_dataset\validation\viral_pneumonia\VIRUS-6680087-0002.png,Viral Pneumonia,2,optimization
+946,processed_dataset\validation\viral_pneumonia\VIRUS-6680938-0004.png,Viral Pneumonia,2,optimization
+947,processed_dataset\validation\viral_pneumonia\VIRUS-6747108-0002.png,Viral Pneumonia,2,post_hoc_holdout
+948,processed_dataset\validation\viral_pneumonia\VIRUS-6791804-0003.png,Viral Pneumonia,2,optimization
+949,processed_dataset\validation\viral_pneumonia\VIRUS-6835737-0001.png,Viral Pneumonia,2,optimization
+950,processed_dataset\validation\viral_pneumonia\VIRUS-6871944-0001.png,Viral Pneumonia,2,optimization
+951,processed_dataset\validation\viral_pneumonia\VIRUS-6932881-0002.png,Viral Pneumonia,2,optimization
+952,processed_dataset\validation\viral_pneumonia\VIRUS-6991447-0002.png,Viral Pneumonia,2,optimization
+953,processed_dataset\validation\viral_pneumonia\VIRUS-7007308-0002.png,Viral Pneumonia,2,optimization
+954,processed_dataset\validation\viral_pneumonia\VIRUS-7022864-0006.png,Viral Pneumonia,2,optimization
+955,processed_dataset\validation\viral_pneumonia\VIRUS-7135723-0003.png,Viral Pneumonia,2,post_hoc_holdout
+956,processed_dataset\validation\viral_pneumonia\VIRUS-7139008-0001.png,Viral Pneumonia,2,post_hoc_holdout
+957,processed_dataset\validation\viral_pneumonia\VIRUS-7150503-0002.png,Viral Pneumonia,2,optimization
+958,processed_dataset\validation\viral_pneumonia\VIRUS-7343289-0001.png,Viral Pneumonia,2,optimization
+959,processed_dataset\validation\viral_pneumonia\VIRUS-7362515-0001.png,Viral Pneumonia,2,optimization
+960,processed_dataset\validation\viral_pneumonia\VIRUS-7363826-0002.png,Viral Pneumonia,2,post_hoc_holdout
+961,processed_dataset\validation\viral_pneumonia\VIRUS-7413193-0001.png,Viral Pneumonia,2,post_hoc_holdout
+962,processed_dataset\validation\viral_pneumonia\VIRUS-7413193-0002.png,Viral Pneumonia,2,optimization
+963,processed_dataset\validation\viral_pneumonia\VIRUS-7418831-0008.png,Viral Pneumonia,2,optimization
+964,processed_dataset\validation\viral_pneumonia\VIRUS-7430292-0005.png,Viral Pneumonia,2,optimization
+965,processed_dataset\validation\viral_pneumonia\VIRUS-743788-0004.png,Viral Pneumonia,2,optimization
+966,processed_dataset\validation\viral_pneumonia\VIRUS-7450111-0001.png,Viral Pneumonia,2,optimization
+967,processed_dataset\validation\viral_pneumonia\VIRUS-745183-0002.png,Viral Pneumonia,2,optimization
+968,processed_dataset\validation\viral_pneumonia\VIRUS-7473258-0001.png,Viral Pneumonia,2,post_hoc_holdout
+969,processed_dataset\validation\viral_pneumonia\VIRUS-7473258-0002.png,Viral Pneumonia,2,post_hoc_holdout
+970,processed_dataset\validation\viral_pneumonia\VIRUS-7533287-0002.png,Viral Pneumonia,2,optimization
+971,processed_dataset\validation\viral_pneumonia\VIRUS-7559609-0002.png,Viral Pneumonia,2,post_hoc_holdout
+972,processed_dataset\validation\viral_pneumonia\VIRUS-7603659-0001.png,Viral Pneumonia,2,post_hoc_holdout
+973,processed_dataset\validation\viral_pneumonia\VIRUS-7611162-0001.png,Viral Pneumonia,2,post_hoc_holdout
+974,processed_dataset\validation\viral_pneumonia\VIRUS-7682235-0002.png,Viral Pneumonia,2,optimization
+975,processed_dataset\validation\viral_pneumonia\VIRUS-7710693-0001.png,Viral Pneumonia,2,optimization
+976,processed_dataset\validation\viral_pneumonia\VIRUS-7792467-0002.png,Viral Pneumonia,2,post_hoc_holdout
+977,processed_dataset\validation\viral_pneumonia\VIRUS-7795904-0001.png,Viral Pneumonia,2,optimization
+978,processed_dataset\validation\viral_pneumonia\VIRUS-789029-0001.png,Viral Pneumonia,2,post_hoc_holdout
+979,processed_dataset\validation\viral_pneumonia\VIRUS-7908791-0002.png,Viral Pneumonia,2,optimization
+980,processed_dataset\validation\viral_pneumonia\VIRUS-7933423-0002.png,Viral Pneumonia,2,post_hoc_holdout
+981,processed_dataset\validation\viral_pneumonia\VIRUS-7933423-0003.png,Viral Pneumonia,2,post_hoc_holdout
+982,processed_dataset\validation\viral_pneumonia\VIRUS-7942103-0008.png,Viral Pneumonia,2,post_hoc_holdout
+983,processed_dataset\validation\viral_pneumonia\VIRUS-7952682-0001.png,Viral Pneumonia,2,optimization
+984,processed_dataset\validation\viral_pneumonia\VIRUS-8047963-0007.png,Viral Pneumonia,2,post_hoc_holdout
+985,processed_dataset\validation\viral_pneumonia\VIRUS-8062954-0001.png,Viral Pneumonia,2,optimization
+986,processed_dataset\validation\viral_pneumonia\VIRUS-8086569-0001.png,Viral Pneumonia,2,optimization
+987,processed_dataset\validation\viral_pneumonia\VIRUS-8161653-0002.png,Viral Pneumonia,2,optimization
+988,processed_dataset\validation\viral_pneumonia\VIRUS-8175587-0002.png,Viral Pneumonia,2,optimization
+989,processed_dataset\validation\viral_pneumonia\VIRUS-8200369-0001.png,Viral Pneumonia,2,optimization
+990,processed_dataset\validation\viral_pneumonia\VIRUS-8231687-0001.png,Viral Pneumonia,2,optimization
+991,processed_dataset\validation\viral_pneumonia\VIRUS-8276936-0002.png,Viral Pneumonia,2,optimization
+992,processed_dataset\validation\viral_pneumonia\VIRUS-8276936-0003.png,Viral Pneumonia,2,post_hoc_holdout
+993,processed_dataset\validation\viral_pneumonia\VIRUS-8276936-0004.png,Viral Pneumonia,2,post_hoc_holdout
+994,processed_dataset\validation\viral_pneumonia\VIRUS-8324394-0010.png,Viral Pneumonia,2,optimization
+995,processed_dataset\validation\viral_pneumonia\VIRUS-8365091-0001.png,Viral Pneumonia,2,optimization
+996,processed_dataset\validation\viral_pneumonia\VIRUS-8403601-0002.png,Viral Pneumonia,2,optimization
+997,processed_dataset\validation\viral_pneumonia\VIRUS-8451938-0002.png,Viral Pneumonia,2,optimization
+998,processed_dataset\validation\viral_pneumonia\VIRUS-8462046-0004.png,Viral Pneumonia,2,optimization
+999,processed_dataset\validation\viral_pneumonia\VIRUS-8478954-0002.png,Viral Pneumonia,2,post_hoc_holdout
+1000,processed_dataset\validation\viral_pneumonia\VIRUS-8488185-0005.png,Viral Pneumonia,2,optimization
+1001,processed_dataset\validation\viral_pneumonia\VIRUS-8498464-0002.png,Viral Pneumonia,2,optimization
+1002,processed_dataset\validation\viral_pneumonia\VIRUS-8512880-0002.png,Viral Pneumonia,2,post_hoc_holdout
+1003,processed_dataset\validation\viral_pneumonia\VIRUS-8550080-0001.png,Viral Pneumonia,2,post_hoc_holdout
+1004,processed_dataset\validation\viral_pneumonia\VIRUS-866933-0001.png,Viral Pneumonia,2,optimization
+1005,processed_dataset\validation\viral_pneumonia\VIRUS-8688218-0002.png,Viral Pneumonia,2,optimization
+1006,processed_dataset\validation\viral_pneumonia\VIRUS-8688218-0003.png,Viral Pneumonia,2,post_hoc_holdout
+1007,processed_dataset\validation\viral_pneumonia\VIRUS-8718799-0002.png,Viral Pneumonia,2,optimization
+1008,processed_dataset\validation\viral_pneumonia\VIRUS-873293-0002.png,Viral Pneumonia,2,post_hoc_holdout
+1009,processed_dataset\validation\viral_pneumonia\VIRUS-873293-0003.png,Viral Pneumonia,2,optimization
+1010,processed_dataset\validation\viral_pneumonia\VIRUS-8775213-0001.png,Viral Pneumonia,2,post_hoc_holdout
+1011,processed_dataset\validation\viral_pneumonia\VIRUS-8797622-0002.png,Viral Pneumonia,2,optimization
+1012,processed_dataset\validation\viral_pneumonia\VIRUS-8806791-0002.png,Viral Pneumonia,2,post_hoc_holdout
+1013,processed_dataset\validation\viral_pneumonia\VIRUS-8833130-0001.png,Viral Pneumonia,2,post_hoc_holdout
+1014,processed_dataset\validation\viral_pneumonia\VIRUS-886684-0002.png,Viral Pneumonia,2,optimization
+1015,processed_dataset\validation\viral_pneumonia\VIRUS-8888277-0001.png,Viral Pneumonia,2,optimization
+1016,processed_dataset\validation\viral_pneumonia\VIRUS-894333-0004.png,Viral Pneumonia,2,post_hoc_holdout
+1017,processed_dataset\validation\viral_pneumonia\VIRUS-8967096-0002.png,Viral Pneumonia,2,optimization
+1018,processed_dataset\validation\viral_pneumonia\VIRUS-8995112-0002.png,Viral Pneumonia,2,optimization
+1019,processed_dataset\validation\viral_pneumonia\VIRUS-9044474-0007.png,Viral Pneumonia,2,optimization
+1020,processed_dataset\validation\viral_pneumonia\VIRUS-9046262-0003.png,Viral Pneumonia,2,optimization
+1021,processed_dataset\validation\viral_pneumonia\VIRUS-9115368-0002.png,Viral Pneumonia,2,optimization
+1022,processed_dataset\validation\viral_pneumonia\VIRUS-9197445-0002.png,Viral Pneumonia,2,optimization
+1023,processed_dataset\validation\viral_pneumonia\VIRUS-9243857-0001.png,Viral Pneumonia,2,optimization
+1024,processed_dataset\validation\viral_pneumonia\VIRUS-9248466-0001.png,Viral Pneumonia,2,post_hoc_holdout
+1025,processed_dataset\validation\viral_pneumonia\VIRUS-9269035-0002.png,Viral Pneumonia,2,post_hoc_holdout
+1026,processed_dataset\validation\viral_pneumonia\VIRUS-927060-0001.png,Viral Pneumonia,2,optimization
+1027,processed_dataset\validation\viral_pneumonia\VIRUS-9361906-0001.png,Viral Pneumonia,2,optimization
+1028,processed_dataset\validation\viral_pneumonia\VIRUS-9361906-0002.png,Viral Pneumonia,2,post_hoc_holdout
+1029,processed_dataset\validation\viral_pneumonia\VIRUS-9361906-0003.png,Viral Pneumonia,2,post_hoc_holdout
+1030,processed_dataset\validation\viral_pneumonia\VIRUS-9361906-0004.png,Viral Pneumonia,2,post_hoc_holdout
+1031,processed_dataset\validation\viral_pneumonia\VIRUS-9361906-0005.png,Viral Pneumonia,2,optimization
+1032,processed_dataset\validation\viral_pneumonia\VIRUS-9361906-0006.png,Viral Pneumonia,2,post_hoc_holdout
+1033,processed_dataset\validation\viral_pneumonia\VIRUS-9361906-0007.png,Viral Pneumonia,2,post_hoc_holdout
+1034,processed_dataset\validation\viral_pneumonia\VIRUS-9361906-0008.png,Viral Pneumonia,2,optimization
+1035,processed_dataset\validation\viral_pneumonia\VIRUS-9361906-0009.png,Viral Pneumonia,2,optimization
+1036,processed_dataset\validation\viral_pneumonia\VIRUS-9364407-0003.png,Viral Pneumonia,2,post_hoc_holdout
+1037,processed_dataset\validation\viral_pneumonia\VIRUS-9514863-0004.png,Viral Pneumonia,2,post_hoc_holdout
+1038,processed_dataset\validation\viral_pneumonia\VIRUS-9550884-0003.png,Viral Pneumonia,2,optimization
+1039,processed_dataset\validation\viral_pneumonia\VIRUS-9561808-0002.png,Viral Pneumonia,2,post_hoc_holdout
+1040,processed_dataset\validation\viral_pneumonia\VIRUS-9561808-0003.png,Viral Pneumonia,2,optimization
+1041,processed_dataset\validation\viral_pneumonia\VIRUS-9594118-0002.png,Viral Pneumonia,2,optimization
+1042,processed_dataset\validation\viral_pneumonia\VIRUS-9597998-0007.png,Viral Pneumonia,2,post_hoc_holdout
+1043,processed_dataset\validation\viral_pneumonia\VIRUS-9737718-0001.png,Viral Pneumonia,2,optimization
+1044,processed_dataset\validation\viral_pneumonia\VIRUS-9867917-0002.png,Viral Pneumonia,2,optimization
+1045,processed_dataset\validation\viral_pneumonia\VIRUS-9922025-0002.png,Viral Pneumonia,2,optimization
+1046,processed_dataset\validation\viral_pneumonia\VIRUS-9934736-0003.png,Viral Pneumonia,2,post_hoc_holdout

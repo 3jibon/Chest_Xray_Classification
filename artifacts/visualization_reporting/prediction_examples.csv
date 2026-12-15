@@ -1,0 +1,7 @@
+Outcome,Validation index,Image,True class,Predicted class,Selected probability
+Correct,757,NORMAL-9387592-0001.png,Normal,Normal,0.9999304264615554
+Correct,119,BACTERIA-2964867-0001.png,Bacterial Pneumonia,Bacterial Pneumonia,0.9669808938813033
+Correct,1036,VIRUS-9364407-0003.png,Viral Pneumonia,Viral Pneumonia,0.9520940338940017
+Misclassified,53,BACTERIA-1502303-0001.png,Bacterial Pneumonia,Viral Pneumonia,0.9718096445887571
+Misclassified,961,VIRUS-7413193-0001.png,Viral Pneumonia,Bacterial Pneumonia,0.9320014983316375
+Misclassified,472,BACTERIA-9261663-0001.png,Bacterial Pneumonia,Normal,0.9508716895688271

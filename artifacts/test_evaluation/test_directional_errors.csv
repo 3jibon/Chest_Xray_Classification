@@ -1,0 +1,4 @@
+Error direction,Count
+Bacterial -> Viral,27
+Viral -> Bacterial,23
+Total cross-pneumonia errors,50

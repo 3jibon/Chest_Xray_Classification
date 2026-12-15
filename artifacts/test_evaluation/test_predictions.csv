@@ -1,0 +1,625 @@
+processed_path,source_path,patient_id,class_name,label_index,predicted_index,predicted_class,predicted_probability,correct
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1135262-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-1135262-0001.jpeg,1135262,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5945534134063852,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1135262-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-1135262-0002.jpeg,1135262,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5333340343501933,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1135262-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-1135262-0003.jpeg,1135262,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5516368630275655,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1135262-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-1135262-0004.jpeg,1135262,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.620269624724858,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1220485-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-1220485-0001.jpeg,1220485,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7378598899372287,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1351146-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-1351146-0001.jpeg,1351146,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7662254293484214,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1351146-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-1351146-0002.jpeg,1351146,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8012325434035925,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1351146-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-1351146-0003.jpeg,1351146,Bacterial Pneumonia,1,2,Viral Pneumonia,0.5278663199801307,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1351146-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-1351146-0004.jpeg,1351146,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6281520961735779,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1351146-0005.png,chest_xray\test\PNEUMONIA\BACTERIA-1351146-0005.jpeg,1351146,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7487903235085254,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1351146-0006.png,chest_xray\test\PNEUMONIA\BACTERIA-1351146-0006.jpeg,1351146,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8800702098788372,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1514320-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-1514320-0001.jpeg,1514320,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5122505984287664,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1514320-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-1514320-0002.jpeg,1514320,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.544715212168415,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1514320-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-1514320-0003.jpeg,1514320,Bacterial Pneumonia,1,2,Viral Pneumonia,0.6353710064965498,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1602272-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-1602272-0001.jpeg,1602272,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8652508932674025,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1602272-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-1602272-0002.jpeg,1602272,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6597952140539761,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1602272-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-1602272-0003.jpeg,1602272,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8435072136861645,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1602272-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-1602272-0004.jpeg,1602272,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.65237129583085,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1714895-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-1714895-0001.jpeg,1714895,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6629446240535875,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1714895-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-1714895-0002.jpeg,1714895,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6522821553713574,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1714895-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-1714895-0003.jpeg,1714895,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5837840073817574,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1768914-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-1768914-0001.jpeg,1768914,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.886882203622468,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1768914-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-1768914-0002.jpeg,1768914,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6793439295480858,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1768914-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-1768914-0003.jpeg,1768914,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6341437928725953,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1768914-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-1768914-0004.jpeg,1768914,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6070318742713349,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1768914-0005.png,chest_xray\test\PNEUMONIA\BACTERIA-1768914-0005.jpeg,1768914,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6900316906318302,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-1768914-0006.png,chest_xray\test\PNEUMONIA\BACTERIA-1768914-0006.jpeg,1768914,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6464305271195432,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-2034017-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-2034017-0001.jpeg,2034017,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7690044186835159,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-2034017-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-2034017-0002.jpeg,2034017,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8362069421617737,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-2034017-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-2034017-0003.jpeg,2034017,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.820602061404467,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-2034017-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-2034017-0004.jpeg,2034017,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8311330464504318,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-2034017-0005.png,chest_xray\test\PNEUMONIA\BACTERIA-2034017-0005.jpeg,2034017,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8212807188509736,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-2034017-0006.png,chest_xray\test\PNEUMONIA\BACTERIA-2034017-0006.jpeg,2034017,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5754917774349001,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-2131702-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-2131702-0001.jpeg,2131702,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5663671437266754,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-2131702-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-2131702-0002.jpeg,2131702,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6002641910107215,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-2131702-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-2131702-0003.jpeg,2131702,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7923010299916005,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-227418-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-227418-0001.jpeg,227418,Bacterial Pneumonia,1,2,Viral Pneumonia,0.5367263033425856,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-227418-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-227418-0002.jpeg,227418,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6576588426020364,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-227418-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-227418-0003.jpeg,227418,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.48779616168715567,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-227418-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-227418-0004.jpeg,227418,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6764060272761525,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-2429208-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-2429208-0001.jpeg,2429208,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8573377755077486,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-2429208-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-2429208-0002.jpeg,2429208,Bacterial Pneumonia,1,2,Viral Pneumonia,0.613212343629098,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-2429208-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-2429208-0003.jpeg,2429208,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7859094923003711,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-2772694-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-2772694-0001.jpeg,2772694,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6406046326932635,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-2772694-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-2772694-0002.jpeg,2772694,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6079286409134607,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3060399-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-3060399-0001.jpeg,3060399,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7620019324978097,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3060399-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-3060399-0002.jpeg,3060399,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6758911608202288,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3060399-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-3060399-0003.jpeg,3060399,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8225825684121603,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3060399-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-3060399-0004.jpeg,3060399,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.866587427024276,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3105669-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-3105669-0001.jpeg,3105669,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8834415508781028,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3105669-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-3105669-0002.jpeg,3105669,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6448457486280933,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3105669-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-3105669-0003.jpeg,3105669,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7453754454331615,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3105669-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-3105669-0004.jpeg,3105669,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6255862836772353,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3105669-0005.png,chest_xray\test\PNEUMONIA\BACTERIA-3105669-0005.jpeg,3105669,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6937008287938534,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3127602-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-3127602-0001.jpeg,3127602,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.874505646252651,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3127602-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-3127602-0002.jpeg,3127602,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.69362551479917,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3436159-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-3436159-0001.jpeg,3436159,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7242373203875815,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3436159-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-3436159-0002.jpeg,3436159,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7722979891900623,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3436159-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-3436159-0003.jpeg,3436159,Bacterial Pneumonia,1,2,Viral Pneumonia,0.5704228434615477,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3865791-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-3865791-0001.jpeg,3865791,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.9377018129216694,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3865791-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-3865791-0002.jpeg,3865791,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.9026490710235758,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3865791-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-3865791-0003.jpeg,3865791,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8938684215983049,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3865791-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-3865791-0004.jpeg,3865791,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.9171128210276791,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3865791-0005.png,chest_xray\test\PNEUMONIA\BACTERIA-3865791-0005.jpeg,3865791,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8858268714694464,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3961172-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-3961172-0001.jpeg,3961172,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8892851937937766,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3961172-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-3961172-0002.jpeg,3961172,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.4941978127798375,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3961172-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-3961172-0003.jpeg,3961172,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.682582143944483,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-3961172-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-3961172-0004.jpeg,3961172,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7435651264580498,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4006043-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-4006043-0001.jpeg,4006043,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8485321200834952,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4006043-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-4006043-0002.jpeg,4006043,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.9311850702529663,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4006043-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-4006043-0003.jpeg,4006043,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.665284852795982,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4059589-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-4059589-0001.jpeg,4059589,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7434679689946728,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4059589-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-4059589-0002.jpeg,4059589,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.9091405998770583,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4059589-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-4059589-0003.jpeg,4059589,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.9091405998770583,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4059589-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-4059589-0004.jpeg,4059589,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.41486912539050025,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-40699-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-40699-0001.jpeg,40699,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6354632198669737,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-40699-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-40699-0002.jpeg,40699,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8341290491263391,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4070745-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-4070745-0001.jpeg,4070745,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6264590437556601,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4130801-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-4130801-0001.jpeg,4130801,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5083216177923993,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4130801-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-4130801-0002.jpeg,4130801,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5211264837638148,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4130801-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-4130801-0003.jpeg,4130801,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5287834969961768,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4161430-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-4161430-0001.jpeg,4161430,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8383262615963404,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4161430-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-4161430-0002.jpeg,4161430,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8753452218513341,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4161430-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-4161430-0003.jpeg,4161430,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8833363311979181,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4167818-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-4167818-0001.jpeg,4167818,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.603351422519671,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4167818-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-4167818-0002.jpeg,4167818,Bacterial Pneumonia,1,2,Viral Pneumonia,0.5347152345435772,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4167818-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-4167818-0003.jpeg,4167818,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6831474184250608,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4269599-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-4269599-0001.jpeg,4269599,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7222943240464851,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4269599-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-4269599-0002.jpeg,4269599,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5542144082135477,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4269599-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-4269599-0003.jpeg,4269599,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8758781613494141,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4269599-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-4269599-0004.jpeg,4269599,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.900278104641113,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4269599-0005.png,chest_xray\test\PNEUMONIA\BACTERIA-4269599-0005.jpeg,4269599,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7725276871932192,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4269599-0006.png,chest_xray\test\PNEUMONIA\BACTERIA-4269599-0006.jpeg,4269599,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6022373556423976,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4269599-0007.png,chest_xray\test\PNEUMONIA\BACTERIA-4269599-0007.jpeg,4269599,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8601345094700431,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4269599-0008.png,chest_xray\test\PNEUMONIA\BACTERIA-4269599-0008.jpeg,4269599,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8241231515777024,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4269599-0009.png,chest_xray\test\PNEUMONIA\BACTERIA-4269599-0009.jpeg,4269599,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5021707514921824,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4322734-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-4322734-0001.jpeg,4322734,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.563311389319344,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4322734-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-4322734-0002.jpeg,4322734,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6541749378587204,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4345731-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-4345731-0001.jpeg,4345731,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7488494948152835,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4345731-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-4345731-0002.jpeg,4345731,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7474047454308185,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4345731-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-4345731-0003.jpeg,4345731,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7563578022788123,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4345731-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-4345731-0004.jpeg,4345731,Bacterial Pneumonia,1,2,Viral Pneumonia,0.39943636654127734,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-4376803-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-4376803-0001.jpeg,4376803,Bacterial Pneumonia,1,2,Viral Pneumonia,0.5520612135157998,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5141192-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-5141192-0001.jpeg,5141192,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8136905168262613,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5141192-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-5141192-0002.jpeg,5141192,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.712673073921175,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5141192-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-5141192-0003.jpeg,5141192,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.3164549747222407,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5155977-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-5155977-0001.jpeg,5155977,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7873269224026783,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5155977-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-5155977-0002.jpeg,5155977,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.9161111038910761,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5155977-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-5155977-0003.jpeg,5155977,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7416049409159478,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5155977-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-5155977-0004.jpeg,5155977,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8352296728359396,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5155977-0005.png,chest_xray\test\PNEUMONIA\BACTERIA-5155977-0005.jpeg,5155977,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7805318786358754,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-518323-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-518323-0001.jpeg,518323,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8900065715257133,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-518323-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-518323-0002.jpeg,518323,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.875488558929381,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-518323-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-518323-0003.jpeg,518323,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.761451519542617,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5240350-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-5240350-0001.jpeg,5240350,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6751167494173569,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5240350-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-5240350-0002.jpeg,5240350,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7505913388566985,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5240350-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-5240350-0003.jpeg,5240350,Bacterial Pneumonia,1,2,Viral Pneumonia,0.5067960808945747,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5240350-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-5240350-0004.jpeg,5240350,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.814185330836227,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5421131-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-5421131-0001.jpeg,5421131,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7241930540076534,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5421131-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-5421131-0002.jpeg,5421131,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6103405034832718,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5451280-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-5451280-0001.jpeg,5451280,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.532623780445678,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5451280-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-5451280-0002.jpeg,5451280,Bacterial Pneumonia,1,2,Viral Pneumonia,0.5899301790218499,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-545831-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-545831-0001.jpeg,545831,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7812502093147409,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5489623-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-5489623-0001.jpeg,5489623,Bacterial Pneumonia,1,0,Normal,0.7660741926435263,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5489623-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-5489623-0002.jpeg,5489623,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6407760546563835,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5489623-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-5489623-0003.jpeg,5489623,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6469609715456036,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5660566-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-5660566-0001.jpeg,5660566,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5309952594397523,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5660566-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-5660566-0002.jpeg,5660566,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5179690357370549,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5660566-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-5660566-0003.jpeg,5660566,Bacterial Pneumonia,1,2,Viral Pneumonia,0.4481429447361418,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5660566-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-5660566-0004.jpeg,5660566,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.666924031662939,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5660566-0005.png,chest_xray\test\PNEUMONIA\BACTERIA-5660566-0005.jpeg,5660566,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6891052605540802,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5660566-0006.png,chest_xray\test\PNEUMONIA\BACTERIA-5660566-0006.jpeg,5660566,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.9691063873777827,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5660566-0007.png,chest_xray\test\PNEUMONIA\BACTERIA-5660566-0007.jpeg,5660566,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7269511753916297,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5660566-0008.png,chest_xray\test\PNEUMONIA\BACTERIA-5660566-0008.jpeg,5660566,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.743046391367189,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5754167-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-5754167-0001.jpeg,5754167,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.4635783089838593,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5754167-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-5754167-0002.jpeg,5754167,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6570302993777124,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-5757955-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-5757955-0001.jpeg,5757955,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.41663212577501935,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6105615-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-6105615-0001.jpeg,6105615,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5442358554092022,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6105615-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-6105615-0002.jpeg,6105615,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8698206402832863,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6168941-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-6168941-0001.jpeg,6168941,Bacterial Pneumonia,1,2,Viral Pneumonia,0.660802235293355,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6168941-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-6168941-0002.jpeg,6168941,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6122389009828932,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6402155-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-6402155-0001.jpeg,6402155,Bacterial Pneumonia,1,2,Viral Pneumonia,0.5291094096934547,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6402155-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-6402155-0002.jpeg,6402155,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6488036138838771,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6402155-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-6402155-0003.jpeg,6402155,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.861816800406917,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6402155-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-6402155-0004.jpeg,6402155,Bacterial Pneumonia,1,2,Viral Pneumonia,0.5186243028750859,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6523466-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-6523466-0001.jpeg,6523466,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6127742085895871,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6523466-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-6523466-0002.jpeg,6523466,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7087554556278991,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6806075-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-6806075-0001.jpeg,6806075,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.928926625946314,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6806075-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-6806075-0002.jpeg,6806075,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6652218550336002,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6806075-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-6806075-0003.jpeg,6806075,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.9110985592732058,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6806075-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-6806075-0004.jpeg,6806075,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8805792287956714,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6806075-0005.png,chest_xray\test\PNEUMONIA\BACTERIA-6806075-0005.jpeg,6806075,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7576372946656229,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6833685-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-6833685-0001.jpeg,6833685,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7752476116636208,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6833685-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-6833685-0002.jpeg,6833685,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8179725014344221,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6833685-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-6833685-0003.jpeg,6833685,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5949619469023911,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6950003-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-6950003-0001.jpeg,6950003,Bacterial Pneumonia,1,2,Viral Pneumonia,0.5253143111864725,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6950003-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-6950003-0002.jpeg,6950003,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5898066052268933,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6950003-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-6950003-0003.jpeg,6950003,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8487991559670154,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6950003-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-6950003-0004.jpeg,6950003,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6223115341090784,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6950003-0005.png,chest_xray\test\PNEUMONIA\BACTERIA-6950003-0005.jpeg,6950003,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6607728182624628,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6950003-0006.png,chest_xray\test\PNEUMONIA\BACTERIA-6950003-0006.jpeg,6950003,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6870546351284268,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6950003-0007.png,chest_xray\test\PNEUMONIA\BACTERIA-6950003-0007.jpeg,6950003,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8401973254902874,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-6987875-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-6987875-0001.jpeg,6987875,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.9059712004894058,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-7051071-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-7051071-0001.jpeg,7051071,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7564955734661877,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-7051071-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-7051071-0002.jpeg,7051071,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6519379789167318,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-7098043-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-7098043-0001.jpeg,7098043,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.719197528973603,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-7136666-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-7136666-0001.jpeg,7136666,Bacterial Pneumonia,1,2,Viral Pneumonia,0.6938149156933826,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-7257218-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-7257218-0001.jpeg,7257218,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5108266322729326,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-7257218-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-7257218-0002.jpeg,7257218,Bacterial Pneumonia,1,2,Viral Pneumonia,0.513145653902466,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-7257218-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-7257218-0003.jpeg,7257218,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5534652122948817,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-7257218-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-7257218-0004.jpeg,7257218,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8411339179726736,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-7257218-0005.png,chest_xray\test\PNEUMONIA\BACTERIA-7257218-0005.jpeg,7257218,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8398749676588144,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-7346761-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-7346761-0001.jpeg,7346761,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6281248525334331,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-7720431-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-7720431-0001.jpeg,7720431,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5221178813663888,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-7720431-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-7720431-0002.jpeg,7720431,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6153127746394932,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-7720431-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-7720431-0003.jpeg,7720431,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.765895690162436,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-7720431-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-7720431-0004.jpeg,7720431,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.521896363924867,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8046863-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-8046863-0001.jpeg,8046863,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8253976986127224,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8046863-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-8046863-0002.jpeg,8046863,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8894817411270572,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8190872-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-8190872-0001.jpeg,8190872,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8691911683185479,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8190872-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-8190872-0002.jpeg,8190872,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8255799696095425,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8190872-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-8190872-0003.jpeg,8190872,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7122038535089033,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8190872-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-8190872-0004.jpeg,8190872,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8186071609572527,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8190872-0005.png,chest_xray\test\PNEUMONIA\BACTERIA-8190872-0005.jpeg,8190872,Bacterial Pneumonia,1,2,Viral Pneumonia,0.5371605071138756,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-821920-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-821920-0001.jpeg,821920,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.598222077264278,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-821920-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-821920-0002.jpeg,821920,Bacterial Pneumonia,1,2,Viral Pneumonia,0.48883646627384375,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8285922-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-8285922-0001.jpeg,8285922,Bacterial Pneumonia,1,2,Viral Pneumonia,0.4978112242844107,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8285922-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-8285922-0002.jpeg,8285922,Bacterial Pneumonia,1,2,Viral Pneumonia,0.7886424194766867,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8285922-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-8285922-0003.jpeg,8285922,Bacterial Pneumonia,1,2,Viral Pneumonia,0.4875157874223173,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8285922-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-8285922-0004.jpeg,8285922,Bacterial Pneumonia,1,2,Viral Pneumonia,0.5858447500803654,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8285922-0005.png,chest_xray\test\PNEUMONIA\BACTERIA-8285922-0005.jpeg,8285922,Bacterial Pneumonia,1,2,Viral Pneumonia,0.5858447962266178,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-840611-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-840611-0001.jpeg,840611,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6857228957474921,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-840611-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-840611-0002.jpeg,840611,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8729098656867846,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-840611-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-840611-0003.jpeg,840611,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8404274510975073,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-840611-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-840611-0004.jpeg,840611,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7511525102340331,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-840611-0005.png,chest_xray\test\PNEUMONIA\BACTERIA-840611-0005.jpeg,840611,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6884014418412847,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-846757-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-846757-0001.jpeg,846757,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8406274376062461,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-846757-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-846757-0002.jpeg,846757,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7666596860727506,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8563288-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-8563288-0001.jpeg,8563288,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7992337728364081,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8837254-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-8837254-0001.jpeg,8837254,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.9080682477054468,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8846908-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-8846908-0001.jpeg,8846908,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8643066533684363,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8846908-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-8846908-0002.jpeg,8846908,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.9214377720652979,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8846908-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-8846908-0003.jpeg,8846908,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6676983601773372,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8983865-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-8983865-0001.jpeg,8983865,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8765125180827156,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8983865-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-8983865-0002.jpeg,8983865,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8582587219146138,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8983865-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-8983865-0003.jpeg,8983865,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7221445618910818,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8983865-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-8983865-0004.jpeg,8983865,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.9352212786327255,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-8983865-0005.png,chest_xray\test\PNEUMONIA\BACTERIA-8983865-0005.jpeg,8983865,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8350033940825081,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9050379-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-9050379-0001.jpeg,9050379,Bacterial Pneumonia,1,2,Viral Pneumonia,0.6666824279556656,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9060950-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-9060950-0001.jpeg,9060950,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7929179607590678,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9060950-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-9060950-0002.jpeg,9060950,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.3704196299324249,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9156003-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-9156003-0001.jpeg,9156003,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5561815535715727,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9156003-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-9156003-0002.jpeg,9156003,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6553885431738686,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9156003-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-9156003-0003.jpeg,9156003,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6376658328465484,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9156003-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-9156003-0004.jpeg,9156003,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.710116211071713,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9156003-0005.png,chest_xray\test\PNEUMONIA\BACTERIA-9156003-0005.jpeg,9156003,Bacterial Pneumonia,1,2,Viral Pneumonia,0.642377099125273,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9182718-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-9182718-0001.jpeg,9182718,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7518819114543853,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9242636-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-9242636-0001.jpeg,9242636,Bacterial Pneumonia,1,0,Normal,0.930967504470866,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9242636-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-9242636-0002.jpeg,9242636,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8871299175538817,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9242636-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-9242636-0003.jpeg,9242636,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8955886522351343,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9242636-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-9242636-0004.jpeg,9242636,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8736429599602087,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9242636-0005.png,chest_xray\test\PNEUMONIA\BACTERIA-9242636-0005.jpeg,9242636,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8433942415622714,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9242636-0006.png,chest_xray\test\PNEUMONIA\BACTERIA-9242636-0006.jpeg,9242636,Bacterial Pneumonia,1,0,Normal,0.5680355203932317,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-932292-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-932292-0001.jpeg,932292,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6095216541536028,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-932292-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-932292-0002.jpeg,932292,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8434617659145688,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-932292-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-932292-0003.jpeg,932292,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7246831984522808,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9364007-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-9364007-0001.jpeg,9364007,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5221741107800016,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9364007-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-9364007-0002.jpeg,9364007,Bacterial Pneumonia,1,2,Viral Pneumonia,0.6297485997995644,False
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9364007-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-9364007-0003.jpeg,9364007,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.39217151009951273,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-949117-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-949117-0001.jpeg,949117,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7788036348863111,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9503383-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-9503383-0001.jpeg,9503383,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.7558081179800802,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9673743-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-9673743-0001.jpeg,9673743,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.9206421208650118,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9673743-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-9673743-0002.jpeg,9673743,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.9496634158012103,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9673743-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-9673743-0003.jpeg,9673743,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8388511501722122,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9764136-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-9764136-0001.jpeg,9764136,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5677710292626191,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9857270-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-9857270-0001.jpeg,9857270,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.6969749864988275,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9857270-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-9857270-0002.jpeg,9857270,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8247063094392195,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9857270-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-9857270-0003.jpeg,9857270,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.5982790270928251,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9857270-0004.png,chest_xray\test\PNEUMONIA\BACTERIA-9857270-0004.jpeg,9857270,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.40253838109587775,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9913238-0001.png,chest_xray\test\PNEUMONIA\BACTERIA-9913238-0001.jpeg,9913238,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.8312353731737293,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9913238-0002.png,chest_xray\test\PNEUMONIA\BACTERIA-9913238-0002.jpeg,9913238,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.9173238271739806,True
+processed_dataset\test\bacterial_pneumonia\BACTERIA-9913238-0003.png,chest_xray\test\PNEUMONIA\BACTERIA-9913238-0003.jpeg,9913238,Bacterial Pneumonia,1,1,Bacterial Pneumonia,0.535526656788335,True
+processed_dataset\test\normal\NORMAL-1049278-0001.png,chest_xray\test\NORMAL\NORMAL-1049278-0001.jpeg,1049278,Normal,0,0,Normal,0.6694275355247088,True
+processed_dataset\test\normal\NORMAL-1110860-0001.png,chest_xray\test\NORMAL\NORMAL-1110860-0001.jpeg,1110860,Normal,0,0,Normal,0.9723084273169977,True
+processed_dataset\test\normal\NORMAL-11419-0001.png,chest_xray\test\NORMAL\NORMAL-11419-0001.jpeg,11419,Normal,0,1,Bacterial Pneumonia,0.4341078965277517,False
+processed_dataset\test\normal\NORMAL-115218-0001.png,chest_xray\test\NORMAL\NORMAL-115218-0001.jpeg,115218,Normal,0,2,Viral Pneumonia,0.8749329516053257,False
+processed_dataset\test\normal\NORMAL-1160949-0001.png,chest_xray\test\NORMAL\NORMAL-1160949-0001.jpeg,1160949,Normal,0,0,Normal,0.9715405805513222,True
+processed_dataset\test\normal\NORMAL-1212407-0001.png,chest_xray\test\NORMAL\NORMAL-1212407-0001.jpeg,1212407,Normal,0,0,Normal,0.491824455599862,True
+processed_dataset\test\normal\NORMAL-1228182-0001.png,chest_xray\test\NORMAL\NORMAL-1228182-0001.jpeg,1228182,Normal,0,0,Normal,0.6669389092090906,True
+processed_dataset\test\normal\NORMAL-1283091-0001.png,chest_xray\test\NORMAL\NORMAL-1283091-0001.jpeg,1283091,Normal,0,2,Viral Pneumonia,0.8146649531903918,False
+processed_dataset\test\normal\NORMAL-1318320-0001.png,chest_xray\test\NORMAL\NORMAL-1318320-0001.jpeg,1318320,Normal,0,0,Normal,0.9985885965991975,True
+processed_dataset\test\normal\NORMAL-1368583-0001.png,chest_xray\test\NORMAL\NORMAL-1368583-0001.jpeg,1368583,Normal,0,2,Viral Pneumonia,0.41472330126292933,False
+processed_dataset\test\normal\NORMAL-1430636-0001.png,chest_xray\test\NORMAL\NORMAL-1430636-0001.jpeg,1430636,Normal,0,0,Normal,0.9894471747256292,True
+processed_dataset\test\normal\NORMAL-1520670-0001.png,chest_xray\test\NORMAL\NORMAL-1520670-0001.jpeg,1520670,Normal,0,2,Viral Pneumonia,0.625639588583204,False
+processed_dataset\test\normal\NORMAL-152130-0001.png,chest_xray\test\NORMAL\NORMAL-152130-0001.jpeg,152130,Normal,0,1,Bacterial Pneumonia,0.3049114804448978,False
+processed_dataset\test\normal\NORMAL-159472-0001.png,chest_xray\test\NORMAL\NORMAL-159472-0001.jpeg,159472,Normal,0,2,Viral Pneumonia,0.42878074660291643,False
+processed_dataset\test\normal\NORMAL-1608079-0001.png,chest_xray\test\NORMAL\NORMAL-1608079-0001.jpeg,1608079,Normal,0,1,Bacterial Pneumonia,0.49877702320311723,False
+processed_dataset\test\normal\NORMAL-1627110-0001.png,chest_xray\test\NORMAL\NORMAL-1627110-0001.jpeg,1627110,Normal,0,1,Bacterial Pneumonia,0.5001969678965444,False
+processed_dataset\test\normal\NORMAL-1698651-0001.png,chest_xray\test\NORMAL\NORMAL-1698651-0001.jpeg,1698651,Normal,0,2,Viral Pneumonia,0.7829722598087469,False
+processed_dataset\test\normal\NORMAL-171327-0001.png,chest_xray\test\NORMAL\NORMAL-171327-0001.jpeg,171327,Normal,0,0,Normal,0.46979214747746784,True
+processed_dataset\test\normal\NORMAL-1759114-0001.png,chest_xray\test\NORMAL\NORMAL-1759114-0001.jpeg,1759114,Normal,0,2,Viral Pneumonia,0.5217190700171714,False
+processed_dataset\test\normal\NORMAL-1763721-0001.png,chest_xray\test\NORMAL\NORMAL-1763721-0001.jpeg,1763721,Normal,0,0,Normal,0.8684823409747262,True
+processed_dataset\test\normal\NORMAL-1768815-0001.png,chest_xray\test\NORMAL\NORMAL-1768815-0001.jpeg,1768815,Normal,0,2,Viral Pneumonia,0.47243792757268604,False
+processed_dataset\test\normal\NORMAL-1771524-0001.png,chest_xray\test\NORMAL\NORMAL-1771524-0001.jpeg,1771524,Normal,0,0,Normal,0.9731748655622896,True
+processed_dataset\test\normal\NORMAL-1784004-0001.png,chest_xray\test\NORMAL\NORMAL-1784004-0001.jpeg,1784004,Normal,0,2,Viral Pneumonia,0.6279995067467274,False
+processed_dataset\test\normal\NORMAL-1803887-0001.png,chest_xray\test\NORMAL\NORMAL-1803887-0001.jpeg,1803887,Normal,0,0,Normal,0.911479738191861,True
+processed_dataset\test\normal\NORMAL-1858497-0001.png,chest_xray\test\NORMAL\NORMAL-1858497-0001.jpeg,1858497,Normal,0,2,Viral Pneumonia,0.5413184684312994,False
+processed_dataset\test\normal\NORMAL-186900-0001.png,chest_xray\test\NORMAL\NORMAL-186900-0001.jpeg,186900,Normal,0,0,Normal,0.997996467886459,True
+processed_dataset\test\normal\NORMAL-1931427-0001.png,chest_xray\test\NORMAL\NORMAL-1931427-0001.jpeg,1931427,Normal,0,0,Normal,0.9790964866794201,True
+processed_dataset\test\normal\NORMAL-1944537-0001.png,chest_xray\test\NORMAL\NORMAL-1944537-0001.jpeg,1944537,Normal,0,1,Bacterial Pneumonia,0.41627776700309993,False
+processed_dataset\test\normal\NORMAL-2107985-0001.png,chest_xray\test\NORMAL\NORMAL-2107985-0001.jpeg,2107985,Normal,0,2,Viral Pneumonia,0.6774146928982883,False
+processed_dataset\test\normal\NORMAL-2123652-0001.png,chest_xray\test\NORMAL\NORMAL-2123652-0001.jpeg,2123652,Normal,0,0,Normal,0.7229786691473837,True
+processed_dataset\test\normal\NORMAL-2162145-0001.png,chest_xray\test\NORMAL\NORMAL-2162145-0001.jpeg,2162145,Normal,0,0,Normal,0.8298839330673218,True
+processed_dataset\test\normal\NORMAL-217318-0001.png,chest_xray\test\NORMAL\NORMAL-217318-0001.jpeg,217318,Normal,0,0,Normal,0.9652503779807613,True
+processed_dataset\test\normal\NORMAL-2233350-0001.png,chest_xray\test\NORMAL\NORMAL-2233350-0001.jpeg,2233350,Normal,0,0,Normal,0.9584070999161578,True
+processed_dataset\test\normal\NORMAL-2256620-0001.png,chest_xray\test\NORMAL\NORMAL-2256620-0001.jpeg,2256620,Normal,0,0,Normal,0.9942770108832462,True
+processed_dataset\test\normal\NORMAL-2274324-0001.png,chest_xray\test\NORMAL\NORMAL-2274324-0001.jpeg,2274324,Normal,0,0,Normal,0.989493140677725,True
+processed_dataset\test\normal\NORMAL-2280080-0001.png,chest_xray\test\NORMAL\NORMAL-2280080-0001.jpeg,2280080,Normal,0,0,Normal,0.9994842216422165,True
+processed_dataset\test\normal\NORMAL-2298727-0001.png,chest_xray\test\NORMAL\NORMAL-2298727-0001.jpeg,2298727,Normal,0,2,Viral Pneumonia,0.6251176288330967,False
+processed_dataset\test\normal\NORMAL-2403676-0001.png,chest_xray\test\NORMAL\NORMAL-2403676-0001.jpeg,2403676,Normal,0,2,Viral Pneumonia,0.7685818568937711,False
+processed_dataset\test\normal\NORMAL-2477476-0001.png,chest_xray\test\NORMAL\NORMAL-2477476-0001.jpeg,2477476,Normal,0,0,Normal,0.9963244364261645,True
+processed_dataset\test\normal\NORMAL-2514572-0001.png,chest_xray\test\NORMAL\NORMAL-2514572-0001.jpeg,2514572,Normal,0,0,Normal,0.9825729541934176,True
+processed_dataset\test\normal\NORMAL-2578531-0001.png,chest_xray\test\NORMAL\NORMAL-2578531-0001.jpeg,2578531,Normal,0,0,Normal,0.9998396579435247,True
+processed_dataset\test\normal\NORMAL-2704875-0001.png,chest_xray\test\NORMAL\NORMAL-2704875-0001.jpeg,2704875,Normal,0,0,Normal,0.9165324840919954,True
+processed_dataset\test\normal\NORMAL-2728578-0001.png,chest_xray\test\NORMAL\NORMAL-2728578-0001.jpeg,2728578,Normal,0,0,Normal,0.8576613866618878,True
+processed_dataset\test\normal\NORMAL-2771774-0001.png,chest_xray\test\NORMAL\NORMAL-2771774-0001.jpeg,2771774,Normal,0,2,Viral Pneumonia,0.5195639332135519,False
+processed_dataset\test\normal\NORMAL-2798826-0001.png,chest_xray\test\NORMAL\NORMAL-2798826-0001.jpeg,2798826,Normal,0,0,Normal,0.9979663478162206,True
+processed_dataset\test\normal\NORMAL-283245-0001.png,chest_xray\test\NORMAL\NORMAL-283245-0001.jpeg,283245,Normal,0,2,Viral Pneumonia,0.6202556461662354,False
+processed_dataset\test\normal\NORMAL-284601-0001.png,chest_xray\test\NORMAL\NORMAL-284601-0001.jpeg,284601,Normal,0,0,Normal,0.6193269400181586,True
+processed_dataset\test\normal\NORMAL-2850034-0001.png,chest_xray\test\NORMAL\NORMAL-2850034-0001.jpeg,2850034,Normal,0,0,Normal,0.9590813888708718,True
+processed_dataset\test\normal\NORMAL-2862975-0001.png,chest_xray\test\NORMAL\NORMAL-2862975-0001.jpeg,2862975,Normal,0,0,Normal,0.9958832869164662,True
+processed_dataset\test\normal\NORMAL-2870844-0001.png,chest_xray\test\NORMAL\NORMAL-2870844-0001.jpeg,2870844,Normal,0,0,Normal,0.9968150636659603,True
+processed_dataset\test\normal\NORMAL-2924895-0001.png,chest_xray\test\NORMAL\NORMAL-2924895-0001.jpeg,2924895,Normal,0,0,Normal,0.9693056986329559,True
+processed_dataset\test\normal\NORMAL-2959018-0001.png,chest_xray\test\NORMAL\NORMAL-2959018-0001.jpeg,2959018,Normal,0,0,Normal,0.9958298902341144,True
+processed_dataset\test\normal\NORMAL-3065672-0001.png,chest_xray\test\NORMAL\NORMAL-3065672-0001.jpeg,3065672,Normal,0,0,Normal,0.9687284098863448,True
+processed_dataset\test\normal\NORMAL-3098476-0001.png,chest_xray\test\NORMAL\NORMAL-3098476-0001.jpeg,3098476,Normal,0,0,Normal,0.8707106102613072,True
+processed_dataset\test\normal\NORMAL-3117193-0001.png,chest_xray\test\NORMAL\NORMAL-3117193-0001.jpeg,3117193,Normal,0,0,Normal,0.5609612609680149,True
+processed_dataset\test\normal\NORMAL-3170711-0001.png,chest_xray\test\NORMAL\NORMAL-3170711-0001.jpeg,3170711,Normal,0,0,Normal,0.6882858259273423,True
+processed_dataset\test\normal\NORMAL-3189250-0001.png,chest_xray\test\NORMAL\NORMAL-3189250-0001.jpeg,3189250,Normal,0,2,Viral Pneumonia,0.8309071427889035,False
+processed_dataset\test\normal\NORMAL-3267425-0001.png,chest_xray\test\NORMAL\NORMAL-3267425-0001.jpeg,3267425,Normal,0,0,Normal,0.9246880486737593,True
+processed_dataset\test\normal\NORMAL-3293997-0001.png,chest_xray\test\NORMAL\NORMAL-3293997-0001.jpeg,3293997,Normal,0,0,Normal,0.997177327501876,True
+processed_dataset\test\normal\NORMAL-3322209-0001.png,chest_xray\test\NORMAL\NORMAL-3322209-0001.jpeg,3322209,Normal,0,0,Normal,0.889644883834452,True
+processed_dataset\test\normal\NORMAL-3346259-0001.png,chest_xray\test\NORMAL\NORMAL-3346259-0001.jpeg,3346259,Normal,0,2,Viral Pneumonia,0.6531115770339966,False
+processed_dataset\test\normal\NORMAL-3395085-0001.png,chest_xray\test\NORMAL\NORMAL-3395085-0001.jpeg,3395085,Normal,0,0,Normal,0.9989066850103645,True
+processed_dataset\test\normal\NORMAL-3396581-0001.png,chest_xray\test\NORMAL\NORMAL-3396581-0001.jpeg,3396581,Normal,0,2,Viral Pneumonia,0.6900021070738738,False
+processed_dataset\test\normal\NORMAL-3397442-0001.png,chest_xray\test\NORMAL\NORMAL-3397442-0001.jpeg,3397442,Normal,0,1,Bacterial Pneumonia,0.451379153670246,False
+processed_dataset\test\normal\NORMAL-3437568-0001.png,chest_xray\test\NORMAL\NORMAL-3437568-0001.jpeg,3437568,Normal,0,0,Normal,0.8091889139795184,True
+processed_dataset\test\normal\NORMAL-3459196-0001.png,chest_xray\test\NORMAL\NORMAL-3459196-0001.jpeg,3459196,Normal,0,0,Normal,0.8759222409327506,True
+processed_dataset\test\normal\NORMAL-3464500-0001.png,chest_xray\test\NORMAL\NORMAL-3464500-0001.jpeg,3464500,Normal,0,0,Normal,0.7803293175751636,True
+processed_dataset\test\normal\NORMAL-3464500-0002.png,chest_xray\test\NORMAL\NORMAL-3464500-0002.jpeg,3464500,Normal,0,0,Normal,0.9625397974422242,True
+processed_dataset\test\normal\NORMAL-3464500-0003.png,chest_xray\test\NORMAL\NORMAL-3464500-0003.jpeg,3464500,Normal,0,0,Normal,0.9988928142247241,True
+processed_dataset\test\normal\NORMAL-3487620-0001.png,chest_xray\test\NORMAL\NORMAL-3487620-0001.jpeg,3487620,Normal,0,2,Viral Pneumonia,0.38608214259147644,False
+processed_dataset\test\normal\NORMAL-3518268-0001.png,chest_xray\test\NORMAL\NORMAL-3518268-0001.jpeg,3518268,Normal,0,2,Viral Pneumonia,0.7338771061791832,False
+processed_dataset\test\normal\NORMAL-3549035-0001.png,chest_xray\test\NORMAL\NORMAL-3549035-0001.jpeg,3549035,Normal,0,0,Normal,0.8257760860577253,True
+processed_dataset\test\normal\NORMAL-3564811-0001.png,chest_xray\test\NORMAL\NORMAL-3564811-0001.jpeg,3564811,Normal,0,2,Viral Pneumonia,0.780671152640509,False
+processed_dataset\test\normal\NORMAL-3624496-0001.png,chest_xray\test\NORMAL\NORMAL-3624496-0001.jpeg,3624496,Normal,0,1,Bacterial Pneumonia,0.5272895374986958,False
+processed_dataset\test\normal\NORMAL-3686746-0001.png,chest_xray\test\NORMAL\NORMAL-3686746-0001.jpeg,3686746,Normal,0,2,Viral Pneumonia,0.8691678697191667,False
+processed_dataset\test\normal\NORMAL-3733696-0001.png,chest_xray\test\NORMAL\NORMAL-3733696-0001.jpeg,3733696,Normal,0,0,Normal,0.9779638586554155,True
+processed_dataset\test\normal\NORMAL-3782395-0001.png,chest_xray\test\NORMAL\NORMAL-3782395-0001.jpeg,3782395,Normal,0,0,Normal,0.9755778440193338,True
+processed_dataset\test\normal\NORMAL-3837280-0001.png,chest_xray\test\NORMAL\NORMAL-3837280-0001.jpeg,3837280,Normal,0,0,Normal,0.987837420183439,True
+processed_dataset\test\normal\NORMAL-3921425-0001.png,chest_xray\test\NORMAL\NORMAL-3921425-0001.jpeg,3921425,Normal,0,1,Bacterial Pneumonia,0.3437564016013822,False
+processed_dataset\test\normal\NORMAL-3937418-0001.png,chest_xray\test\NORMAL\NORMAL-3937418-0001.jpeg,3937418,Normal,0,2,Viral Pneumonia,0.48148659566115215,False
+processed_dataset\test\normal\NORMAL-3983280-0001.png,chest_xray\test\NORMAL\NORMAL-3983280-0001.jpeg,3983280,Normal,0,0,Normal,0.7466150106325372,True
+processed_dataset\test\normal\NORMAL-3985743-0001.png,chest_xray\test\NORMAL\NORMAL-3985743-0001.jpeg,3985743,Normal,0,0,Normal,0.5783900491693373,True
+processed_dataset\test\normal\NORMAL-4172448-0001.png,chest_xray\test\NORMAL\NORMAL-4172448-0001.jpeg,4172448,Normal,0,0,Normal,0.9985361107670683,True
+processed_dataset\test\normal\NORMAL-4190414-0001.png,chest_xray\test\NORMAL\NORMAL-4190414-0001.jpeg,4190414,Normal,0,0,Normal,0.7749433745007094,True
+processed_dataset\test\normal\NORMAL-4196521-0001.png,chest_xray\test\NORMAL\NORMAL-4196521-0001.jpeg,4196521,Normal,0,2,Viral Pneumonia,0.4449000480021042,False
+processed_dataset\test\normal\NORMAL-4315572-0001.png,chest_xray\test\NORMAL\NORMAL-4315572-0001.jpeg,4315572,Normal,0,2,Viral Pneumonia,0.731763657273036,False
+processed_dataset\test\normal\NORMAL-4340661-0001.png,chest_xray\test\NORMAL\NORMAL-4340661-0001.jpeg,4340661,Normal,0,0,Normal,0.7322641592913266,True
+processed_dataset\test\normal\NORMAL-4363211-0001.png,chest_xray\test\NORMAL\NORMAL-4363211-0001.jpeg,4363211,Normal,0,0,Normal,0.9994388119710116,True
+processed_dataset\test\normal\NORMAL-4511610-0001.png,chest_xray\test\NORMAL\NORMAL-4511610-0001.jpeg,4511610,Normal,0,0,Normal,0.9726040382619193,True
+processed_dataset\test\normal\NORMAL-4512-0001.png,chest_xray\test\NORMAL\NORMAL-4512-0001.jpeg,4512,Normal,0,0,Normal,0.7902475485109139,True
+processed_dataset\test\normal\NORMAL-4513268-0001.png,chest_xray\test\NORMAL\NORMAL-4513268-0001.jpeg,4513268,Normal,0,0,Normal,0.9923207192128005,True
+processed_dataset\test\normal\NORMAL-4534031-0001.png,chest_xray\test\NORMAL\NORMAL-4534031-0001.jpeg,4534031,Normal,0,0,Normal,0.6795387133054195,True
+processed_dataset\test\normal\NORMAL-4675782-0001.png,chest_xray\test\NORMAL\NORMAL-4675782-0001.jpeg,4675782,Normal,0,2,Viral Pneumonia,0.4164711990309635,False
+processed_dataset\test\normal\NORMAL-472699-0001.png,chest_xray\test\NORMAL\NORMAL-472699-0001.jpeg,472699,Normal,0,0,Normal,0.7369690647269646,True
+processed_dataset\test\normal\NORMAL-4766279-0001.png,chest_xray\test\NORMAL\NORMAL-4766279-0001.jpeg,4766279,Normal,0,2,Viral Pneumonia,0.8292249048931059,False
+processed_dataset\test\normal\NORMAL-4834475-0001.png,chest_xray\test\NORMAL\NORMAL-4834475-0001.jpeg,4834475,Normal,0,0,Normal,0.9989743702097909,True
+processed_dataset\test\normal\NORMAL-4852815-0001.png,chest_xray\test\NORMAL\NORMAL-4852815-0001.jpeg,4852815,Normal,0,0,Normal,0.9958264255197794,True
+processed_dataset\test\normal\NORMAL-4886177-0001.png,chest_xray\test\NORMAL\NORMAL-4886177-0001.jpeg,4886177,Normal,0,1,Bacterial Pneumonia,0.7598881696073413,False
+processed_dataset\test\normal\NORMAL-4906464-0001.png,chest_xray\test\NORMAL\NORMAL-4906464-0001.jpeg,4906464,Normal,0,0,Normal,0.4966243456813392,True
+processed_dataset\test\normal\NORMAL-4911367-0001.png,chest_xray\test\NORMAL\NORMAL-4911367-0001.jpeg,4911367,Normal,0,0,Normal,0.958530240508844,True
+processed_dataset\test\normal\NORMAL-4921478-0001.png,chest_xray\test\NORMAL\NORMAL-4921478-0001.jpeg,4921478,Normal,0,0,Normal,0.9552104127637973,True
+processed_dataset\test\normal\NORMAL-4955194-0001.png,chest_xray\test\NORMAL\NORMAL-4955194-0001.jpeg,4955194,Normal,0,0,Normal,0.8480774623341772,True
+processed_dataset\test\normal\NORMAL-5083836-0001.png,chest_xray\test\NORMAL\NORMAL-5083836-0001.jpeg,5083836,Normal,0,0,Normal,0.5440578271527846,True
+processed_dataset\test\normal\NORMAL-5148117-0001.png,chest_xray\test\NORMAL\NORMAL-5148117-0001.jpeg,5148117,Normal,0,2,Viral Pneumonia,0.4195077675629877,False
+processed_dataset\test\normal\NORMAL-5175014-0001.png,chest_xray\test\NORMAL\NORMAL-5175014-0001.jpeg,5175014,Normal,0,0,Normal,0.5314523954905926,True
+processed_dataset\test\normal\NORMAL-5180957-0001.png,chest_xray\test\NORMAL\NORMAL-5180957-0001.jpeg,5180957,Normal,0,1,Bacterial Pneumonia,0.45908575451970035,False
+processed_dataset\test\normal\NORMAL-5200363-0001.png,chest_xray\test\NORMAL\NORMAL-5200363-0001.jpeg,5200363,Normal,0,0,Normal,0.996681550685865,True
+processed_dataset\test\normal\NORMAL-520267-0001.png,chest_xray\test\NORMAL\NORMAL-520267-0001.jpeg,520267,Normal,0,0,Normal,0.9736659575245008,True
+processed_dataset\test\normal\NORMAL-522391-0001.png,chest_xray\test\NORMAL\NORMAL-522391-0001.jpeg,522391,Normal,0,1,Bacterial Pneumonia,0.58597023750271,False
+processed_dataset\test\normal\NORMAL-528189-0001.png,chest_xray\test\NORMAL\NORMAL-528189-0001.jpeg,528189,Normal,0,0,Normal,0.9602151216047818,True
+processed_dataset\test\normal\NORMAL-5349917-0001.png,chest_xray\test\NORMAL\NORMAL-5349917-0001.jpeg,5349917,Normal,0,0,Normal,0.9632084334855969,True
+processed_dataset\test\normal\NORMAL-5356114-0001.png,chest_xray\test\NORMAL\NORMAL-5356114-0001.jpeg,5356114,Normal,0,1,Bacterial Pneumonia,0.5226437449455261,False
+processed_dataset\test\normal\NORMAL-5388550-0001.png,chest_xray\test\NORMAL\NORMAL-5388550-0001.jpeg,5388550,Normal,0,0,Normal,0.9981665715608975,True
+processed_dataset\test\normal\NORMAL-5401638-0001.png,chest_xray\test\NORMAL\NORMAL-5401638-0001.jpeg,5401638,Normal,0,1,Bacterial Pneumonia,0.6129376177270136,False
+processed_dataset\test\normal\NORMAL-5402107-0001.png,chest_xray\test\NORMAL\NORMAL-5402107-0001.jpeg,5402107,Normal,0,0,Normal,0.9250935829371303,True
+processed_dataset\test\normal\NORMAL-541071-0001.png,chest_xray\test\NORMAL\NORMAL-541071-0001.jpeg,541071,Normal,0,2,Viral Pneumonia,0.41313838189210034,False
+processed_dataset\test\normal\NORMAL-5423277-0001.png,chest_xray\test\NORMAL\NORMAL-5423277-0001.jpeg,5423277,Normal,0,2,Viral Pneumonia,0.5807513014624774,False
+processed_dataset\test\normal\NORMAL-5425295-0001.png,chest_xray\test\NORMAL\NORMAL-5425295-0001.jpeg,5425295,Normal,0,2,Viral Pneumonia,0.7481335734922896,False
+processed_dataset\test\normal\NORMAL-5459424-0001.png,chest_xray\test\NORMAL\NORMAL-5459424-0001.jpeg,5459424,Normal,0,0,Normal,0.9967428071153257,True
+processed_dataset\test\normal\NORMAL-5472638-0001.png,chest_xray\test\NORMAL\NORMAL-5472638-0001.jpeg,5472638,Normal,0,2,Viral Pneumonia,0.521094394103678,False
+processed_dataset\test\normal\NORMAL-5487025-0001.png,chest_xray\test\NORMAL\NORMAL-5487025-0001.jpeg,5487025,Normal,0,2,Viral Pneumonia,0.8637290784396813,False
+processed_dataset\test\normal\NORMAL-5498455-0001.png,chest_xray\test\NORMAL\NORMAL-5498455-0001.jpeg,5498455,Normal,0,0,Normal,0.9987183862569036,True
+processed_dataset\test\normal\NORMAL-5511958-0001.png,chest_xray\test\NORMAL\NORMAL-5511958-0001.jpeg,5511958,Normal,0,2,Viral Pneumonia,0.7695242300298553,False
+processed_dataset\test\normal\NORMAL-5513974-0001.png,chest_xray\test\NORMAL\NORMAL-5513974-0001.jpeg,5513974,Normal,0,0,Normal,0.9979262690105352,True
+processed_dataset\test\normal\NORMAL-5538803-0001.png,chest_xray\test\NORMAL\NORMAL-5538803-0001.jpeg,5538803,Normal,0,0,Normal,0.9838789719639368,True
+processed_dataset\test\normal\NORMAL-5545906-0001.png,chest_xray\test\NORMAL\NORMAL-5545906-0001.jpeg,5545906,Normal,0,1,Bacterial Pneumonia,0.7314517755737361,False
+processed_dataset\test\normal\NORMAL-5578360-0001.png,chest_xray\test\NORMAL\NORMAL-5578360-0001.jpeg,5578360,Normal,0,0,Normal,0.6978812684404976,True
+processed_dataset\test\normal\NORMAL-5601980-0001.png,chest_xray\test\NORMAL\NORMAL-5601980-0001.jpeg,5601980,Normal,0,1,Bacterial Pneumonia,0.5189358786953315,False
+processed_dataset\test\normal\NORMAL-5611875-0001.png,chest_xray\test\NORMAL\NORMAL-5611875-0001.jpeg,5611875,Normal,0,0,Normal,0.737285397841444,True
+processed_dataset\test\normal\NORMAL-561684-0001.png,chest_xray\test\NORMAL\NORMAL-561684-0001.jpeg,561684,Normal,0,0,Normal,0.9850247146709412,True
+processed_dataset\test\normal\NORMAL-5661793-0001.png,chest_xray\test\NORMAL\NORMAL-5661793-0001.jpeg,5661793,Normal,0,0,Normal,0.6743340107253047,True
+processed_dataset\test\normal\NORMAL-5661793-0002.png,chest_xray\test\NORMAL\NORMAL-5661793-0002.jpeg,5661793,Normal,0,2,Viral Pneumonia,0.6914789063446747,False
+processed_dataset\test\normal\NORMAL-5714306-0001.png,chest_xray\test\NORMAL\NORMAL-5714306-0001.jpeg,5714306,Normal,0,0,Normal,0.9682691491534726,True
+processed_dataset\test\normal\NORMAL-5789014-0001.png,chest_xray\test\NORMAL\NORMAL-5789014-0001.jpeg,5789014,Normal,0,0,Normal,0.9993828390205236,True
+processed_dataset\test\normal\NORMAL-5889760-0001.png,chest_xray\test\NORMAL\NORMAL-5889760-0001.jpeg,5889760,Normal,0,2,Viral Pneumonia,0.5564143082365927,False
+processed_dataset\test\normal\NORMAL-5893138-0001.png,chest_xray\test\NORMAL\NORMAL-5893138-0001.jpeg,5893138,Normal,0,0,Normal,0.9728698878457847,True
+processed_dataset\test\normal\NORMAL-5997885-0001.png,chest_xray\test\NORMAL\NORMAL-5997885-0001.jpeg,5997885,Normal,0,0,Normal,0.9891492316306809,True
+processed_dataset\test\normal\NORMAL-6000527-0001.png,chest_xray\test\NORMAL\NORMAL-6000527-0001.jpeg,6000527,Normal,0,0,Normal,0.9976676045691549,True
+processed_dataset\test\normal\NORMAL-6085151-0001.png,chest_xray\test\NORMAL\NORMAL-6085151-0001.jpeg,6085151,Normal,0,0,Normal,0.6604631758244415,True
+processed_dataset\test\normal\NORMAL-6106856-0001.png,chest_xray\test\NORMAL\NORMAL-6106856-0001.jpeg,6106856,Normal,0,0,Normal,0.8869435939074677,True
+processed_dataset\test\normal\NORMAL-6112608-0001.png,chest_xray\test\NORMAL\NORMAL-6112608-0001.jpeg,6112608,Normal,0,0,Normal,0.9270947042745905,True
+processed_dataset\test\normal\NORMAL-6137647-0001.png,chest_xray\test\NORMAL\NORMAL-6137647-0001.jpeg,6137647,Normal,0,0,Normal,0.7757885539165852,True
+processed_dataset\test\normal\NORMAL-6190523-0001.png,chest_xray\test\NORMAL\NORMAL-6190523-0001.jpeg,6190523,Normal,0,0,Normal,0.703992053032099,True
+processed_dataset\test\normal\NORMAL-6195450-0001.png,chest_xray\test\NORMAL\NORMAL-6195450-0001.jpeg,6195450,Normal,0,0,Normal,0.9966717719786901,True
+processed_dataset\test\normal\NORMAL-6204576-0001.png,chest_xray\test\NORMAL\NORMAL-6204576-0001.jpeg,6204576,Normal,0,0,Normal,0.9981180816193176,True
+processed_dataset\test\normal\NORMAL-6267994-0001.png,chest_xray\test\NORMAL\NORMAL-6267994-0001.jpeg,6267994,Normal,0,0,Normal,0.9873669104234648,True
+processed_dataset\test\normal\NORMAL-6293151-0001.png,chest_xray\test\NORMAL\NORMAL-6293151-0001.jpeg,6293151,Normal,0,1,Bacterial Pneumonia,0.49977004403926417,False
+processed_dataset\test\normal\NORMAL-6297597-0001.png,chest_xray\test\NORMAL\NORMAL-6297597-0001.jpeg,6297597,Normal,0,0,Normal,0.8862376469532,True
+processed_dataset\test\normal\NORMAL-630880-0001.png,chest_xray\test\NORMAL\NORMAL-630880-0001.jpeg,630880,Normal,0,0,Normal,0.7071499121997183,True
+processed_dataset\test\normal\NORMAL-6322108-0001.png,chest_xray\test\NORMAL\NORMAL-6322108-0001.jpeg,6322108,Normal,0,0,Normal,0.8831373476188303,True
+processed_dataset\test\normal\NORMAL-6332708-0001.png,chest_xray\test\NORMAL\NORMAL-6332708-0001.jpeg,6332708,Normal,0,0,Normal,0.986171781053179,True
+processed_dataset\test\normal\NORMAL-6332708-0002.png,chest_xray\test\NORMAL\NORMAL-6332708-0002.jpeg,6332708,Normal,0,0,Normal,0.9701999848956548,True
+processed_dataset\test\normal\NORMAL-6332708-0003.png,chest_xray\test\NORMAL\NORMAL-6332708-0003.jpeg,6332708,Normal,0,0,Normal,0.9709751938084752,True
+processed_dataset\test\normal\NORMAL-6342197-0001.png,chest_xray\test\NORMAL\NORMAL-6342197-0001.jpeg,6342197,Normal,0,2,Viral Pneumonia,0.8130061636529939,False
+processed_dataset\test\normal\NORMAL-6395296-0001.png,chest_xray\test\NORMAL\NORMAL-6395296-0001.jpeg,6395296,Normal,0,2,Viral Pneumonia,0.5436895846548956,False
+processed_dataset\test\normal\NORMAL-6410283-0001.png,chest_xray\test\NORMAL\NORMAL-6410283-0001.jpeg,6410283,Normal,0,0,Normal,0.9141833496954939,True
+processed_dataset\test\normal\NORMAL-6442221-0001.png,chest_xray\test\NORMAL\NORMAL-6442221-0001.jpeg,6442221,Normal,0,0,Normal,0.9800944798391924,True
+processed_dataset\test\normal\NORMAL-6497443-0001.png,chest_xray\test\NORMAL\NORMAL-6497443-0001.jpeg,6497443,Normal,0,0,Normal,0.9326917918545027,True
+processed_dataset\test\normal\NORMAL-6503977-0001.png,chest_xray\test\NORMAL\NORMAL-6503977-0001.jpeg,6503977,Normal,0,0,Normal,0.9979834257414644,True
+processed_dataset\test\normal\NORMAL-6518197-0001.png,chest_xray\test\NORMAL\NORMAL-6518197-0001.jpeg,6518197,Normal,0,2,Viral Pneumonia,0.7506799676305544,False
+processed_dataset\test\normal\NORMAL-6524124-0001.png,chest_xray\test\NORMAL\NORMAL-6524124-0001.jpeg,6524124,Normal,0,2,Viral Pneumonia,0.48322420492280443,False
+processed_dataset\test\normal\NORMAL-6544436-0001.png,chest_xray\test\NORMAL\NORMAL-6544436-0001.jpeg,6544436,Normal,0,0,Normal,0.8442928811498247,True
+processed_dataset\test\normal\NORMAL-6569259-0001.png,chest_xray\test\NORMAL\NORMAL-6569259-0001.jpeg,6569259,Normal,0,0,Normal,0.9993418781763962,True
+processed_dataset\test\normal\NORMAL-6650392-0001.png,chest_xray\test\NORMAL\NORMAL-6650392-0001.jpeg,6650392,Normal,0,0,Normal,0.9068950540140049,True
+processed_dataset\test\normal\NORMAL-6667079-0001.png,chest_xray\test\NORMAL\NORMAL-6667079-0001.jpeg,6667079,Normal,0,2,Viral Pneumonia,0.4525800838578188,False
+processed_dataset\test\normal\NORMAL-667173-0001.png,chest_xray\test\NORMAL\NORMAL-667173-0001.jpeg,667173,Normal,0,2,Viral Pneumonia,0.6105565438821986,False
+processed_dataset\test\normal\NORMAL-6703189-0001.png,chest_xray\test\NORMAL\NORMAL-6703189-0001.jpeg,6703189,Normal,0,0,Normal,0.770041364983889,True
+processed_dataset\test\normal\NORMAL-6713743-0001.png,chest_xray\test\NORMAL\NORMAL-6713743-0001.jpeg,6713743,Normal,0,2,Viral Pneumonia,0.7939345770982766,False
+processed_dataset\test\normal\NORMAL-6874528-0001.png,chest_xray\test\NORMAL\NORMAL-6874528-0001.jpeg,6874528,Normal,0,0,Normal,0.9962811985152525,True
+processed_dataset\test\normal\NORMAL-6983998-0001.png,chest_xray\test\NORMAL\NORMAL-6983998-0001.jpeg,6983998,Normal,0,1,Bacterial Pneumonia,0.8454035997720324,False
+processed_dataset\test\normal\NORMAL-7031638-0001.png,chest_xray\test\NORMAL\NORMAL-7031638-0001.jpeg,7031638,Normal,0,1,Bacterial Pneumonia,0.4330510121238779,False
+processed_dataset\test\normal\NORMAL-706052-0001.png,chest_xray\test\NORMAL\NORMAL-706052-0001.jpeg,706052,Normal,0,0,Normal,0.9971033425272978,True
+processed_dataset\test\normal\NORMAL-7082548-0001.png,chest_xray\test\NORMAL\NORMAL-7082548-0001.jpeg,7082548,Normal,0,0,Normal,0.8440298651619609,True
+processed_dataset\test\normal\NORMAL-71002-0001.png,chest_xray\test\NORMAL\NORMAL-71002-0001.jpeg,71002,Normal,0,0,Normal,0.9697513076107332,True
+processed_dataset\test\normal\NORMAL-7100645-0001.png,chest_xray\test\NORMAL\NORMAL-7100645-0001.jpeg,7100645,Normal,0,2,Viral Pneumonia,0.48278765448987365,False
+processed_dataset\test\normal\NORMAL-7165123-0001.png,chest_xray\test\NORMAL\NORMAL-7165123-0001.jpeg,7165123,Normal,0,2,Viral Pneumonia,0.9024541700203684,False
+processed_dataset\test\normal\NORMAL-7225301-0001.png,chest_xray\test\NORMAL\NORMAL-7225301-0001.jpeg,7225301,Normal,0,2,Viral Pneumonia,0.7235471480468164,False
+processed_dataset\test\normal\NORMAL-7236364-0001.png,chest_xray\test\NORMAL\NORMAL-7236364-0001.jpeg,7236364,Normal,0,0,Normal,0.85156805341876,True
+processed_dataset\test\normal\NORMAL-724740-0001.png,chest_xray\test\NORMAL\NORMAL-724740-0001.jpeg,724740,Normal,0,0,Normal,0.6457425698928116,True
+processed_dataset\test\normal\NORMAL-7331861-0001.png,chest_xray\test\NORMAL\NORMAL-7331861-0001.jpeg,7331861,Normal,0,0,Normal,0.9827729083755812,True
+processed_dataset\test\normal\NORMAL-7398200-0001.png,chest_xray\test\NORMAL\NORMAL-7398200-0001.jpeg,7398200,Normal,0,0,Normal,0.9962064169689617,True
+processed_dataset\test\normal\NORMAL-7423096-0001.png,chest_xray\test\NORMAL\NORMAL-7423096-0001.jpeg,7423096,Normal,0,2,Viral Pneumonia,0.6431626597647534,False
+processed_dataset\test\normal\NORMAL-745902-0001.png,chest_xray\test\NORMAL\NORMAL-745902-0001.jpeg,745902,Normal,0,0,Normal,0.9970112676596306,True
+processed_dataset\test\normal\NORMAL-7483489-0001.png,chest_xray\test\NORMAL\NORMAL-7483489-0001.jpeg,7483489,Normal,0,2,Viral Pneumonia,0.39167434765652576,False
+processed_dataset\test\normal\NORMAL-7488601-0001.png,chest_xray\test\NORMAL\NORMAL-7488601-0001.jpeg,7488601,Normal,0,0,Normal,0.5221042304708502,True
+processed_dataset\test\normal\NORMAL-7519498-0001.png,chest_xray\test\NORMAL\NORMAL-7519498-0001.jpeg,7519498,Normal,0,0,Normal,0.9495569847958931,True
+processed_dataset\test\normal\NORMAL-754920-0001.png,chest_xray\test\NORMAL\NORMAL-754920-0001.jpeg,754920,Normal,0,0,Normal,0.9956448489621994,True
+processed_dataset\test\normal\NORMAL-7590045-0001.png,chest_xray\test\NORMAL\NORMAL-7590045-0001.jpeg,7590045,Normal,0,2,Viral Pneumonia,0.7857159926954659,False
+processed_dataset\test\normal\NORMAL-7695736-0001.png,chest_xray\test\NORMAL\NORMAL-7695736-0001.jpeg,7695736,Normal,0,0,Normal,0.8072134705637106,True
+processed_dataset\test\normal\NORMAL-7738170-0001.png,chest_xray\test\NORMAL\NORMAL-7738170-0001.jpeg,7738170,Normal,0,2,Viral Pneumonia,0.4075734378035879,False
+processed_dataset\test\normal\NORMAL-7804528-0001.png,chest_xray\test\NORMAL\NORMAL-7804528-0001.jpeg,7804528,Normal,0,0,Normal,0.9845584430744312,True
+processed_dataset\test\normal\NORMAL-78265-0001.png,chest_xray\test\NORMAL\NORMAL-78265-0001.jpeg,78265,Normal,0,0,Normal,0.984415599659743,True
+processed_dataset\test\normal\NORMAL-786023-0001.png,chest_xray\test\NORMAL\NORMAL-786023-0001.jpeg,786023,Normal,0,2,Viral Pneumonia,0.6209256327793506,False
+processed_dataset\test\normal\NORMAL-7922918-0001.png,chest_xray\test\NORMAL\NORMAL-7922918-0001.jpeg,7922918,Normal,0,0,Normal,0.9751140119128504,True
+processed_dataset\test\normal\NORMAL-7950798-0001.png,chest_xray\test\NORMAL\NORMAL-7950798-0001.jpeg,7950798,Normal,0,0,Normal,0.9636313355104302,True
+processed_dataset\test\normal\NORMAL-7961936-0001.png,chest_xray\test\NORMAL\NORMAL-7961936-0001.jpeg,7961936,Normal,0,0,Normal,0.6220119080164926,True
+processed_dataset\test\normal\NORMAL-8014191-0001.png,chest_xray\test\NORMAL\NORMAL-8014191-0001.jpeg,8014191,Normal,0,0,Normal,0.9739350813237113,True
+processed_dataset\test\normal\NORMAL-8207090-0001.png,chest_xray\test\NORMAL\NORMAL-8207090-0001.jpeg,8207090,Normal,0,0,Normal,0.9749134545933655,True
+processed_dataset\test\normal\NORMAL-8278998-0001.png,chest_xray\test\NORMAL\NORMAL-8278998-0001.jpeg,8278998,Normal,0,2,Viral Pneumonia,0.9209348828090759,False
+processed_dataset\test\normal\NORMAL-8305321-0001.png,chest_xray\test\NORMAL\NORMAL-8305321-0001.jpeg,8305321,Normal,0,0,Normal,0.7603203180980733,True
+processed_dataset\test\normal\NORMAL-8305499-0001.png,chest_xray\test\NORMAL\NORMAL-8305499-0001.jpeg,8305499,Normal,0,2,Viral Pneumonia,0.6646155648965083,False
+processed_dataset\test\normal\NORMAL-8406720-0001.png,chest_xray\test\NORMAL\NORMAL-8406720-0001.jpeg,8406720,Normal,0,0,Normal,0.9167360140296613,True
+processed_dataset\test\normal\NORMAL-8417023-0001.png,chest_xray\test\NORMAL\NORMAL-8417023-0001.jpeg,8417023,Normal,0,0,Normal,0.5959549060073261,True
+processed_dataset\test\normal\NORMAL-8418332-0001.png,chest_xray\test\NORMAL\NORMAL-8418332-0001.jpeg,8418332,Normal,0,0,Normal,0.9926064789037651,True
+processed_dataset\test\normal\NORMAL-8441235-0001.png,chest_xray\test\NORMAL\NORMAL-8441235-0001.jpeg,8441235,Normal,0,0,Normal,0.9600330596672572,True
+processed_dataset\test\normal\NORMAL-8448068-0001.png,chest_xray\test\NORMAL\NORMAL-8448068-0001.jpeg,8448068,Normal,0,2,Viral Pneumonia,0.36128897743843047,False
+processed_dataset\test\normal\NORMAL-8495317-0001.png,chest_xray\test\NORMAL\NORMAL-8495317-0001.jpeg,8495317,Normal,0,2,Viral Pneumonia,0.6194379657818108,False
+processed_dataset\test\normal\NORMAL-857568-0001.png,chest_xray\test\NORMAL\NORMAL-857568-0001.jpeg,857568,Normal,0,2,Viral Pneumonia,0.7728184179388248,False
+processed_dataset\test\normal\NORMAL-8586608-0001.png,chest_xray\test\NORMAL\NORMAL-8586608-0001.jpeg,8586608,Normal,0,0,Normal,0.9752769705993725,True
+processed_dataset\test\normal\NORMAL-8661138-0001.png,chest_xray\test\NORMAL\NORMAL-8661138-0001.jpeg,8661138,Normal,0,0,Normal,0.9496982556903311,True
+processed_dataset\test\normal\NORMAL-8698006-0001.png,chest_xray\test\NORMAL\NORMAL-8698006-0001.jpeg,8698006,Normal,0,0,Normal,0.9430140678053938,True
+processed_dataset\test\normal\NORMAL-870639-0001.png,chest_xray\test\NORMAL\NORMAL-870639-0001.jpeg,870639,Normal,0,0,Normal,0.6560480262443227,True
+processed_dataset\test\normal\NORMAL-8750803-0001.png,chest_xray\test\NORMAL\NORMAL-8750803-0001.jpeg,8750803,Normal,0,2,Viral Pneumonia,0.4462243279770385,False
+processed_dataset\test\normal\NORMAL-8836138-0001.png,chest_xray\test\NORMAL\NORMAL-8836138-0001.jpeg,8836138,Normal,0,2,Viral Pneumonia,0.8182645888270474,False
+processed_dataset\test\normal\NORMAL-8876914-0001.png,chest_xray\test\NORMAL\NORMAL-8876914-0001.jpeg,8876914,Normal,0,0,Normal,0.9782158803097446,True
+processed_dataset\test\normal\NORMAL-8907762-0001.png,chest_xray\test\NORMAL\NORMAL-8907762-0001.jpeg,8907762,Normal,0,0,Normal,0.8810918436829239,True
+processed_dataset\test\normal\NORMAL-8944072-0001.png,chest_xray\test\NORMAL\NORMAL-8944072-0001.jpeg,8944072,Normal,0,0,Normal,0.559941615263041,True
+processed_dataset\test\normal\NORMAL-9054075-0001.png,chest_xray\test\NORMAL\NORMAL-9054075-0001.jpeg,9054075,Normal,0,0,Normal,0.6391798011523003,True
+processed_dataset\test\normal\NORMAL-9077486-0001.png,chest_xray\test\NORMAL\NORMAL-9077486-0001.jpeg,9077486,Normal,0,0,Normal,0.8928960838048069,True
+processed_dataset\test\normal\NORMAL-9092354-0001.png,chest_xray\test\NORMAL\NORMAL-9092354-0001.jpeg,9092354,Normal,0,0,Normal,0.9402488531766403,True
+processed_dataset\test\normal\NORMAL-9104493-0001.png,chest_xray\test\NORMAL\NORMAL-9104493-0001.jpeg,9104493,Normal,0,0,Normal,0.969955699466337,True
+processed_dataset\test\normal\NORMAL-9145111-0001.png,chest_xray\test\NORMAL\NORMAL-9145111-0001.jpeg,9145111,Normal,0,0,Normal,0.9549340833942431,True
+processed_dataset\test\normal\NORMAL-9194822-0001.png,chest_xray\test\NORMAL\NORMAL-9194822-0001.jpeg,9194822,Normal,0,2,Viral Pneumonia,0.43845832579034494,False
+processed_dataset\test\normal\NORMAL-9217241-0001.png,chest_xray\test\NORMAL\NORMAL-9217241-0001.jpeg,9217241,Normal,0,1,Bacterial Pneumonia,0.858213913661675,False
+processed_dataset\test\normal\NORMAL-9260113-0001.png,chest_xray\test\NORMAL\NORMAL-9260113-0001.jpeg,9260113,Normal,0,0,Normal,0.9949505345116874,True
+processed_dataset\test\normal\NORMAL-9275512-0001.png,chest_xray\test\NORMAL\NORMAL-9275512-0001.jpeg,9275512,Normal,0,0,Normal,0.8105674954499397,True
+processed_dataset\test\normal\NORMAL-9334007-0001.png,chest_xray\test\NORMAL\NORMAL-9334007-0001.jpeg,9334007,Normal,0,0,Normal,0.9967783478934159,True
+processed_dataset\test\normal\NORMAL-9343440-0001.png,chest_xray\test\NORMAL\NORMAL-9343440-0001.jpeg,9343440,Normal,0,0,Normal,0.9830246992113878,True
+processed_dataset\test\normal\NORMAL-9441169-0001.png,chest_xray\test\NORMAL\NORMAL-9441169-0001.jpeg,9441169,Normal,0,0,Normal,0.609313448270162,True
+processed_dataset\test\normal\NORMAL-9708691-0001.png,chest_xray\test\NORMAL\NORMAL-9708691-0001.jpeg,9708691,Normal,0,0,Normal,0.6642262555497666,True
+processed_dataset\test\normal\NORMAL-9717513-0001.png,chest_xray\test\NORMAL\NORMAL-9717513-0001.jpeg,9717513,Normal,0,2,Viral Pneumonia,0.36619830215478183,False
+processed_dataset\test\normal\NORMAL-976006-0001.png,chest_xray\test\NORMAL\NORMAL-976006-0001.jpeg,976006,Normal,0,0,Normal,0.8932826545357037,True
+processed_dataset\test\normal\NORMAL-9799657-0001.png,chest_xray\test\NORMAL\NORMAL-9799657-0001.jpeg,9799657,Normal,0,0,Normal,0.7687164222283742,True
+processed_dataset\test\normal\NORMAL-9896495-0001.png,chest_xray\test\NORMAL\NORMAL-9896495-0001.jpeg,9896495,Normal,0,2,Viral Pneumonia,0.601001743979765,False
+processed_dataset\test\viral_pneumonia\VIRUS-1056329-0001.png,chest_xray\test\PNEUMONIA\VIRUS-1056329-0001.jpeg,1056329,Viral Pneumonia,2,1,Bacterial Pneumonia,0.6067944931252505,False
+processed_dataset\test\viral_pneumonia\VIRUS-1142234-0001.png,chest_xray\test\PNEUMONIA\VIRUS-1142234-0001.jpeg,1142234,Viral Pneumonia,2,2,Viral Pneumonia,0.8063888507247559,True
+processed_dataset\test\viral_pneumonia\VIRUS-1207991-0001.png,chest_xray\test\PNEUMONIA\VIRUS-1207991-0001.jpeg,1207991,Viral Pneumonia,2,2,Viral Pneumonia,0.7908892226608176,True
+processed_dataset\test\viral_pneumonia\VIRUS-131422-0001.png,chest_xray\test\PNEUMONIA\VIRUS-131422-0001.jpeg,131422,Viral Pneumonia,2,2,Viral Pneumonia,0.9223428267239456,True
+processed_dataset\test\viral_pneumonia\VIRUS-1352878-0001.png,chest_xray\test\PNEUMONIA\VIRUS-1352878-0001.jpeg,1352878,Viral Pneumonia,2,1,Bacterial Pneumonia,0.5933615622403126,False
+processed_dataset\test\viral_pneumonia\VIRUS-1352878-0002.png,chest_xray\test\PNEUMONIA\VIRUS-1352878-0002.jpeg,1352878,Viral Pneumonia,2,1,Bacterial Pneumonia,0.878410599308117,False
+processed_dataset\test\viral_pneumonia\VIRUS-1352878-0003.png,chest_xray\test\PNEUMONIA\VIRUS-1352878-0003.jpeg,1352878,Viral Pneumonia,2,1,Bacterial Pneumonia,0.541028352078649,False
+processed_dataset\test\viral_pneumonia\VIRUS-1352878-0004.png,chest_xray\test\PNEUMONIA\VIRUS-1352878-0004.jpeg,1352878,Viral Pneumonia,2,1,Bacterial Pneumonia,0.805937285312831,False
+processed_dataset\test\viral_pneumonia\VIRUS-1352878-0005.png,chest_xray\test\PNEUMONIA\VIRUS-1352878-0005.jpeg,1352878,Viral Pneumonia,2,2,Viral Pneumonia,0.5742571155230204,True
+processed_dataset\test\viral_pneumonia\VIRUS-1352878-0006.png,chest_xray\test\PNEUMONIA\VIRUS-1352878-0006.jpeg,1352878,Viral Pneumonia,2,1,Bacterial Pneumonia,0.6943390421041975,False
+processed_dataset\test\viral_pneumonia\VIRUS-1352878-0007.png,chest_xray\test\PNEUMONIA\VIRUS-1352878-0007.jpeg,1352878,Viral Pneumonia,2,1,Bacterial Pneumonia,0.7156582698940206,False
+processed_dataset\test\viral_pneumonia\VIRUS-1423083-0001.png,chest_xray\test\PNEUMONIA\VIRUS-1423083-0001.jpeg,1423083,Viral Pneumonia,2,2,Viral Pneumonia,0.5301362415284703,True
+processed_dataset\test\viral_pneumonia\VIRUS-1463523-0001.png,chest_xray\test\PNEUMONIA\VIRUS-1463523-0001.jpeg,1463523,Viral Pneumonia,2,2,Viral Pneumonia,0.8659296168343266,True
+processed_dataset\test\viral_pneumonia\VIRUS-1517175-0001.png,chest_xray\test\PNEUMONIA\VIRUS-1517175-0001.jpeg,1517175,Viral Pneumonia,2,2,Viral Pneumonia,0.9105012681946095,True
+processed_dataset\test\viral_pneumonia\VIRUS-1540910-0001.png,chest_xray\test\PNEUMONIA\VIRUS-1540910-0001.jpeg,1540910,Viral Pneumonia,2,2,Viral Pneumonia,0.898820244976762,True
+processed_dataset\test\viral_pneumonia\VIRUS-1540910-0002.png,chest_xray\test\PNEUMONIA\VIRUS-1540910-0002.jpeg,1540910,Viral Pneumonia,2,2,Viral Pneumonia,0.9245516134176803,True
+processed_dataset\test\viral_pneumonia\VIRUS-1795675-0001.png,chest_xray\test\PNEUMONIA\VIRUS-1795675-0001.jpeg,1795675,Viral Pneumonia,2,2,Viral Pneumonia,0.8331318577366367,True
+processed_dataset\test\viral_pneumonia\VIRUS-2040583-0001.png,chest_xray\test\PNEUMONIA\VIRUS-2040583-0001.jpeg,2040583,Viral Pneumonia,2,2,Viral Pneumonia,0.8749462854060591,True
+processed_dataset\test\viral_pneumonia\VIRUS-2040583-0002.png,chest_xray\test\PNEUMONIA\VIRUS-2040583-0002.jpeg,2040583,Viral Pneumonia,2,2,Viral Pneumonia,0.8541039275323816,True
+processed_dataset\test\viral_pneumonia\VIRUS-2061674-0001.png,chest_xray\test\PNEUMONIA\VIRUS-2061674-0001.jpeg,2061674,Viral Pneumonia,2,2,Viral Pneumonia,0.9200366110314553,True
+processed_dataset\test\viral_pneumonia\VIRUS-2102459-0001.png,chest_xray\test\PNEUMONIA\VIRUS-2102459-0001.jpeg,2102459,Viral Pneumonia,2,2,Viral Pneumonia,0.7331364244251983,True
+processed_dataset\test\viral_pneumonia\VIRUS-2344316-0001.png,chest_xray\test\PNEUMONIA\VIRUS-2344316-0001.jpeg,2344316,Viral Pneumonia,2,2,Viral Pneumonia,0.9577744014969573,True
+processed_dataset\test\viral_pneumonia\VIRUS-2352342-0001.png,chest_xray\test\PNEUMONIA\VIRUS-2352342-0001.jpeg,2352342,Viral Pneumonia,2,1,Bacterial Pneumonia,0.43150200446446735,False
+processed_dataset\test\viral_pneumonia\VIRUS-2352342-0002.png,chest_xray\test\PNEUMONIA\VIRUS-2352342-0002.jpeg,2352342,Viral Pneumonia,2,1,Bacterial Pneumonia,0.2846874807154131,False
+processed_dataset\test\viral_pneumonia\VIRUS-2470676-0001.png,chest_xray\test\PNEUMONIA\VIRUS-2470676-0001.jpeg,2470676,Viral Pneumonia,2,1,Bacterial Pneumonia,0.5197859148084872,False
+processed_dataset\test\viral_pneumonia\VIRUS-258000-0001.png,chest_xray\test\PNEUMONIA\VIRUS-258000-0001.jpeg,258000,Viral Pneumonia,2,2,Viral Pneumonia,0.8260178110867177,True
+processed_dataset\test\viral_pneumonia\VIRUS-262135-0001.png,chest_xray\test\PNEUMONIA\VIRUS-262135-0001.jpeg,262135,Viral Pneumonia,2,2,Viral Pneumonia,0.8118857129324052,True
+processed_dataset\test\viral_pneumonia\VIRUS-280992-0001.png,chest_xray\test\PNEUMONIA\VIRUS-280992-0001.jpeg,280992,Viral Pneumonia,2,2,Viral Pneumonia,0.9278586954477638,True
+processed_dataset\test\viral_pneumonia\VIRUS-2831144-0001.png,chest_xray\test\PNEUMONIA\VIRUS-2831144-0001.jpeg,2831144,Viral Pneumonia,2,2,Viral Pneumonia,0.6705318571586553,True
+processed_dataset\test\viral_pneumonia\VIRUS-2914571-0001.png,chest_xray\test\PNEUMONIA\VIRUS-2914571-0001.jpeg,2914571,Viral Pneumonia,2,2,Viral Pneumonia,0.8274191703627372,True
+processed_dataset\test\viral_pneumonia\VIRUS-3008952-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3008952-0001.jpeg,3008952,Viral Pneumonia,2,1,Bacterial Pneumonia,0.5074348032061605,False
+processed_dataset\test\viral_pneumonia\VIRUS-30184-0001.png,chest_xray\test\PNEUMONIA\VIRUS-30184-0001.jpeg,30184,Viral Pneumonia,2,1,Bacterial Pneumonia,0.8565922197525606,False
+processed_dataset\test\viral_pneumonia\VIRUS-3028666-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3028666-0001.jpeg,3028666,Viral Pneumonia,2,2,Viral Pneumonia,0.8252745738676038,True
+processed_dataset\test\viral_pneumonia\VIRUS-3039338-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3039338-0001.jpeg,3039338,Viral Pneumonia,2,2,Viral Pneumonia,0.7652438293974031,True
+processed_dataset\test\viral_pneumonia\VIRUS-3119878-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3119878-0001.jpeg,3119878,Viral Pneumonia,2,2,Viral Pneumonia,0.3862996796766917,True
+processed_dataset\test\viral_pneumonia\VIRUS-3174339-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3174339-0001.jpeg,3174339,Viral Pneumonia,2,2,Viral Pneumonia,0.7182420420821304,True
+processed_dataset\test\viral_pneumonia\VIRUS-3225323-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3225323-0001.jpeg,3225323,Viral Pneumonia,2,2,Viral Pneumonia,0.5682916499007905,True
+processed_dataset\test\viral_pneumonia\VIRUS-3239718-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3239718-0001.jpeg,3239718,Viral Pneumonia,2,2,Viral Pneumonia,0.6374516113504207,True
+processed_dataset\test\viral_pneumonia\VIRUS-3239718-0002.png,chest_xray\test\PNEUMONIA\VIRUS-3239718-0002.jpeg,3239718,Viral Pneumonia,2,2,Viral Pneumonia,0.9052126173247682,True
+processed_dataset\test\viral_pneumonia\VIRUS-3426682-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3426682-0001.jpeg,3426682,Viral Pneumonia,2,2,Viral Pneumonia,0.8716605796600825,True
+processed_dataset\test\viral_pneumonia\VIRUS-3439481-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3439481-0001.jpeg,3439481,Viral Pneumonia,2,2,Viral Pneumonia,0.7617523102487815,True
+processed_dataset\test\viral_pneumonia\VIRUS-3522052-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3522052-0001.jpeg,3522052,Viral Pneumonia,2,2,Viral Pneumonia,0.796844808909532,True
+processed_dataset\test\viral_pneumonia\VIRUS-3565661-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3565661-0001.jpeg,3565661,Viral Pneumonia,2,1,Bacterial Pneumonia,0.642060559595775,False
+processed_dataset\test\viral_pneumonia\VIRUS-3635859-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3635859-0001.jpeg,3635859,Viral Pneumonia,2,2,Viral Pneumonia,0.857609445293246,True
+processed_dataset\test\viral_pneumonia\VIRUS-3698459-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3698459-0001.jpeg,3698459,Viral Pneumonia,2,2,Viral Pneumonia,0.8741526466852222,True
+processed_dataset\test\viral_pneumonia\VIRUS-3746644-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3746644-0001.jpeg,3746644,Viral Pneumonia,2,2,Viral Pneumonia,0.869635640494978,True
+processed_dataset\test\viral_pneumonia\VIRUS-3768496-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3768496-0001.jpeg,3768496,Viral Pneumonia,2,2,Viral Pneumonia,0.6969015931114241,True
+processed_dataset\test\viral_pneumonia\VIRUS-3814177-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3814177-0001.jpeg,3814177,Viral Pneumonia,2,1,Bacterial Pneumonia,0.5312952458630716,False
+processed_dataset\test\viral_pneumonia\VIRUS-3828598-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3828598-0001.jpeg,3828598,Viral Pneumonia,2,2,Viral Pneumonia,0.881350647700136,True
+processed_dataset\test\viral_pneumonia\VIRUS-3828598-0002.png,chest_xray\test\PNEUMONIA\VIRUS-3828598-0002.jpeg,3828598,Viral Pneumonia,2,2,Viral Pneumonia,0.7971559922041694,True
+processed_dataset\test\viral_pneumonia\VIRUS-3835085-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3835085-0001.jpeg,3835085,Viral Pneumonia,2,2,Viral Pneumonia,0.8678881461330641,True
+processed_dataset\test\viral_pneumonia\VIRUS-3835085-0002.png,chest_xray\test\PNEUMONIA\VIRUS-3835085-0002.jpeg,3835085,Viral Pneumonia,2,2,Viral Pneumonia,0.892711596256813,True
+processed_dataset\test\viral_pneumonia\VIRUS-3838349-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3838349-0001.jpeg,3838349,Viral Pneumonia,2,2,Viral Pneumonia,0.8687415844897359,True
+processed_dataset\test\viral_pneumonia\VIRUS-3906469-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3906469-0001.jpeg,3906469,Viral Pneumonia,2,2,Viral Pneumonia,0.48125068144871086,True
+processed_dataset\test\viral_pneumonia\VIRUS-3915569-0001.png,chest_xray\test\PNEUMONIA\VIRUS-3915569-0001.jpeg,3915569,Viral Pneumonia,2,2,Viral Pneumonia,0.8187872178809908,True
+processed_dataset\test\viral_pneumonia\VIRUS-4009702-0001.png,chest_xray\test\PNEUMONIA\VIRUS-4009702-0001.jpeg,4009702,Viral Pneumonia,2,2,Viral Pneumonia,0.8663509448766527,True
+processed_dataset\test\viral_pneumonia\VIRUS-4033321-0001.png,chest_xray\test\PNEUMONIA\VIRUS-4033321-0001.jpeg,4033321,Viral Pneumonia,2,2,Viral Pneumonia,0.7703998327279765,True
+processed_dataset\test\viral_pneumonia\VIRUS-4190128-0001.png,chest_xray\test\PNEUMONIA\VIRUS-4190128-0001.jpeg,4190128,Viral Pneumonia,2,2,Viral Pneumonia,0.8204198000786721,True
+processed_dataset\test\viral_pneumonia\VIRUS-4275213-0001.png,chest_xray\test\PNEUMONIA\VIRUS-4275213-0001.jpeg,4275213,Viral Pneumonia,2,1,Bacterial Pneumonia,0.5103865492569299,False
+processed_dataset\test\viral_pneumonia\VIRUS-4276353-0001.png,chest_xray\test\PNEUMONIA\VIRUS-4276353-0001.jpeg,4276353,Viral Pneumonia,2,2,Viral Pneumonia,0.729104262816989,True
+processed_dataset\test\viral_pneumonia\VIRUS-432590-0001.png,chest_xray\test\PNEUMONIA\VIRUS-432590-0001.jpeg,432590,Viral Pneumonia,2,2,Viral Pneumonia,0.8654164888042979,True
+processed_dataset\test\viral_pneumonia\VIRUS-4355102-0001.png,chest_xray\test\PNEUMONIA\VIRUS-4355102-0001.jpeg,4355102,Viral Pneumonia,2,2,Viral Pneumonia,0.8375828942796432,True
+processed_dataset\test\viral_pneumonia\VIRUS-4360206-0001.png,chest_xray\test\PNEUMONIA\VIRUS-4360206-0001.jpeg,4360206,Viral Pneumonia,2,2,Viral Pneumonia,0.7087699348259549,True
+processed_dataset\test\viral_pneumonia\VIRUS-4405644-0001.png,chest_xray\test\PNEUMONIA\VIRUS-4405644-0001.jpeg,4405644,Viral Pneumonia,2,2,Viral Pneumonia,0.836564017925824,True
+processed_dataset\test\viral_pneumonia\VIRUS-447130-0001.png,chest_xray\test\PNEUMONIA\VIRUS-447130-0001.jpeg,447130,Viral Pneumonia,2,2,Viral Pneumonia,0.7898769298968836,True
+processed_dataset\test\viral_pneumonia\VIRUS-4533169-0001.png,chest_xray\test\PNEUMONIA\VIRUS-4533169-0001.jpeg,4533169,Viral Pneumonia,2,2,Viral Pneumonia,0.8559861516754864,True
+processed_dataset\test\viral_pneumonia\VIRUS-4655012-0001.png,chest_xray\test\PNEUMONIA\VIRUS-4655012-0001.jpeg,4655012,Viral Pneumonia,2,2,Viral Pneumonia,0.860519643758479,True
+processed_dataset\test\viral_pneumonia\VIRUS-4664910-0001.png,chest_xray\test\PNEUMONIA\VIRUS-4664910-0001.jpeg,4664910,Viral Pneumonia,2,2,Viral Pneumonia,0.7856701018765434,True
+processed_dataset\test\viral_pneumonia\VIRUS-4810299-0001.png,chest_xray\test\PNEUMONIA\VIRUS-4810299-0001.jpeg,4810299,Viral Pneumonia,2,2,Viral Pneumonia,0.783176235942872,True
+processed_dataset\test\viral_pneumonia\VIRUS-4810299-0002.png,chest_xray\test\PNEUMONIA\VIRUS-4810299-0002.jpeg,4810299,Viral Pneumonia,2,2,Viral Pneumonia,0.9295181664208116,True
+processed_dataset\test\viral_pneumonia\VIRUS-48197-0001.png,chest_xray\test\PNEUMONIA\VIRUS-48197-0001.jpeg,48197,Viral Pneumonia,2,2,Viral Pneumonia,0.7900100396949189,True
+processed_dataset\test\viral_pneumonia\VIRUS-4840553-0001.png,chest_xray\test\PNEUMONIA\VIRUS-4840553-0001.jpeg,4840553,Viral Pneumonia,2,2,Viral Pneumonia,0.8675949929761102,True
+processed_dataset\test\viral_pneumonia\VIRUS-4852350-0001.png,chest_xray\test\PNEUMONIA\VIRUS-4852350-0001.jpeg,4852350,Viral Pneumonia,2,2,Viral Pneumonia,0.6313382094402381,True
+processed_dataset\test\viral_pneumonia\VIRUS-490019-0001.png,chest_xray\test\PNEUMONIA\VIRUS-490019-0001.jpeg,490019,Viral Pneumonia,2,1,Bacterial Pneumonia,0.6337399947942204,False
+processed_dataset\test\viral_pneumonia\VIRUS-490019-0002.png,chest_xray\test\PNEUMONIA\VIRUS-490019-0002.jpeg,490019,Viral Pneumonia,2,1,Bacterial Pneumonia,0.633740000401276,False
+processed_dataset\test\viral_pneumonia\VIRUS-4911614-0001.png,chest_xray\test\PNEUMONIA\VIRUS-4911614-0001.jpeg,4911614,Viral Pneumonia,2,2,Viral Pneumonia,0.6373711062163199,True
+processed_dataset\test\viral_pneumonia\VIRUS-5069337-0001.png,chest_xray\test\PNEUMONIA\VIRUS-5069337-0001.jpeg,5069337,Viral Pneumonia,2,2,Viral Pneumonia,0.5846344368571543,True
+processed_dataset\test\viral_pneumonia\VIRUS-5180281-0001.png,chest_xray\test\PNEUMONIA\VIRUS-5180281-0001.jpeg,5180281,Viral Pneumonia,2,2,Viral Pneumonia,0.9165750372551064,True
+processed_dataset\test\viral_pneumonia\VIRUS-5271295-0001.png,chest_xray\test\PNEUMONIA\VIRUS-5271295-0001.jpeg,5271295,Viral Pneumonia,2,2,Viral Pneumonia,0.7486051889188394,True
+processed_dataset\test\viral_pneumonia\VIRUS-5366974-0001.png,chest_xray\test\PNEUMONIA\VIRUS-5366974-0001.jpeg,5366974,Viral Pneumonia,2,2,Viral Pneumonia,0.9329538678226946,True
+processed_dataset\test\viral_pneumonia\VIRUS-5391810-0001.png,chest_xray\test\PNEUMONIA\VIRUS-5391810-0001.jpeg,5391810,Viral Pneumonia,2,2,Viral Pneumonia,0.7436951685263515,True
+processed_dataset\test\viral_pneumonia\VIRUS-5508710-0001.png,chest_xray\test\PNEUMONIA\VIRUS-5508710-0001.jpeg,5508710,Viral Pneumonia,2,2,Viral Pneumonia,0.9063139240986404,True
+processed_dataset\test\viral_pneumonia\VIRUS-5660566-0009.png,chest_xray\test\PNEUMONIA\VIRUS-5660566-0009.jpeg,5660566,Viral Pneumonia,2,2,Viral Pneumonia,0.822193165277993,True
+processed_dataset\test\viral_pneumonia\VIRUS-5708148-0001.png,chest_xray\test\PNEUMONIA\VIRUS-5708148-0001.jpeg,5708148,Viral Pneumonia,2,2,Viral Pneumonia,0.6299627646231885,True
+processed_dataset\test\viral_pneumonia\VIRUS-5708148-0002.png,chest_xray\test\PNEUMONIA\VIRUS-5708148-0002.jpeg,5708148,Viral Pneumonia,2,2,Viral Pneumonia,0.8803127605893862,True
+processed_dataset\test\viral_pneumonia\VIRUS-5741681-0001.png,chest_xray\test\PNEUMONIA\VIRUS-5741681-0001.jpeg,5741681,Viral Pneumonia,2,2,Viral Pneumonia,0.9199201761707054,True
+processed_dataset\test\viral_pneumonia\VIRUS-5813112-0001.png,chest_xray\test\PNEUMONIA\VIRUS-5813112-0001.jpeg,5813112,Viral Pneumonia,2,2,Viral Pneumonia,0.5125782637538685,True
+processed_dataset\test\viral_pneumonia\VIRUS-5864551-0001.png,chest_xray\test\PNEUMONIA\VIRUS-5864551-0001.jpeg,5864551,Viral Pneumonia,2,0,Normal,0.5447250821482378,False
+processed_dataset\test\viral_pneumonia\VIRUS-5880719-0001.png,chest_xray\test\PNEUMONIA\VIRUS-5880719-0001.jpeg,5880719,Viral Pneumonia,2,2,Viral Pneumonia,0.8287229761203652,True
+processed_dataset\test\viral_pneumonia\VIRUS-5927483-0001.png,chest_xray\test\PNEUMONIA\VIRUS-5927483-0001.jpeg,5927483,Viral Pneumonia,2,2,Viral Pneumonia,0.9417835170079623,True
+processed_dataset\test\viral_pneumonia\VIRUS-6076183-0001.png,chest_xray\test\PNEUMONIA\VIRUS-6076183-0001.jpeg,6076183,Viral Pneumonia,2,2,Viral Pneumonia,0.9137545290295708,True
+processed_dataset\test\viral_pneumonia\VIRUS-6076183-0002.png,chest_xray\test\PNEUMONIA\VIRUS-6076183-0002.jpeg,6076183,Viral Pneumonia,2,2,Viral Pneumonia,0.9239905249203539,True
+processed_dataset\test\viral_pneumonia\VIRUS-6079770-0001.png,chest_xray\test\PNEUMONIA\VIRUS-6079770-0001.jpeg,6079770,Viral Pneumonia,2,0,Normal,0.7576346539633871,False
+processed_dataset\test\viral_pneumonia\VIRUS-6138035-0001.png,chest_xray\test\PNEUMONIA\VIRUS-6138035-0001.jpeg,6138035,Viral Pneumonia,2,2,Viral Pneumonia,0.5021284012295952,True
+processed_dataset\test\viral_pneumonia\VIRUS-6207158-0001.png,chest_xray\test\PNEUMONIA\VIRUS-6207158-0001.jpeg,6207158,Viral Pneumonia,2,2,Viral Pneumonia,0.9306641025923463,True
+processed_dataset\test\viral_pneumonia\VIRUS-6249454-0001.png,chest_xray\test\PNEUMONIA\VIRUS-6249454-0001.jpeg,6249454,Viral Pneumonia,2,2,Viral Pneumonia,0.7440468696581274,True
+processed_dataset\test\viral_pneumonia\VIRUS-6249454-0002.png,chest_xray\test\PNEUMONIA\VIRUS-6249454-0002.jpeg,6249454,Viral Pneumonia,2,2,Viral Pneumonia,0.6415762051298863,True
+processed_dataset\test\viral_pneumonia\VIRUS-6249454-0003.png,chest_xray\test\PNEUMONIA\VIRUS-6249454-0003.jpeg,6249454,Viral Pneumonia,2,0,Normal,0.7181100365214429,False
+processed_dataset\test\viral_pneumonia\VIRUS-6682185-0001.png,chest_xray\test\PNEUMONIA\VIRUS-6682185-0001.jpeg,6682185,Viral Pneumonia,2,2,Viral Pneumonia,0.7132126797448288,True
+processed_dataset\test\viral_pneumonia\VIRUS-6733553-0001.png,chest_xray\test\PNEUMONIA\VIRUS-6733553-0001.jpeg,6733553,Viral Pneumonia,2,2,Viral Pneumonia,0.5784616667223281,True
+processed_dataset\test\viral_pneumonia\VIRUS-6812602-0001.png,chest_xray\test\PNEUMONIA\VIRUS-6812602-0001.jpeg,6812602,Viral Pneumonia,2,2,Viral Pneumonia,0.7052608260983146,True
+processed_dataset\test\viral_pneumonia\VIRUS-6828836-0001.png,chest_xray\test\PNEUMONIA\VIRUS-6828836-0001.jpeg,6828836,Viral Pneumonia,2,2,Viral Pneumonia,0.46545927098286694,True
+processed_dataset\test\viral_pneumonia\VIRUS-6831597-0001.png,chest_xray\test\PNEUMONIA\VIRUS-6831597-0001.jpeg,6831597,Viral Pneumonia,2,2,Viral Pneumonia,0.8428311792422586,True
+processed_dataset\test\viral_pneumonia\VIRUS-6840343-0001.png,chest_xray\test\PNEUMONIA\VIRUS-6840343-0001.jpeg,6840343,Viral Pneumonia,2,2,Viral Pneumonia,0.8368193179971606,True
+processed_dataset\test\viral_pneumonia\VIRUS-6844248-0001.png,chest_xray\test\PNEUMONIA\VIRUS-6844248-0001.jpeg,6844248,Viral Pneumonia,2,2,Viral Pneumonia,0.8824354302036364,True
+processed_dataset\test\viral_pneumonia\VIRUS-6844248-0002.png,chest_xray\test\PNEUMONIA\VIRUS-6844248-0002.jpeg,6844248,Viral Pneumonia,2,2,Viral Pneumonia,0.9372582111183893,True
+processed_dataset\test\viral_pneumonia\VIRUS-7014527-0001.png,chest_xray\test\PNEUMONIA\VIRUS-7014527-0001.jpeg,7014527,Viral Pneumonia,2,2,Viral Pneumonia,0.5987078194720633,True
+processed_dataset\test\viral_pneumonia\VIRUS-7014527-0002.png,chest_xray\test\PNEUMONIA\VIRUS-7014527-0002.jpeg,7014527,Viral Pneumonia,2,1,Bacterial Pneumonia,0.715744222329001,False
+processed_dataset\test\viral_pneumonia\VIRUS-7318158-0001.png,chest_xray\test\PNEUMONIA\VIRUS-7318158-0001.jpeg,7318158,Viral Pneumonia,2,2,Viral Pneumonia,0.847943047155972,True
+processed_dataset\test\viral_pneumonia\VIRUS-7337079-0001.png,chest_xray\test\PNEUMONIA\VIRUS-7337079-0001.jpeg,7337079,Viral Pneumonia,2,2,Viral Pneumonia,0.84843465271889,True
+processed_dataset\test\viral_pneumonia\VIRUS-7385225-0001.png,chest_xray\test\PNEUMONIA\VIRUS-7385225-0001.jpeg,7385225,Viral Pneumonia,2,2,Viral Pneumonia,0.6385016574615754,True
+processed_dataset\test\viral_pneumonia\VIRUS-7441806-0001.png,chest_xray\test\PNEUMONIA\VIRUS-7441806-0001.jpeg,7441806,Viral Pneumonia,2,2,Viral Pneumonia,0.6628736519100575,True
+processed_dataset\test\viral_pneumonia\VIRUS-7441806-0002.png,chest_xray\test\PNEUMONIA\VIRUS-7441806-0002.jpeg,7441806,Viral Pneumonia,2,2,Viral Pneumonia,0.8945959788503478,True
+processed_dataset\test\viral_pneumonia\VIRUS-7477247-0001.png,chest_xray\test\PNEUMONIA\VIRUS-7477247-0001.jpeg,7477247,Viral Pneumonia,2,1,Bacterial Pneumonia,0.9689278140783322,False
+processed_dataset\test\viral_pneumonia\VIRUS-7589381-0001.png,chest_xray\test\PNEUMONIA\VIRUS-7589381-0001.jpeg,7589381,Viral Pneumonia,2,2,Viral Pneumonia,0.7823031922620953,True
+processed_dataset\test\viral_pneumonia\VIRUS-7638941-0001.png,chest_xray\test\PNEUMONIA\VIRUS-7638941-0001.jpeg,7638941,Viral Pneumonia,2,2,Viral Pneumonia,0.45132739538640204,True
+processed_dataset\test\viral_pneumonia\VIRUS-7688430-0001.png,chest_xray\test\PNEUMONIA\VIRUS-7688430-0001.jpeg,7688430,Viral Pneumonia,2,2,Viral Pneumonia,0.9187591667211377,True
+processed_dataset\test\viral_pneumonia\VIRUS-7788460-0001.png,chest_xray\test\PNEUMONIA\VIRUS-7788460-0001.jpeg,7788460,Viral Pneumonia,2,1,Bacterial Pneumonia,0.6925736890208238,False
+processed_dataset\test\viral_pneumonia\VIRUS-7822291-0001.png,chest_xray\test\PNEUMONIA\VIRUS-7822291-0001.jpeg,7822291,Viral Pneumonia,2,2,Viral Pneumonia,0.7947348089643272,True
+processed_dataset\test\viral_pneumonia\VIRUS-7909775-0001.png,chest_xray\test\PNEUMONIA\VIRUS-7909775-0001.jpeg,7909775,Viral Pneumonia,2,2,Viral Pneumonia,0.9217560519825646,True
+processed_dataset\test\viral_pneumonia\VIRUS-7979-0001.png,chest_xray\test\PNEUMONIA\VIRUS-7979-0001.jpeg,7979,Viral Pneumonia,2,2,Viral Pneumonia,0.8279158462734076,True
+processed_dataset\test\viral_pneumonia\VIRUS-8106836-0001.png,chest_xray\test\PNEUMONIA\VIRUS-8106836-0001.jpeg,8106836,Viral Pneumonia,2,2,Viral Pneumonia,0.7741000169990591,True
+processed_dataset\test\viral_pneumonia\VIRUS-820420-0001.png,chest_xray\test\PNEUMONIA\VIRUS-820420-0001.jpeg,820420,Viral Pneumonia,2,1,Bacterial Pneumonia,0.4651085260764188,False
+processed_dataset\test\viral_pneumonia\VIRUS-8314555-0001.png,chest_xray\test\PNEUMONIA\VIRUS-8314555-0001.jpeg,8314555,Viral Pneumonia,2,2,Viral Pneumonia,0.7370267073776643,True
+processed_dataset\test\viral_pneumonia\VIRUS-8377377-0001.png,chest_xray\test\PNEUMONIA\VIRUS-8377377-0001.jpeg,8377377,Viral Pneumonia,2,2,Viral Pneumonia,0.668488229273771,True
+processed_dataset\test\viral_pneumonia\VIRUS-8385372-0001.png,chest_xray\test\PNEUMONIA\VIRUS-8385372-0001.jpeg,8385372,Viral Pneumonia,2,2,Viral Pneumonia,0.8586584297431648,True
+processed_dataset\test\viral_pneumonia\VIRUS-842024-0001.png,chest_xray\test\PNEUMONIA\VIRUS-842024-0001.jpeg,842024,Viral Pneumonia,2,2,Viral Pneumonia,0.8138468696444143,True
+processed_dataset\test\viral_pneumonia\VIRUS-8427429-0001.png,chest_xray\test\PNEUMONIA\VIRUS-8427429-0001.jpeg,8427429,Viral Pneumonia,2,2,Viral Pneumonia,0.9289405990386344,True
+processed_dataset\test\viral_pneumonia\VIRUS-8435135-0001.png,chest_xray\test\PNEUMONIA\VIRUS-8435135-0001.jpeg,8435135,Viral Pneumonia,2,2,Viral Pneumonia,0.8175501486973228,True
+processed_dataset\test\viral_pneumonia\VIRUS-8507816-0001.png,chest_xray\test\PNEUMONIA\VIRUS-8507816-0001.jpeg,8507816,Viral Pneumonia,2,1,Bacterial Pneumonia,0.584627472556811,False
+processed_dataset\test\viral_pneumonia\VIRUS-8544560-0001.png,chest_xray\test\PNEUMONIA\VIRUS-8544560-0001.jpeg,8544560,Viral Pneumonia,2,2,Viral Pneumonia,0.8644299324660141,True
+processed_dataset\test\viral_pneumonia\VIRUS-8574414-0001.png,chest_xray\test\PNEUMONIA\VIRUS-8574414-0001.jpeg,8574414,Viral Pneumonia,2,2,Viral Pneumonia,0.8850158367816698,True
+processed_dataset\test\viral_pneumonia\VIRUS-874167-0001.png,chest_xray\test\PNEUMONIA\VIRUS-874167-0001.jpeg,874167,Viral Pneumonia,2,2,Viral Pneumonia,0.801643583537528,True
+processed_dataset\test\viral_pneumonia\VIRUS-8903181-0001.png,chest_xray\test\PNEUMONIA\VIRUS-8903181-0001.jpeg,8903181,Viral Pneumonia,2,1,Bacterial Pneumonia,0.5443441207566991,False
+processed_dataset\test\viral_pneumonia\VIRUS-9018258-0001.png,chest_xray\test\PNEUMONIA\VIRUS-9018258-0001.jpeg,9018258,Viral Pneumonia,2,2,Viral Pneumonia,0.6320715768836622,True
+processed_dataset\test\viral_pneumonia\VIRUS-9039335-0001.png,chest_xray\test\PNEUMONIA\VIRUS-9039335-0001.jpeg,9039335,Viral Pneumonia,2,2,Viral Pneumonia,0.8660013358716981,True
+processed_dataset\test\viral_pneumonia\VIRUS-904779-0001.png,chest_xray\test\PNEUMONIA\VIRUS-904779-0001.jpeg,904779,Viral Pneumonia,2,2,Viral Pneumonia,0.8061988233596262,True
+processed_dataset\test\viral_pneumonia\VIRUS-9240664-0001.png,chest_xray\test\PNEUMONIA\VIRUS-9240664-0001.jpeg,9240664,Viral Pneumonia,2,2,Viral Pneumonia,0.8549586548149252,True
+processed_dataset\test\viral_pneumonia\VIRUS-9325276-0001.png,chest_xray\test\PNEUMONIA\VIRUS-9325276-0001.jpeg,9325276,Viral Pneumonia,2,2,Viral Pneumonia,0.684889646782105,True
+processed_dataset\test\viral_pneumonia\VIRUS-9342284-0001.png,chest_xray\test\PNEUMONIA\VIRUS-9342284-0001.jpeg,9342284,Viral Pneumonia,2,2,Viral Pneumonia,0.8287244000597576,True
+processed_dataset\test\viral_pneumonia\VIRUS-9476607-0001.png,chest_xray\test\PNEUMONIA\VIRUS-9476607-0001.jpeg,9476607,Viral Pneumonia,2,2,Viral Pneumonia,0.9731989445541642,True
+processed_dataset\test\viral_pneumonia\VIRUS-9564688-0001.png,chest_xray\test\PNEUMONIA\VIRUS-9564688-0001.jpeg,9564688,Viral Pneumonia,2,2,Viral Pneumonia,0.7090720173300364,True
+processed_dataset\test\viral_pneumonia\VIRUS-9564688-0002.png,chest_xray\test\PNEUMONIA\VIRUS-9564688-0002.jpeg,9564688,Viral Pneumonia,2,2,Viral Pneumonia,0.8589888484429987,True
+processed_dataset\test\viral_pneumonia\VIRUS-9584831-0001.png,chest_xray\test\PNEUMONIA\VIRUS-9584831-0001.jpeg,9584831,Viral Pneumonia,2,2,Viral Pneumonia,0.9169592925098639,True
+processed_dataset\test\viral_pneumonia\VIRUS-9671740-0001.png,chest_xray\test\PNEUMONIA\VIRUS-9671740-0001.jpeg,9671740,Viral Pneumonia,2,2,Viral Pneumonia,0.8841658923966315,True
+processed_dataset\test\viral_pneumonia\VIRUS-9783315-0001.png,chest_xray\test\PNEUMONIA\VIRUS-9783315-0001.jpeg,9783315,Viral Pneumonia,2,2,Viral Pneumonia,0.6148225290813568,True
+processed_dataset\test\viral_pneumonia\VIRUS-9890836-0001.png,chest_xray\test\PNEUMONIA\VIRUS-9890836-0001.jpeg,9890836,Viral Pneumonia,2,2,Viral Pneumonia,0.8277493478526468,True
+processed_dataset\test\viral_pneumonia\VIRUS-9968655-0001.png,chest_xray\test\PNEUMONIA\VIRUS-9968655-0001.jpeg,9968655,Viral Pneumonia,2,2,Viral Pneumonia,0.9014056834256361,True

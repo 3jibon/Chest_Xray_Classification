@@ -1,0 +1,33 @@
+{
+  "model_name": "CNN_Transformer_Hybrid",
+  "input_shape": [
+    384,
+    384,
+    3
+  ],
+  "class_mapping": {
+    "Normal": 0,
+    "Bacterial Pneumonia": 1,
+    "Viral Pneumonia": 2
+  },
+  "loss": "categorical_crossentropy",
+  "optimizer": "Adam",
+  "initial_learning_rate": 0.001,
+  "batch_size": 8,
+  "completed_epochs": 38,
+  "best_epoch": 26,
+  "best_validation_loss": 0.6125150322914124,
+  "best_validation_accuracy": 0.7268385887145996,
+  "training_images": 4185,
+  "validation_images": 1047,
+  "test_images_reserved": 624,
+  "additional_epochs": 10,
+  "continuation_learning_rate": 0.00025,
+  "fine_tune_epochs": 20,
+  "fine_tune_batch_size": 16,
+  "fine_tune_initial_learning_rate": 0.0001,
+  "accuracy_target": 0.8,
+  "loss_target": 0.3,
+  "accuracy_target_met": false,
+  "loss_target_met": false
+}

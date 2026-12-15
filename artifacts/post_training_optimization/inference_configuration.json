@@ -1,0 +1,114 @@
+{
+  "experiment": "post_training_prediction_optimization",
+  "framework": "TensorFlow 2.21.0 / Keras 3.15.1",
+  "seed": 42,
+  "checkpoint_path": "U:\\Computer_Vision_Project\\artifacts\\models\\dual_branch_cnn_vit\\dual_branch_cnn_vit_final.keras",
+  "checkpoint_sha256": "5d6aaad9b4a5dde96a2e126bf6310a4c01beb8e5c35e8a67b093ccc94a39d71a",
+  "preprocessing_manifest_sha256": "113878335e659e753782a516a25987f06778263c3be90a92f4bac58f75210d76",
+  "weights_sha256": "311ee60a0fd350690ada0a2e5d8a61329d367b027de2cbe122604c67ff4fbdaa",
+  "model_weights_modified": false,
+  "model_retrained": false,
+  "test_set_used": false,
+  "permitted_split": "validation",
+  "validation_protocol": {
+    "optimization_fraction": 0.6,
+    "optimization_count": 628,
+    "holdout_count": 419,
+    "stratified": true,
+    "inner_cv_folds": 4,
+    "selection_stability_penalty": true,
+    "holdout_used_for_parameter_selection": false,
+    "split_assignment_path": "U:\\Computer_Vision_Project\\artifacts\\post_training_optimization\\validation_split_assignment.csv"
+  },
+  "class_mapping": {
+    "Normal": 0,
+    "Bacterial Pneumonia": 1,
+    "Viral Pneumonia": 2
+  },
+  "threshold_rule": "eligible normalized margin; ratio fallback",
+  "original_probability_thresholds": {
+    "Normal": 0.31,
+    "Bacterial Pneumonia": 0.31,
+    "Viral Pneumonia": 0.34
+  },
+  "tta": {
+    "views": {
+      "Original": 0.0,
+      "Rotate -2.5 degrees": -2.5,
+      "Rotate +2.5 degrees": 2.5
+    },
+    "aggregation": "arithmetic mean of Softmax probabilities",
+    "tta_probability_thresholds": {
+      "Normal": 0.55,
+      "Bacterial Pneumonia": 0.32,
+      "Viral Pneumonia": 0.34
+    }
+  },
+  "temperature_scaling": {
+    "temperature": 1.0141603032297133,
+    "fitted_on": "validation optimization subset only",
+    "objective": "multiclass negative log-likelihood"
+  },
+  "recommended_classification_method": "TTA + threshold optimized",
+  "classification_and_calibration_are_separate": true,
+  "recommended_calibration_pipeline": "temperature-scaled original Softmax probabilities",
+  "primary_holdout_metrics": {
+    "Original Model": {
+      "Configuration": "Original Softmax argmax",
+      "Accuracy": 0.7517899761,
+      "Macro Precision": 0.7479939594,
+      "Macro Recall": 0.7570090616,
+      "Macro F1": 0.7520975521
+    },
+    "Threshold Optimized": {
+      "Configuration": "Original probabilities + class thresholds",
+      "Accuracy": 0.7565632458,
+      "Macro Precision": 0.7517258334,
+      "Macro Recall": 0.7588487502,
+      "Macro F1": 0.7551125938
+    },
+    "TTA": {
+      "Configuration": "Mean of original and +/-2.5 degree views",
+      "Accuracy": 0.7494033413,
+      "Macro Precision": 0.7448480334,
+      "Macro Recall": 0.7597001764,
+      "Macro F1": 0.751112966
+    },
+    "Temperature Scaling": {
+      "Configuration": "Original probabilities / T=1.01416",
+      "Accuracy": 0.7517899761,
+      "Macro Precision": 0.7479939594,
+      "Macro Recall": 0.7570090616,
+      "Macro F1": 0.7520975521
+    },
+    "Best Validated Combination": {
+      "Configuration": "TTA + threshold optimized",
+      "Accuracy": 0.7494033413,
+      "Macro Precision": 0.7488292925,
+      "Macro Recall": 0.7568114091,
+      "Macro F1": 0.7520649683
+    }
+  },
+  "holdout_calibration_metrics": {
+    "Original probabilities": {
+      "Subset": "Post-hoc holdout",
+      "ECE": 0.0455570674,
+      "NLL": 0.5600209817,
+      "Brier Score": 0.3487068536,
+      "Accuracy": 0.7517899761,
+      "Macro Precision": 0.7479939594,
+      "Macro Recall": 0.7570090616,
+      "Macro F1": 0.7520975521
+    },
+    "Temperature scaled": {
+      "Subset": "Post-hoc holdout",
+      "ECE": 0.0494276008,
+      "NLL": 0.5597017004,
+      "Brier Score": 0.3485340402,
+      "Accuracy": 0.7517899761,
+      "Macro Precision": 0.7479939594,
+      "Macro Recall": 0.7570090616,
+      "Macro F1": 0.7520975521
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "evaluation_split": "post-hoc validation holdout",
+  "holdout_count": 419,
+  "test_images_loaded": false,
+  "selected_inference_method": "TTA + threshold optimized",
+  "accuracy": 0.7494033412887828,
+  "macro_f1": 0.7520649683324732,
+  "class_metrics": {
+    "Normal": {
+      "precision": 0.9181818181818182,
+      "recall": 0.9351851851851852,
+      "f1_score": 0.926605504587156,
+      "support": 108
+    },
+    "Bacterial Pneumonia": {
+      "precision": 0.7736842105263158,
+      "recall": 0.7241379310344828,
+      "f1_score": 0.7480916030534351,
+      "support": 203
+    },
+    "Viral Pneumonia": {
+      "precision": 0.5546218487394958,
+      "recall": 0.6111111111111112,
+      "f1_score": 0.5814977973568282,
+      "support": 108
+    }
+  },
+  "confusion_matrix": [
+    [
+      101,
+      3,
+      4
+    ],
+    [
+      7,
+      147,
+      49
+    ],
+    [
+      2,
+      40,
+      66
+    ]
+  ],
+  "bacterial_to_viral": 49,
+  "viral_to_bacterial": 40,
+  "training_counts": {
+    "Normal": 1079,
+    "Bacterial Pneumonia": 2030,
+    "Viral Pneumonia": 1076
+  },
+  "best_epoch": 25,
+  "best_epoch_training_accuracy": 0.7646356225013733,
+  "best_epoch_validation_accuracy": 0.76695317029953,
+  "best_epoch_validation_loss": 0.6004698872566223,
+  "best_epoch_validation_macro_f1": 0.7631588578224182,
+  "best_epoch_accuracy_gap": 0.0023175477981567383,
+  "gradcam_layer": "local_gelu_4",
+  "second_xai_method": "occlusion sensitivity",
+  "xai_interpretation_scope": "Grad-CAM explains the CNN branch; occlusion explains the full hybrid.",
+  "checkpoint_sha256": "5d6aaad9b4a5dde96a2e126bf6310a4c01beb8e5c35e8a67b093ccc94a39d71a",
+  "checkpoint_unchanged": true
+}

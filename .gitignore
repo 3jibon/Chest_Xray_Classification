@@ -1,0 +1,17 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.ipynb_checkpoints/
+
+# Datasets (Large binary files - download from Kaggle Chest X-ray dataset)
+chest_xray/
+processed_dataset/
+processed_masks/
+
+# OS generated files
+.DS_Store
+Thumbs.db
